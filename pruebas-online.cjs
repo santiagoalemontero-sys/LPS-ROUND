@@ -7,14 +7,14 @@ const {Sala}=require('./servidor/sala.cjs')
 const m=require('./servidor/motor.cjs')
 const {categorias,respuesta,adivina}=require('./servidor/respuestas.cjs')
 const perfil=i=>({nombre:'Jugador '+i,figura:i,paleta:i})
-test('la ronda 13 se juega también en las salas y no renumera las anteriores',()=>{
+test('la ronda 14 se juega también en las salas y no renumera las anteriores',()=>{
   const sala=new Sala('BANCO')
   for(let i=0;i<2;i++)sala.unir({},perfil(i))
   sala.iniciar()
-  assert.ok(m.total>=1660)
+  assert.ok(m.total>=1760)
   for(let d=0;d<4;d++){
     const mazo=sala.g.mazos[d]
-    for(let i=365;i<415;i++)assert.ok(mazo.includes(d+'-'+i))
+    for(let i=365;i<440;i++)assert.ok(mazo.includes(d+'-'+i))
   }
 })
 const esperar=async f=>{

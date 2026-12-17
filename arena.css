@@ -1,0 +1,97 @@
+@font-face{font-family:Outfit;src:url(arte/outfit.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Space;src:url(arte/space-grotesk.woff2) format("woff2");font-weight:300 700;font-display:swap}
+body,button,input,textarea,select,#consigna{font-family:Outfit,system-ui,sans-serif}
+h1,h2,h3,.marca,.codigo,.jugadores strong,.dado strong,.modos strong,#relojPregunta b{font-family:Space,system-ui,sans-serif;font-weight:700;letter-spacing:-.035em}
+h2{line-height:1.2;text-wrap:balance}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ffe991;outline-offset:3px}
+.panel{border-radius:24px;background:linear-gradient(135deg,#181d36ef,#0c1023f5 65%);box-shadow:0 18px 55px #03051152,inset 0 1px #ffffff0c}
+.jugadores article{background:linear-gradient(125deg,color-mix(in srgb,var(--c) 9%,#101528),#13162e);border-top:2px solid color-mix(in srgb,var(--c) 45%,transparent)}
+.jugadores article.turno{border-color:var(--c);background:linear-gradient(120deg,color-mix(in srgb,var(--c) 19%,#101528),#101528)}
+.jugadores strong{font-variant-numeric:tabular-nums;color:var(--c)}
+.paisaje{border-radius:22px 22px 0 0;box-shadow:inset 0 -3px color-mix(in srgb,var(--c) 55%,transparent)}
+.paisaje .tema{font-size:clamp(22px,3vw,38px);line-height:1.05;color:white;text-shadow:0 2px 9px #070916}
+.paisaje small{color:var(--c)}
+main[data-fase=pregunta] .panel h2,main[data-fase=numero] .panel h2{max-width:900px;margin:18px auto;font-size:clamp(21px,2.35vw,32px)}
+#relojPregunta i{height:8px}
+#relojPregunta i:before{border-radius:6px;box-shadow:0 0 12px currentColor;transition:transform .2s linear}
+#opciones .entradas,.red main[data-fase=pregunta] .grupo{counter-reset:letra;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px;margin:16px auto;gap:10px}
+#opciones label,.red button[data-tipo=opcion],.red main[data-fase=pregunta] .grupo article{display:flex;align-items:center;gap:12px;justify-content:flex-start;text-align:left;font-size:17px;font-weight:600;background:#202741;padding:12px 16px}
+#opciones label:before,.red button[data-tipo=opcion]:before,.red main[data-fase=pregunta] .grupo article:before{counter-increment:letra;content:counter(letra,upper-alpha);font:700 16px Space;color:var(--c);background:#101429;border-radius:10px;flex:none;padding:8px 12px}
+#opciones label:has(:checked),.red [data-tipo=opcion]:hover{background:color-mix(in srgb,var(--c) 16%,#101429);border-color:var(--c)}
+.red .poderes{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+.red .poderes button{font-size:14px;padding:10px 14px}
+.versus{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;max-width:680px;margin:14px auto}
+.versus span{display:flex;align-items:center;justify-content:center;color:var(--equipo);font-weight:700;background:linear-gradient(110deg,color-mix(in srgb,var(--equipo) 16%,#13162a),#121328);border:1px solid color-mix(in srgb,var(--equipo) 35%,transparent);border-radius:15px;padding:10px}
+.versus span.responde{border-color:var(--equipo);box-shadow:0 0 16px color-mix(in srgb,var(--equipo) 21%,transparent)}
+.versus b{font:bold italic 24px Space;color:#ffce76;transform:rotate(-7deg)}
+.modos button{--tono:#7feaff;position:relative;overflow:hidden;text-align:left;align-content:start;padding:20px;background:radial-gradient(circle at 100% 0,color-mix(in srgb,var(--tono) 22%,transparent),transparent 66%),#15192f;border:1px solid color-mix(in srgb,var(--tono) 38%,transparent)}
+.modos button:nth-child(2){--tono:#d7a0ff}
+.modos button:nth-child(3){--tono:#72efbc}
+.modos button:nth-child(4){--tono:#ff988e}
+.modos button:before{content:"≈";font:700 36px/1 Space;color:var(--tono)}
+.modos button:nth-child(2):before{content:"?"}
+.modos button:nth-child(3):before{content:"1×1"}
+.modos button:nth-child(4):before{content:"!?"}
+.modos button strong{color:var(--tono)}
+.modos button:enabled:hover{box-shadow:0 6px 28px color-mix(in srgb,var(--tono) 15%,transparent);border-color:var(--tono)}
+.red form[data-accion]{max-width:680px;margin:15px auto}
+.red .charla{max-width:680px;margin:auto}
+.red .charla p{padding:8px 12px;border-radius:12px;background:#232942}
+.red .fotoRed{box-shadow:0 7px 24px #03051499;border:2px solid var(--c)}
+.red .acceso{max-width:940px;margin:2vh auto}
+.red .acceso h1{font-size:clamp(40px,6vw,72px);margin:4px auto 18px}
+.red #perfil{display:grid;grid-template-columns:1.25fr 1fr;gap:20px;align-items:stretch}
+.red #perfil .panel{margin:0;padding:22px;min-width:0}
+.red #perfil .identidad{border-color:color-mix(in srgb,var(--perfil) 42%,transparent);background:radial-gradient(ellipse at top left,color-mix(in srgb,var(--perfil) 14%,transparent),transparent 50%),#11162b}
+.red .vistaPerfil{display:flex;align-items:center;text-align:left;gap:17px;margin-bottom:12px}
+.red #avatar svg{width:68px;margin:0;filter:drop-shadow(0 0 16px color-mix(in srgb,var(--perfil) 35%,transparent))}
+.red #resumen{font-size:24px;color:var(--perfil);margin:0}
+.red #perfil input,.red #perfil .partida button{width:100%;margin:0}
+.red #perfil .partida{display:flex;flex-direction:column;justify-content:center;gap:14px;background:radial-gradient(ellipse at top right,#583c905c,transparent 65%),#11142a}
+.red #perfil .partida :is(p,h2){margin:0}
+.red #perfil .partida input{flex:none;text-align:center;text-transform:uppercase;font:700 20px Space;letter-spacing:.1em}
+.red .separador{display:flex;align-items:center;gap:10px;color:#b6bddc;font-size:14px;margin:10px 0}
+.separador:before,.separador:after{content:"";height:1px;background:#ffffff25;flex:1}
+.red .atributo{display:flex;justify-content:space-between;align-items:center;margin:12px 0 6px}
+.red .atributo label,.red .atributo select{border:0;background:transparent;padding:3px;flex:none}
+.red .atributo select{color:var(--perfil);font-weight:600}
+.red .atributo option{background:#121527;color:white}
+.red #perfil button[data-campo]{border-radius:10px;padding:4px;display:grid;place-items:center;background:#070e23a6;min-height:38px}
+.red #perfil button[aria-pressed=true]{border:2px solid var(--perfil);background:#ffffff18}
+.red #perfil .figuras svg{width:30px;margin:0}
+.red #perfil .tintas i{width:100%;height:24px}
+.red #perfil .tintas button[aria-pressed=true] i:after{content:"✓";font-weight:900;color:#0c1326}
+.red .codigo{font-family:Space}
+main .proyectil{width:86px;height:43px;filter:drop-shadow(0 0 10px #ff7846);z-index:50}
+.proyectil.espada{filter:drop-shadow(0 0 9px #64dfff)}
+main .proyectil svg{width:100%;height:100%;margin:0}
+.chispa{position:absolute;top:58%;left:50%;width:14px;height:3px;pointer-events:none;box-shadow:0 0 8px #ffd992;border-radius:50%}
+@media(prefers-reduced-motion:no-preference){
+ .hit{animation:sacudir .38s ease-out}
+ .entra .versus span{animation:entradaVs .35s ease-out}
+ .entra .versus span:last-child{--origen:20px}
+ @keyframes entradaVs{from{opacity:0;transform:translateX(var(--origen,-20px))}}
+ @keyframes sacudir{20%{transform:translateX(-5px);background:#8d3048}45%{transform:translateX(5px)}75%{transform:translateX(-2px)}}
+}
+@media(max-width:700px){
+ .red #perfil{grid-template-columns:minmax(0,1fr);gap:12px}
+ .red #perfil .panel{padding:14px}
+ .red #perfil .partida{gap:10px}
+ .red #perfil .tintas{grid-template-columns:repeat(8,minmax(0,1fr))}
+ .red #avatar svg{width:50px}
+ .versus{gap:6px}
+ .versus span{padding:7px 3px;font-size:14px;flex-direction:column}
+ .versus svg{width:24px;margin:0}
+ .red main[data-fase=pregunta] .grupo,#opciones .entradas{grid-template-columns:1fr;gap:6px}
+ .red .poderes button{padding:8px}
+ .red .modos button{padding:14px}
+}
+
+.vidas span{color:#ff91ac;letter-spacing:.25em}
+.palabras{display:flex;justify-content:center;flex-wrap:wrap;gap:8px}
+.palabras span,.arbitro,.guardada{display:inline-block;border:1px solid #83f7d14a;border-radius:24px;padding:6px 15px;color:#adf9e6;background:#15433f66}
+.arbitro{background:#64391f55;border-color:#ffce7659;color:#ffd088}
+#cifras select,.red [data-accion=numero] input{font:700 24px Space;text-align:center;color:#acecfe;background:#0a1021;border-color:#73becc66;font-variant-numeric:tabular-nums}
+.red [data-accion=numero] input::placeholder{font-size:16px}
+main[data-fase=serie] progress{accent-color:#73f4d9;width:min(500px,80%);height:18px}
+main[data-fase=mentiroso] .panel h2,.reto{padding:16px;border-radius:14px;background:linear-gradient(120deg,#50274366,#241f46);border:1px solid #ffb79442}

@@ -27,32 +27,59 @@ const notas={
  poder:[440,659,880],ataque:[196,147,98,392,784],duelo:[220,330,220,494],
  marca:[720],alarma:[294,196,147],victoria:[392,523,659,784,659,784,1047,1319]
 }
+const claveAudio=(typeof clave==='undefined'?'lps-round-dados-v1':clave)+'-audio'
 let sonido=false,audioCtx,canal,anterior
-try{sonido=localStorage.getItem(clave+'-audio')==='si'}catch{}
-function tocar(evento){
+try{sonido=localStorage.getItem(claveAudio)==='si'}catch{}
+function prepararAudio(){
  if(!sonido)return
  try{
-  audioCtx??=new AudioContext()
-  const ctx=audioCtx
-  if(ctx.state==='suspended')ctx.resume().catch(()=>{})
-  if(!canal){canal=ctx.createGain();canal.connect(ctx.destination)}
-  const paso=evento==='victoria'?.126:.078
-  notas[evento].forEach((frecuencia,i)=>{
-   const t=ctx.currentTime+paso*i,o=ctx.createOscillator(),v=ctx.createGain()
-   o.type=['mal','ataque','duelo'].includes(evento)?'triangle':'sine'
-   o.frequency.setValueAtTime(frecuencia,t)
-   v.gain.setValueAtTime(.0001,t)
-   v.gain.exponentialRampToValueAtTime(evento==='marca'?.032:.085,t+.012)
-   v.gain.exponentialRampToValueAtTime(.0001,t+paso*2.8)
-   o.connect(v);v.connect(canal);o.start(t);o.stop(t+paso*3)
-  })
+  audioCtx??=new (window.AudioContext||window.webkitAudioContext)()
+  if(audioCtx.state==='suspended')audioCtx.resume().catch(()=>{})
+  if(!canal){
+   canal=audioCtx.createGain()
+   canal.gain.value=.65
+   canal.connect(audioCtx.destination)
+  }
  }catch{sonido=false}
+}
+if(typeof document!=='undefined'){
+ document.addEventListener('pointerdown',prepararAudio)
+ document.addEventListener('keydown',prepararAudio)
+}
+function tocar(evento){
+ prepararAudio()
+ if(!sonido||!canal)return
+ const ctx=audioCtx
+ function voz(tipo,de,a,inicio,duracion,volumen){
+  const t=ctx.currentTime+inicio,o=ctx.createOscillator(),v=ctx.createGain()
+  o.type=tipo
+  o.frequency.setValueAtTime(de,t)
+  o.frequency.exponentialRampToValueAtTime(a,t+duracion)
+  v.gain.setValueAtTime(.0001,t)
+  v.gain.exponentialRampToValueAtTime(volumen,t+.009)
+  v.gain.exponentialRampToValueAtTime(.0001,t+duracion)
+  o.connect(v);v.connect(canal);o.start(t);o.stop(t+duracion+.01)
+ }
+ if(evento==='despegue')return voz('triangle',85,1300,0,.72,.22)
+ if(evento==='filo'){
+  voz('sine',1680,410,0,.43,.085)
+  return voz('triangle',2100,840,.06,.38,.05)
+ }
+ if(evento==='impacto'){
+  voz('triangle',300,37,0,.48,.32)
+  return voz('sine',900,150,.012,.12,.16)
+ }
+ const paso=evento==='victoria'?.135:.083
+ notas[evento]?.forEach((hz,i)=>{
+  voz('sine',hz*1.01,hz,paso*i,.36,evento==='marca'?.04:.115)
+  if(evento!=='marca')voz('triangle',hz/2,hz/2,paso*i,.25,.052)
+ })
 }
 function cambiarSonido(){
  sonido=!sonido
  if(!sonido&&canal){canal.disconnect();canal=null}
  if(sonido)tocar('poder')
- try{localStorage.setItem(clave+'-audio',sonido?'si':'no')}catch{}
+ try{localStorage.setItem(claveAudio,sonido?'si':'no')}catch{}
  cabecera()
 }
 function festejar(cantidad){
@@ -85,7 +112,7 @@ function efectos(){
    if(!dif)return
    const ficha=main.querySelector('[data-jugador="'+p.i+'"]')
    if(dif<0&&g.ataque!=null&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-    animarAtaque(ficha,prev.saldos[p.i],dif)
+    animarAtaque(ficha,prev.saldos[p.i],dif,g.t,g.golpe)
     return
    }
    ficha.classList.add(dif>0?'sube':'baja')
@@ -102,40 +129,58 @@ function efectos(){
  else if(cambio||g.du?.k!==prev.k)tocar('turno')
 }
 
-function animarAtaque(ficha,antes,dif){
+function animarAtaque(ficha,antes,dif,atacante,vuelo){
  const saldo=ficha.querySelector('strong')
  const final=saldo.textContent
- saldo.textContent=antes+' pts'
  const centro=el=>{
   const r=el.getBoundingClientRect()
   return [r.left+r.width/2,r.top+r.height/2]
  }
  const [x,y]=centro(saldo)
- const [a,b]=centro(main.querySelector('[data-jugador="'+g.t+'"] h3'))
- const vuelo=g.golpe
- const dx=vuelo?a-x:0,dy=vuelo?b-y:-Math.max(y,180)-50
+ const [a,b]=centro(main.querySelector('[data-jugador="'+atacante+'"] h3'))
  const icono=document.createElement('span')
- icono.className='proyectil'
+ icono.className='proyectil '+(vuelo?'cohete':'espada')
  icono.setAttribute('aria-hidden','true')
- icono.textContent=vuelo?'🚀':'🗡️'
+ icono.innerHTML=vuelo?
+  '<svg viewBox="0 0 112 56"><path fill="#ff5851" d="M41 18 1 28l40 10 28-10Z"/><path fill="#ffe48c" d="M49 20 16 28l33 8Z"/><path fill="#fa4568" d="m69 15-32-14 8 20v14l-8 20 32-14Z"/><path fill="#ecf8ff" d="M42 18Q77 3 110 28 77 53 42 38Z"/><path fill="#8aa6d7" d="M42 31q31 12 68-3Q77 53 42 38Z"/><path fill="#ff4568" d="M89 16q13 4 21 12-8 8-21 12Z"/><circle cx="73" cy="27" r="9" fill="#1b2853"/><circle cx="73" cy="27" r="6" fill="#64ecff"/></svg>':
+  '<svg viewBox="0 0 112 56"><path fill="#e4ffff" d="M32 18h57l22 10-22 10H32Z"/><path fill="#59aaff" d="M32 28h79L89 38H32Z"/><path stroke="#2672ed" stroke-width="3" d="M34 28h56"/><path stroke="#ffd37b" stroke-width="8" d="M4 28h28M24 4l10 14v20L24 52"/><path stroke="#683167" stroke-width="7" d="M8 28h17"/><circle fill="#fff" cx="32" cy="28" r="6"/></svg>'
  main.append(icono)
  const [ox,oy]=centro(icono)
  icono.style.left=x-ox+'px'
  icono.style.top=y-oy+'px'
- const giro=vuelo?Math.atan2(-dy,-dx)*180/Math.PI+45:45
- const paso=(u,v,r)=>({transform:'translate('+u+'px,'+v+'px) rotate('+r+'deg)'})
- const trayectoria=[paso(dx,dy,giro)]
- if(vuelo)trayectoria.push(paso(dx/2,dy/2-38,giro))
- trayectoria.push(paso(0,0,giro))
- icono.animate(trayectoria,{duration:650,easing:'ease-in'}).onfinish=()=>{
+ const dx=vuelo?a-x:54,dy=vuelo?b-y:-Math.max(110,Math.min(y,260))
+ const paso=(u,v,r)=>({transform:'translate('+u+'px,'+v+'px) rotate('+r+'deg) translateX(-34px)'})
+ const frames=Array.from({length:25},(_,i)=>{
+  const t=i/24,h=vuelo?Math.min(75,Math.max(15,y*.35)):0
+  return paso(dx*(1-t),dy*(1-t)-4*h*t*(1-t),Math.atan2(-dy-4*h*(1-2*t),-dx)*180/Math.PI+(vuelo?0:-120*(1-t)))
+ })
+ saldo.textContent=antes+' pts'
+ tocar(vuelo?'despegue':'filo')
+ icono.animate(frames,{duration:vuelo?680:510,easing:'ease-in',fill:'forwards'}).onfinish=()=>{
   if(!icono.isConnected)return
+  icono.remove()
   saldo.textContent=final
   ficha.classList.add('baja','hit')
-  icono.textContent=vuelo?'💥':'✨'
-  icono.animate([{transform:'scale(.5)'},{transform:'scale(2)'},{transform:'scale(2.6)',opacity:0}],420).onfinish=()=>icono.remove()
+  tocar('impacto')
   const etiqueta=document.createElement('span')
   etiqueta.className='delta'
   etiqueta.textContent=dif
   ficha.append(etiqueta)
+  for(let i=0;i<14;i++){
+   const chispa=document.createElement('i')
+   chispa.className='chispa'
+   chispa.style.background=i%2?'white':vuelo?'#ffad46':'#67eaff'
+   ficha.append(chispa)
+   const r=i*360/14
+   chispa.animate([{transform:'rotate('+r+'deg) translateX(4px)'},{transform:'rotate('+r+'deg) translateX('+(42+i%4*9)+'px)',opacity:0}],450).onfinish=()=>chispa.remove()
+  }
  }
+}
+
+function versus(ids,jugadores,activo){
+ const lado=i=>{
+  const p=jugadores[i],perfil=p.perfil||perfilBase(i)
+  return '<span style="--equipo:'+paletas[perfil.paleta][1]+'" class="'+(activo===i?'responde':'')+'">'+avatar(i,perfil)+esc(p.nombre)+'</span>'
+ }
+ return '<div class="versus">'+lado(ids[0])+'<b>VS</b>'+lado(ids[1])+'</div>'
 }

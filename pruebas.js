@@ -40,7 +40,7 @@ if(typeof document==='undefined'){
    if(matchMedia('(prefers-reduced-motion: reduce)').matches)return
    const ficha=main.querySelector('[data-jugador="'+id+'"]')
    const efecto=main.querySelector('.proyectil')
-   if(efecto?.textContent!==icono||ficha.querySelector('strong').textContent!==g.ps[id].score+costoAtaque+' pts')throw Error('Inicio del ataque '+icono)
+   if(!efecto?.classList.contains(icono==='🚀'?'cohete':'espada')||!efecto.querySelector('svg')||ficha.querySelector('strong').textContent!==g.ps[id].score+costoAtaque+' pts')throw Error('Inicio del ataque '+icono)
    const animacion=efecto.getAnimations()[0]
    await new Promise((resolve,reject)=>{
     const limite=setTimeout(()=>reject(Error('Sin evento de impacto '+icono)),3000)
@@ -205,7 +205,7 @@ function probar(){
    $('#sortear').click()
    $('.editor .acciones button').click()
    $('#inicio .primario').click()
-   ok(g.ps[0].perfil.figura===17&&g.ps[0].perfil.paleta===11&&$('[data-jugador="0"] [data-figura="17"]'),'personalización')
+   ok(g.ps[0].perfil.figura===17&&g.ps[0].perfil.paleta===paletas.length-1&&$('[data-jugador="0"] [data-figura="17"]'),'personalización')
    dibujar()
    ok(g.ps.length===j&&document.querySelectorAll('[data-jugador]').length===j,'alta '+j)
    ok($('#relojSala').textContent===j*15+':00','reloj visible')
@@ -450,6 +450,15 @@ function probar(){
  }
  for(const tema of ['GOTY','Jujutsu Kaisen'])ok(banco.slice(1360,1460).filter(c=>c.tema===tema).length===50,'ronda 11 · '+tema)
  const prioritarios=[1,2,3,6,7,8,11,13,14,15,20]
+ const ronda14=banco.slice(1660,1760)
+ for(let d=0;d<4;d++){
+  const lote=ronda14.filter(c=>c.d===d)
+  ok(lote.length===25&&lote.every((c,j)=>c.id===d+'-'+(415+j)),'ronda 14 e identificadores '+d)
+ }
+ for(const tema of prioritarios){
+  const cantidad=ronda14.filter(c=>c.tema===temas[tema-1]).length
+  ok(cantidad===9||cantidad===10,'distribución ronda 14 '+tema)
+ }
  const ronda13=banco.slice(1560,1660)
  for(let d=0;d<4;d++){
   const lote=ronda13.filter(c=>c.d===d)

@@ -51,7 +51,7 @@ function elegirNumero(){
  '<p><button class="primario" disabled>Confirmar</button></p></form>'
 }
 function vistaDuelo(){
- const u=g.du,c=carta(),k=u.k,id=u.ids[k],vs='<div class="vs">'+u.ids.map(i=>'<span style="color:'+colorJugador(i)+'">'+nombre(i)+'</span>').join(' ⚡ ')+'</div>'
+ const u=g.du,c=carta(),k=u.k,id=u.ids[k],vs=versus(u.ids,g.ps,id)
  const turno='<h2>'+nombre(id)+'</h2>'
  switch(g.fase){
  case 'igual':return vs+'<h2>Empate</h2>'+u.prev+boton('Desempatar',"g.fase='numero'")

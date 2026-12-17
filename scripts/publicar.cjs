@@ -22,6 +22,10 @@ function incluirImagenes(dir) {
 }
 for (const dir of ['arte', 'fotos', 'galeria']) incluirImagenes(dir)
 
+for (const tipo of ['space-grotesk','outfit']) {
+  archivos.add('arte/'+tipo+'.woff2')
+  archivos.add('arte/'+tipo+'-LICENSE.txt')
+}
 const catalogo = vm.runInNewContext(leer('catalogo.js') + '\ngaleriaLPS')
 const referencias = new Set([
   ...catalogo.fondos,

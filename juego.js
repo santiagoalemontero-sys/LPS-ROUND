@@ -229,7 +229,7 @@ function pintar(){
  let c=g&&carta()
  const escena=g&&!['fin','temas','mentiroso'].includes(g.fase)?paisaje(c):''
  const rotulo=c&&!escena&&!['privado','temas','mentiroso'].includes(g.fase)?'<small>'+c.tema+' · '+c.tipo+'</small>':''
- main.innerHTML=!g?inicio():g.fase==='fin'?finalHTML():marcadores()+avance()+'<section class="panel '+(c?'d'+c.d:'')+'">'+escena+rotulo+(c&&!g.finalistas&&!['mentiroso','resultado'].includes(g.fase)&&!(g.tipo===mentiroso&&g.fase==='temas')?'<small class="valor">+'+premio()+' pts</small>':'')+panel()+'</section>'
+ main.innerHTML=!g?inicio():g.fase==='fin'?finalHTML():marcadores()+avance()+'<section class="panel '+(c?'d'+c.d:'')+'">'+escena+rotulo+(c&&!g.finalistas&&!['mentiroso','resultado'].includes(g.fase)&&!(g.tipo===mentiroso&&g.fase==='temas')?'<small class="valor">+'+premio()+' pts</small>':'')+(g.du?.ids&&['mentiroso','privado'].includes(g.fase)?versus(g.du.ids,g.ps,g.du.ids[g.du.k]):'')+panel()+'</section>'
  mostrarTiempoPregunta()
  efectos()
  if(g?.fase==='mentiroso'){

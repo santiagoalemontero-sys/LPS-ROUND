@@ -5,7 +5,11 @@ const paletas=[
  ['Menta',colores[0],'#129fb0'],['Lavanda',colores[1],'#7851df'],['Coral',colores[2],'#e4426c'],
  ['Glaciar',colores[3],'#4065e4'],['Miel',colores[4],'#ed7828'],['Chicle',colores[5],'#a73fbe'],
  ['Lima','#d3ff67','#2ab566'],['Volcán','#ff826d','#ffbe36'],['Aurora','#66f4ff','#bd52ff'],
- ['Perla','#f2f6ff','#8595bd'],['Atardecer','#ffb770','#e451a8'],['Sandía','#ff91ac','#30bc94']
+ ['Perla','#f2f6ff','#8595bd'],['Atardecer','#ffb770','#e451a8'],['Sandía','#ff91ac','#30bc94'],
+ ['Cobalto','#809dff','#2b42c8'],['Mango','#ffad42','#ef543c'],['Bosque','#58e79d','#006654'],
+ ['Órbita','#d194ff','#6b32dc'],['Cereza','#ff577a','#b41254'],['Océano','#30d4f6','#1558ba'],
+ ['Ácido','#e6ff47','#75ad1b'],['Cobre','#eda77d','#883153'],['Niebla','#b3cce0','#51698f'],
+ ['Neón','#ff62ed','#7d2cbb'],['Sol','#fff272','#ed9626'],['Turquesa','#32d3bd','#075e89']
 ]
 const personajes=['Antena','Lince','Invasor','Androide','Corona','Centinela',
  'Conejo','Fantasma','Búho','Ninja','Pulpo','Rana','Astronauta','Dragón','Mago','Panda','Murciélago','Pingüino']
