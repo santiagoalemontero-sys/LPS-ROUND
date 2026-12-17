@@ -1,0 +1,535 @@
+[
+  {
+    "nombre": "Serylda",
+    "videojuego": "League of Legends",
+    "tema_del_banco": "League of Legends",
+    "entrega": "League of Legends",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "league_of_legends__serylda.webp",
+    "ruta": "galeria/03/league_of_legends__serylda.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-9",
+        "pregunta": "¿Qué hermana de Lissandra y Avarosa da nombre a un objeto de penetración de armadura en LoL?",
+        "respuesta_correcta": "Serylda",
+        "entrega": "League of Legends"
+      }
+    ],
+    "motivo": "Encontré diseños de fans identificados como Serylda, pero no un retrato canónico individual verificable.",
+    "id_revision": 11
+  },
+  {
+    "nombre": "Asistencia de gol",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__asistencia_de_gol.webp",
+    "ruta": "galeria/04/rocket_league__asistencia_de_gol.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-13",
+        "pregunta": "¿Qué acción se registra como asistencia en Rocket League?",
+        "respuesta_correcta": "Dar el último pase de gol",
+        "entrega": "Rocket League"
+      }
+    ],
+    "motivo": "Las capturas muestran el gol pero no la notificación de asistencia.",
+    "id_revision": 15
+  },
+  {
+    "nombre": "Avery Quinn",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "subnautica__avery_quinn.webp",
+    "ruta": "galeria/05/subnautica__avery_quinn.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-170",
+        "pregunta": "¿Quién capitanea la Sunbeam en el primer Subnautica?",
+        "respuesta_correcta": "Avery Quinn",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "No encontré un retrato identificable de este personaje; se oye en una comunicación.",
+    "id_revision": 36
+  },
+  {
+    "nombre": "Capitán Hollister",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "subnautica__capitan_hollister.webp",
+    "ruta": "galeria/05/subnautica__capitan_hollister.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-17",
+        "pregunta": "¿Quién era el capitán del Aurora?",
+        "respuesta_correcta": "Hollister",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "No encontré un retrato identificable del capitán.",
+    "id_revision": 37
+  },
+  {
+    "nombre": "Paul Torgal",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "subnautica__paul_torgal.webp",
+    "ruta": "galeria/05/subnautica__paul_torgal.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-18",
+        "pregunta": "¿A qué familia pertenecían Paul y Bart, supervivientes de la Degasi?",
+        "respuesta_correcta": "Torgal",
+        "entrega": "Subnautica"
+      },
+      {
+        "id": "0-196",
+        "pregunta": "¿Qué relación familiar tenían Paul y Bart Torgal en Subnautica?",
+        "respuesta_correcta": "Padre e hijo",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "No localicé un retrato identificable; las grabaciones de PDA no son un retrato.",
+    "id_revision": 40
+  },
+  {
+    "nombre": "P30",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil 5",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "resident_evil_5__p30.webp",
+    "ruta": "galeria/06/resident_evil_5__p30.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-196",
+        "pregunta": "¿Qué nombre en clave tiene la sustancia que controla a Jill mediante el dispositivo de su pecho en Resident Evil 5?",
+        "respuesta_correcta": "P30",
+        "entrega": "Resident Evil 5"
+      }
+    ],
+    "motivo": "Las referencias muestran el dispositivo o réplicas, sin identificar visualmente la sustancia P30.",
+    "id_revision": 48
+  },
+  {
+    "nombre": "Dulvey",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil 7: Biohazard",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "resident_evil_7_biohazard__dulvey.webp",
+    "ruta": "galeria/06/resident_evil_7_biohazard__dulvey.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-146",
+        "pregunta": "¿Cómo se llama el pueblo ficticio de Luisiana donde se desarrolla Resident Evil 7?",
+        "respuesta_correcta": "Dulvey",
+        "entrega": "Resident Evil 7: Biohazard"
+      }
+    ],
+    "motivo": "No pude verificar una vista del pueblo de Dulvey distinta de la zona de la residencia Baker.",
+    "id_revision": 49
+  },
+  {
+    "nombre": "Custom Night - New & Shiny",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "Five Nights at Freddy’s 2",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "five_nights_at_freddy_s_2__custom_night_new_shiny.webp",
+    "ruta": "galeria/07/five_nights_at_freddy_s_2__custom_night_new_shiny.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-271",
+        "pregunta": "FNaF 2 · En la Custom Night, ¿cuántos personajes tienen un valor de IA positivo en New & Shiny?",
+        "respuesta_correcta": "5",
+        "entrega": "Five Nights at Freddy’s 2"
+      }
+    ],
+    "motivo": "Las capturas de Golden Freddy o diseños modificados no corresponden al menú original New & Shiny.",
+    "id_revision": 55
+  },
+  {
+    "nombre": "Bad Trip",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac: Rebirth",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "the_binding_of_isaac_rebirth__bad_trip.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_rebirth__bad_trip.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-198",
+        "pregunta": "Si Isaac tiene solo medio corazón rojo y nada más de salud, ¿cómo actúa la píldora Bad Trip en Rebirth?",
+        "respuesta_correcta": "Full Health",
+        "entrega": "The Binding of Isaac: Rebirth"
+      }
+    ],
+    "motivo": "Los colores de las píldoras varían por partida; no encontré una captura inequívoca del efecto Bad Trip.",
+    "id_revision": 60
+  },
+  {
+    "nombre": "Pretty Fly",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac: Rebirth",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "the_binding_of_isaac_rebirth__pretty_fly.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_rebirth__pretty_fly.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-198",
+        "pregunta": "¿Qué efecto produce la píldora Pretty Fly en Isaac: Rebirth?",
+        "respuesta_correcta": "Añade una mosca orbital",
+        "entrega": "The Binding of Isaac: Rebirth"
+      },
+      {
+        "id": "2-199",
+        "pregunta": "¿Cuántas moscas orbitales puede acumular como máximo Isaac usando solo píldoras Pretty Fly en Rebirth?",
+        "respuesta_correcta": "3",
+        "entrega": "The Binding of Isaac: Rebirth"
+      }
+    ],
+    "motivo": "La página de Pretty Fly documenta el efecto, pero no presenta un sprite inequívocamente identificado como la mosca de la píldora.",
+    "id_revision": 64
+  },
+  {
+    "nombre": "Icono de velocidad de movimiento",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac Repentance",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "the_binding_of_isaac_repentance__icono_de_velocidad_de_movimiento.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_repentance__icono_de_velocidad_de_movimiento.webp",
+    "estado": "imagen_incorrecta",
+    "preguntas_asociadas": [
+      {
+        "id": "0-29",
+        "pregunta": "¿Qué atributo de Isaac representa el icono de una bota en las estadísticas de Repentance?",
+        "respuesta_correcta": "Velocidad de movimiento",
+        "entrega": "The Binding of Isaac Repentance"
+      }
+    ],
+    "motivo": "Se encontró el archivo Speed Stat Icon, pero su fecha y diseño no permiten confirmar la variante exacta de Repentance. La comparativa anterior es de un mod.",
+    "id_revision": 66,
+    "archivo_en_revision": "revision_complemento_2/galeria/08/the_binding_of_isaac_repentance__icono_de_velocidad_de_movimiento.webp"
+  },
+  {
+    "nombre": "Stevie",
+    "videojuego": "Grand Theft Auto",
+    "tema_del_banco": "Grand Theft Auto",
+    "entrega": "Grand Theft Auto IV",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "grand_theft_auto_iv__stevie.webp",
+    "ruta": "galeria/09/grand_theft_auto_iv__stevie.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-98",
+        "pregunta": "En GTA IV, ¿quién le envía a Niko mensajes de texto con fotos de vehículos para entregar en un garaje de Bohan?",
+        "respuesta_correcta": "Stevie",
+        "entrega": "Grand Theft Auto IV"
+      }
+    ],
+    "motivo": "No localicé un retrato verificable de Stevie.",
+    "id_revision": 68
+  },
+  {
+    "nombre": "Water sausages",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "undertale__water_sausages.webp",
+    "ruta": "galeria/12/undertale__water_sausages.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-178",
+        "pregunta": "¿Cómo llama el texto en inglés de Undertale a las plantas alargadas del pasillo de la casa de Toriel después de conocer su nombre?",
+        "respuesta_correcta": "Water sausages",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "No pude verificar que la planta mostrada sea la del pasillo de la casa de Toriel.",
+    "id_revision": 88
+  },
+  {
+    "nombre": "Ataque azul claro",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "undertale__ataque_azul_claro.webp",
+    "ruta": "galeria/12/undertale__ataque_azul_claro.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-45",
+        "pregunta": "¿Cómo se evitan los ataques azules claros en Undertale?",
+        "respuesta_correcta": "Quedándose quieto",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "Las capturas localizadas correspondían a recreaciones de fans o no mostraban un ataque azul claro verificable.",
+    "id_revision": 90
+  },
+  {
+    "nombre": "Mew Mew Kissy Cutie",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "undertale__mew_mew_kissy_cutie.webp",
+    "ruta": "galeria/12/undertale__mew_mew_kissy_cutie.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-126",
+        "pregunta": "En Undertale, ¿cómo se llama el programa de anime que entusiasma a Alphys durante el concurso de Mettaton?",
+        "respuesta_correcta": "Mew Mew Kissy Cutie",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "Las referencias encontradas corresponden a Mew Mew Kissy Cutie 2, no a la escena del concurso indicada.",
+    "id_revision": 92
+  },
+  {
+    "nombre": "Pelota de goma",
+    "videojuego": "Naruto",
+    "tema_del_banco": "Naruto",
+    "entrega": "Naruto",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "naruto__pelota_de_goma.webp",
+    "ruta": "galeria/14/naruto__pelota_de_goma.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-207",
+        "pregunta": "¿Qué objeto debe reventar Naruto en la segunda etapa del entrenamiento del Rasengan?",
+        "respuesta_correcta": "Una pelota de goma",
+        "entrega": "Naruto"
+      }
+    ],
+    "motivo": "La imagen localizada en Plex pertenece a un episodio posterior y no permite certificar la pelota de goma de la segunda etapa.",
+    "id_revision": 102
+  },
+  {
+    "nombre": "DJVI",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash__djvi.webp",
+    "ruta": "galeria/16/geometry_dash__djvi.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-184",
+        "pregunta": "¿Quién compuso Back On Track en Geometry Dash?",
+        "respuesta_correcta": "DJVI",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "Solo se localizaron logotipos y portadas musicales, no retrato comprobable.",
+    "id_revision": 107
+  },
+  {
+    "nombre": "Step",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash__step.webp",
+    "ruta": "galeria/16/geometry_dash__step.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-184",
+        "pregunta": "¿Quién aparece como artista de la pista Polargeist de Geometry Dash?",
+        "respuesta_correcta": "Step",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "No se encontró fotografía atribuible con seguridad al músico.",
+    "id_revision": 114
+  },
+  {
+    "nombre": "Waterflame",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash__waterflame.webp",
+    "ruta": "galeria/16/geometry_dash__waterflame.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-114",
+        "pregunta": "¿Quién compuso la música de Electroman Adventures en Geometry Dash?",
+        "respuesta_correcta": "Waterflame",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "No pude obtener una fotografía comprobable del músico.",
+    "id_revision": 115
+  },
+  {
+    "nombre": "Waterflame",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash World",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash_world__waterflame.webp",
+    "ruta": "galeria/16/geometry_dash_world__waterflame.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-206",
+        "pregunta": "¿Quién compuso Space Pirates para Geometry Dash World?",
+        "respuesta_correcta": "Waterflame",
+        "entrega": "Geometry Dash World"
+      }
+    ],
+    "motivo": "No pude obtener una fotografía comprobable del músico.",
+    "id_revision": 117
+  },
+  {
+    "nombre": "Dave Johnston",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike (original)",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "counter_strike_original__dave_johnston.webp",
+    "ruta": "galeria/17/counter_strike_original__dave_johnston.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-131",
+        "pregunta": "¿Qué diseñador creó el Dust II original para Counter-Strike?",
+        "respuesta_correcta": "Dave Johnston",
+        "entrega": "Counter-Strike (original)"
+      }
+    ],
+    "motivo": "La página personal de Dave Johnston presenta un avatar ilustrado, no un retrato fotográfico verificable.",
+    "id_revision": 119
+  },
+  {
+    "nombre": "Glen Cooper",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike (original)",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "counter_strike_original__glen_cooper.webp",
+    "ruta": "galeria/17/counter_strike_original__glen_cooper.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-185",
+        "pregunta": "¿Quién diseñó el mapa Italy original de Counter-Strike usando el alias glenC?",
+        "respuesta_correcta": "Glen Cooper",
+        "entrega": "Counter-Strike (original)"
+      }
+    ],
+    "motivo": "No localicé un retrato verificable del creador.",
+    "id_revision": 120
+  },
+  {
+    "nombre": "Jaison Green (DigiChaos)",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike (original)",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "counter_strike_original__jaison_green_digichaos.webp",
+    "ruta": "galeria/17/counter_strike_original__jaison_green_digichaos.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-186",
+        "pregunta": "¿Qué alias utilizó Jaison Green al trabajar en las texturas del mapa Italy de Counter-Strike clásico?",
+        "respuesta_correcta": "DigiChaos",
+        "entrega": "Counter-Strike (original)"
+      }
+    ],
+    "motivo": "No localicé un retrato verificable del creador.",
+    "id_revision": 121
+  },
+  {
+    "nombre": "Bossfight",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "Geometry Dash SubZero",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash_subzero__bossfight.webp",
+    "ruta": "galeria/20/geometry_dash_subzero__bossfight.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-159",
+        "pregunta": "¿Qué artista compuso Nock Em para Geometry Dash SubZero?",
+        "respuesta_correcta": "Bossfight",
+        "entrega": "Geometry Dash SubZero"
+      }
+    ],
+    "motivo": "No localicé una fotografía verificable del productor Bossfight.",
+    "id_revision": 147
+  },
+  {
+    "nombre": "Nintendo EPD",
+    "videojuego": "Nintendo EPD",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__nintendo_epd.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__nintendo_epd.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-343",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló The Legend of Zelda: Breath of the Wild, ganador del GOTY en 2017?",
+        "respuesta_correcta": "Nintendo EPD",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "motivo": "No se verificó un logotipo propio de Nintendo EPD; el logotipo general de Nintendo no lo reemplaza.",
+    "id_revision": 172
+  },
+  {
+    "nombre": "Escuela de hechicería de Kioto",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "jujutsu_kaisen__escuela_de_hechicer_a_de_kioto.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__escuela_de_hechicer_a_de_kioto.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-352",
+        "pregunta": "Jujutsu Kaisen · ¿Qué ciudad representa la escuela rival en el intercambio?",
+        "respuesta_correcta": "Kioto",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "motivo": "La imagen encontrada se publicó como fondo de la escuela, pero no pude comprobar si es un fotograma oficial o una recreación de fans.",
+    "id_revision": 217
+  }
+]

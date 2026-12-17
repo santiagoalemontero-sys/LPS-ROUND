@@ -1,0 +1,4960 @@
+[
+  {
+    "nombre": "Midgard",
+    "videojuego": "God of War",
+    "tema_del_banco": "God of War",
+    "entrega": "God of War Ragnarök",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "god_of_war_ragnarok__midgard.webp",
+    "ruta": "galeria/01/god_of_war_ragnarok__midgard.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-317",
+        "pregunta": "God of War · ¿Qué estación prolongada domina Midgard al empezar Ragnarök?",
+        "respuesta_correcta": "Invierno",
+        "entrega": "God of War Ragnarök"
+      }
+    ],
+    "id_revision": 0
+  },
+  {
+    "nombre": "Muérdago",
+    "videojuego": "God of War",
+    "tema_del_banco": "God of War",
+    "entrega": "God of War (2018)",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "god_of_war_2018__muerdago.webp",
+    "ruta": "galeria/01/god_of_war_2018__muerdago.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-90",
+        "pregunta": "¿Qué planta rompe el encantamiento de Baldur en God of War (2018)?",
+        "respuesta_correcta": "Muérdago",
+        "entrega": "God of War (2018)"
+      }
+    ],
+    "motivo": "Las imágenes encontradas muestran a Atreus con otro objeto o una réplica no oficial; no se verificó el muérdago original.",
+    "id_revision": 1
+  },
+  {
+    "nombre": "Muspelheim",
+    "videojuego": "God of War",
+    "tema_del_banco": "God of War",
+    "entrega": "God of War (2018)",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "god_of_war_2018__muspelheim.webp",
+    "ruta": "galeria/01/god_of_war_2018__muspelheim.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-140",
+        "pregunta": "¿Qué reino de God of War (2018) alberga las pruebas de combate de la montaña de fuego?",
+        "respuesta_correcta": "Muspelheim",
+        "entrega": "God of War (2018)"
+      },
+      {
+        "id": "3-269",
+        "pregunta": "God of War (2018) · Para el trofeo «Trilingual», ¿de qué reinos aprendés los idiomas?",
+        "respuesta_correcta": "Muspelheim y Niflheim",
+        "entrega": "God of War (2018)"
+      }
+    ],
+    "id_revision": 2
+  },
+  {
+    "nombre": "Niflheim",
+    "videojuego": "God of War",
+    "tema_del_banco": "God of War",
+    "entrega": "God of War (2018)",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "god_of_war_2018__niflheim.webp",
+    "ruta": "galeria/01/god_of_war_2018__niflheim.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-269",
+        "pregunta": "God of War (2018) · Para el trofeo «Trilingual», ¿de qué reinos aprendés los idiomas?",
+        "respuesta_correcta": "Muspelheim y Niflheim",
+        "entrega": "God of War (2018)"
+      }
+    ],
+    "id_revision": 3
+  },
+  {
+    "nombre": "Týr",
+    "videojuego": "God of War",
+    "tema_del_banco": "God of War",
+    "entrega": "God of War (2018)",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "god_of_war_2018__tyr.webp",
+    "ruta": "galeria/01/god_of_war_2018__tyr.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-234",
+        "pregunta": "God of War · ¿Quién da nombre al templo con una sala para viajar entre reinos?",
+        "respuesta_correcta": "Týr",
+        "entrega": "God of War (2018)"
+      }
+    ],
+    "id_revision": 4
+  },
+  {
+    "nombre": "Garm",
+    "videojuego": "God of War",
+    "tema_del_banco": "God of War",
+    "entrega": "God of War Ragnarök",
+    "categoria": "Jefe",
+    "nombre_archivo_esperado": "god_of_war_ragnarok__garm.webp",
+    "ruta": "galeria/01/god_of_war_ragnarok__garm.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-115",
+        "pregunta": "¿Qué lobo libera Atreus en Helheim en God of War Ragnarök antes de que se abran grietas entre reinos?",
+        "respuesta_correcta": "Garm",
+        "entrega": "God of War Ragnarök"
+      }
+    ],
+    "id_revision": 5
+  },
+  {
+    "nombre": "Iðunn’s Orchard",
+    "videojuego": "God of War",
+    "tema_del_banco": "God of War",
+    "entrega": "God of War (2018)",
+    "categoria": "Trofeo",
+    "nombre_archivo_esperado": "god_of_war_2018__i_unn_s_orchard.webp",
+    "ruta": "galeria/01/god_of_war_2018__i_unn_s_orchard.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-265",
+        "pregunta": "God of War (2018) · Para el trofeo «Iðunn’s Orchard», ¿qué atributo llevás al máximo?",
+        "respuesta_correcta": "salud",
+        "entrega": "God of War (2018)"
+      }
+    ],
+    "id_revision": 6
+  },
+  {
+    "nombre": "Quick Tempered",
+    "videojuego": "God of War",
+    "tema_del_banco": "God of War",
+    "entrega": "God of War (2018)",
+    "categoria": "Trofeo",
+    "nombre_archivo_esperado": "god_of_war_2018__quick_tempered.webp",
+    "ruta": "galeria/01/god_of_war_2018__quick_tempered.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-283",
+        "pregunta": "God of War (2018) · Para el trofeo «Quick Tempered», ¿qué medidor ampliás al máximo?",
+        "respuesta_correcta": "ira",
+        "entrega": "God of War (2018)"
+      }
+    ],
+    "id_revision": 7
+  },
+  {
+    "nombre": "All Will Fall",
+    "videojuego": "God of War",
+    "tema_del_banco": "God of War",
+    "entrega": "God of War (2018)",
+    "categoria": "Trofeo",
+    "nombre_archivo_esperado": "god_of_war_2018__all_will_fall.webp",
+    "ruta": "galeria/01/god_of_war_2018__all_will_fall.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-283",
+        "pregunta": "God of War (2018) · Para el trofeo «All Will Fall», ¿cuántos enemigos debés eliminar?",
+        "respuesta_correcta": "1000",
+        "entrega": "God of War (2018)"
+      }
+    ],
+    "id_revision": 8
+  },
+  {
+    "nombre": "LOUD",
+    "videojuego": "VALORANT",
+    "tema_del_banco": "VALORANT",
+    "entrega": "VALORANT",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "valorant__loud.webp",
+    "ruta": "galeria/02/valorant__loud.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-5",
+        "pregunta": "¿Qué organización ganó Champions 2022 en Estambul?",
+        "respuesta_correcta": "LOUD",
+        "entrega": "VALORANT"
+      }
+    ],
+    "id_revision": 9
+  },
+  {
+    "nombre": "Kingdom Corporation",
+    "videojuego": "VALORANT",
+    "tema_del_banco": "VALORANT",
+    "entrega": "VALORANT",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "valorant__kingdom_corporation.webp",
+    "ruta": "galeria/02/valorant__kingdom_corporation.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-6",
+        "pregunta": "¿Qué empresa del universo de VALORANT está detrás de numerosos centros de explotación de radianita en Tierra Alfa?",
+        "respuesta_correcta": "Kingdom Corporation",
+        "entrega": "VALORANT"
+      }
+    ],
+    "id_revision": 10
+  },
+  {
+    "nombre": "Serylda",
+    "videojuego": "League of Legends",
+    "tema_del_banco": "League of Legends",
+    "entrega": "League of Legends",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "league_of_legends__serylda.webp",
+    "ruta": "galeria/03/league_of_legends__serylda.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-9",
+        "pregunta": "¿Qué hermana de Lissandra y Avarosa da nombre a un objeto de penetración de armadura en LoL?",
+        "respuesta_correcta": "Serylda",
+        "entrega": "League of Legends"
+      }
+    ],
+    "motivo": "Encontré diseños de fans identificados como Serylda, pero no un retrato canónico individual verificable.",
+    "id_revision": 11
+  },
+  {
+    "nombre": "DRX",
+    "videojuego": "League of Legends",
+    "tema_del_banco": "League of Legends",
+    "entrega": "League of Legends",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "league_of_legends__drx.webp",
+    "ruta": "galeria/03/league_of_legends__drx.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-11",
+        "pregunta": "¿Qué organización ganó Worlds 2022 como cuarta cabeza de serie de Corea?",
+        "respuesta_correcta": "DRX",
+        "entrega": "League of Legends"
+      }
+    ],
+    "id_revision": 12
+  },
+  {
+    "nombre": "Disruptor",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "rocket_league__disruptor.webp",
+    "ruta": "galeria/04/rocket_league__disruptor.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-93",
+        "pregunta": "En Rumble de Rocket League, ¿qué potenciador en inglés obliga a un rival a acelerar sin control?",
+        "respuesta_correcta": "Disruptor",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 13
+  },
+  {
+    "nombre": "Psyonix",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "rocket_league__psyonix.webp",
+    "ruta": "galeria/04/rocket_league__psyonix.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-12",
+        "pregunta": "En Rocket League, ¿qué estudio desarrolló el juego original?",
+        "respuesta_correcta": "Psyonix",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 14
+  },
+  {
+    "nombre": "Asistencia de gol",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__asistencia_de_gol.webp",
+    "ruta": "galeria/04/rocket_league__asistencia_de_gol.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-13",
+        "pregunta": "¿Qué acción se registra como asistencia en Rocket League?",
+        "respuesta_correcta": "Dar el último pase de gol",
+        "entrega": "Rocket League"
+      }
+    ],
+    "motivo": "Las capturas muestran el gol pero no la notificación de asistencia.",
+    "id_revision": 15
+  },
+  {
+    "nombre": "Platino I",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Rango",
+    "nombre_archivo_esperado": "rocket_league__platino_i.webp",
+    "ruta": "galeria/04/rocket_league__platino_i.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-14",
+        "pregunta": "¿Qué rango de Rocket League sigue a Oro III al subir de categoría?",
+        "respuesta_correcta": "Platino I",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 16
+  },
+  {
+    "nombre": "Ball Cam",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__ball_cam.webp",
+    "ruta": "galeria/04/rocket_league__ball_cam.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-15",
+        "pregunta": "¿Qué cambia al activar Ball Cam en Rocket League?",
+        "respuesta_correcta": "La cámara sigue la pelota",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 17
+  },
+  {
+    "nombre": "Rocket League Sideswipe",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League Sideswipe",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "rocket_league_sideswipe__rocket_league_sideswipe.webp",
+    "ruta": "galeria/04/rocket_league_sideswipe__rocket_league_sideswipe.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-12",
+        "pregunta": "¿Qué palabra completa el título del juego para móviles Rocket League…?",
+        "respuesta_correcta": "Sideswipe",
+        "entrega": "Rocket League Sideswipe"
+      }
+    ],
+    "id_revision": 18
+  },
+  {
+    "nombre": "Half flip",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__half_flip.webp",
+    "ruta": "galeria/04/rocket_league__half_flip.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-14",
+        "pregunta": "¿Qué maniobra se conoce como half flip?",
+        "respuesta_correcta": "Giro de 180° para retroceder y salir de frente",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 19
+  },
+  {
+    "nombre": "Campeón",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Rango",
+    "nombre_archivo_esperado": "rocket_league__campe_n.webp",
+    "ruta": "galeria/04/rocket_league__campe_n.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-15",
+        "pregunta": "¿Qué rango se encuentra entre Diamante y Gran Campeón?",
+        "respuesta_correcta": "Campeón",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 20
+  },
+  {
+    "nombre": "Flip reset",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__flip_reset.webp",
+    "ruta": "galeria/04/rocket_league__flip_reset.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-12",
+        "pregunta": "¿Cómo se llama en inglés la técnica de recuperar un salto apoyando las cuatro ruedas en la pelota?",
+        "respuesta_correcta": "Flip reset",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 21
+  },
+  {
+    "nombre": "Heatseeker",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__heatseeker.webp",
+    "ruta": "galeria/04/rocket_league__heatseeker.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-14",
+        "pregunta": "¿Qué modo de Rocket League hace que la pelota se dirija al arco contrario tras cada toque?",
+        "respuesta_correcta": "Heatseeker",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 22
+  },
+  {
+    "nombre": "Epic Games",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "rocket_league__epic_games.webp",
+    "ruta": "galeria/04/rocket_league__epic_games.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-15",
+        "pregunta": "¿Qué empresa adquirió Psyonix en 2019?",
+        "respuesta_correcta": "Epic Games",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 23
+  },
+  {
+    "nombre": "Supersonic Legend",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Rango",
+    "nombre_archivo_esperado": "rocket_league__supersonic_legend.webp",
+    "ruta": "galeria/04/rocket_league__supersonic_legend.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-12",
+        "pregunta": "¿Qué palabra completa el nombre inglés del máximo rango competitivo Supersonic …?",
+        "respuesta_correcta": "Legend",
+        "entrega": "Rocket League"
+      },
+      {
+        "id": "1-118",
+        "pregunta": "¿Qué rango se agregó por encima de Grand Champion al pasar Rocket League a ser gratuito?",
+        "respuesta_correcta": "Supersonic Legend",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 24
+  },
+  {
+    "nombre": "Supersonic Acrobatic Rocket-Powered Battle-Cars",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "rocket_league__supersonic_acrobatic_rocket_powered_battle_cars.webp",
+    "ruta": "galeria/04/rocket_league__supersonic_acrobatic_rocket_powered_battle_cars.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-14",
+        "pregunta": "¿Qué título de PS3 fue el antecesor directo de Rocket League?",
+        "respuesta_correcta": "Supersonic Acrobatic Rocket-Powered Battle-Cars",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 25
+  },
+  {
+    "nombre": "Team Vitality",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "rocket_league__team_vitality.webp",
+    "ruta": "galeria/04/rocket_league__team_vitality.webp",
+    "estado": "imagen_incorrecta",
+    "preguntas_asociadas": [
+      {
+        "id": "3-15",
+        "pregunta": "¿Qué equipo derrotó a Team BDS en la final del mundial de Rocket League de 2023?",
+        "respuesta_correcta": "Team Vitality",
+        "entrega": "Rocket League"
+      }
+    ],
+    "motivo": "La foto anuncia la plantilla de Team Vitality de 2024. Se necesita la campeona de 2023 o el escudo del equipo.",
+    "id_revision": 26,
+    "archivo_en_revision": "revision_complemento_2/galeria/04/rocket_league__team_vitality.webp"
+  },
+  {
+    "nombre": "Dropshot",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__dropshot.webp",
+    "ruta": "galeria/04/rocket_league__dropshot.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-113",
+        "pregunta": "En Rocket League, ¿qué modo permite abrir huecos en el suelo rival con la pelota?",
+        "respuesta_correcta": "Dropshot",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 27
+  },
+  {
+    "nombre": "Hoops",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__hoops.webp",
+    "ruta": "galeria/04/rocket_league__hoops.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-118",
+        "pregunta": "¿Qué deporte inspira el modo Hoops de Rocket League?",
+        "respuesta_correcta": "Básquet",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 28
+  },
+  {
+    "nombre": "Knockout",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__knockout.webp",
+    "ruta": "galeria/04/rocket_league__knockout.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-136",
+        "pregunta": "¿Qué modo de Rocket League tiene como objetivo expulsar a los rivales de la arena sin usar pelota?",
+        "respuesta_correcta": "Knockout",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 29
+  },
+  {
+    "nombre": "Grand Champion",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Rango",
+    "nombre_archivo_esperado": "rocket_league__grand_champion.webp",
+    "ruta": "galeria/04/rocket_league__grand_champion.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-118",
+        "pregunta": "¿Qué rango de Rocket League recibió los niveles I, II y III al comenzar la etapa gratuita en 2020, tras haber sido el rango máximo único?",
+        "respuesta_correcta": "Grand Champion",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 30
+  },
+  {
+    "nombre": "Himno de jugador",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__himno_de_jugador.webp",
+    "ruta": "galeria/04/rocket_league__himno_de_jugador.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-144",
+        "pregunta": "¿Qué elemento musical de Rocket League puede sonar cuando marcás un gol si lo tenés equipado?",
+        "respuesta_correcta": "Himno de jugador",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 31
+  },
+  {
+    "nombre": "Temporada 3 de 2021",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__temporada_3_de_2021.webp",
+    "ruta": "galeria/04/rocket_league__temporada_3_de_2021.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-169",
+        "pregunta": "¿Qué dos competiciones de automovilismo protagonizaron la temporada 3 gratuita de Rocket League en 2021?",
+        "respuesta_correcta": "NASCAR y Fórmula 1",
+        "entrega": "Rocket League"
+      },
+      {
+        "id": "3-169",
+        "pregunta": "¿En qué mes de 2021 empezó la temporada 3 gratuita de Rocket League?",
+        "respuesta_correcta": "Abril",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 32
+  },
+  {
+    "nombre": "Temporada 4 de 2021",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__temporada_4_de_2021.webp",
+    "ruta": "galeria/04/rocket_league__temporada_4_de_2021.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-194",
+        "pregunta": "¿Qué temática tuvo la temporada 4 gratuita de Rocket League del año 2021?",
+        "respuesta_correcta": "Lejano Oeste",
+        "entrega": "Rocket League"
+      },
+      {
+        "id": "3-193",
+        "pregunta": "¿En qué mes de 2021 comenzó la temporada 4 gratuita de Rocket League?",
+        "respuesta_correcta": "Agosto",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 33
+  },
+  {
+    "nombre": "Torneos 2 contra 2",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__torneos_2_contra_2.webp",
+    "ruta": "galeria/04/rocket_league__torneos_2_contra_2.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-194",
+        "pregunta": "¿Qué formato por tamaño de equipo se añadió a los torneos competitivos de Rocket League al comenzar la temporada 4 gratuita junto a los de 3 contra 3?",
+        "respuesta_correcta": "2 contra 2",
+        "entrega": "Rocket League"
+      }
+    ],
+    "id_revision": 34
+  },
+  {
+    "nombre": "4546B",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "subnautica__4546b.webp",
+    "ruta": "galeria/05/subnautica__4546b.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-16",
+        "pregunta": "¿En qué planeta oceánico transcurre Subnautica?",
+        "respuesta_correcta": "4546B",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "Las imágenes localizadas muestran un cuerpo celeste rojizo, no una vista identificable de 4546B.",
+    "id_revision": 35
+  },
+  {
+    "nombre": "Avery Quinn",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "subnautica__avery_quinn.webp",
+    "ruta": "galeria/05/subnautica__avery_quinn.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-170",
+        "pregunta": "¿Quién capitanea la Sunbeam en el primer Subnautica?",
+        "respuesta_correcta": "Avery Quinn",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "No encontré un retrato identificable de este personaje; se oye en una comunicación.",
+    "id_revision": 36
+  },
+  {
+    "nombre": "Capitán Hollister",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "subnautica__capitan_hollister.webp",
+    "ruta": "galeria/05/subnautica__capitan_hollister.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-17",
+        "pregunta": "¿Quién era el capitán del Aurora?",
+        "respuesta_correcta": "Hollister",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "No encontré un retrato identificable del capitán.",
+    "id_revision": 37
+  },
+  {
+    "nombre": "Degasi",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Vehículo",
+    "nombre_archivo_esperado": "subnautica__degasi.webp",
+    "ruta": "galeria/05/subnautica__degasi.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-195",
+        "pregunta": "¿Qué nombre tenía la nave de Paul, Bart y Marguerit que naufragó antes del Aurora en Subnautica?",
+        "respuesta_correcta": "Degasi",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "Las referencias muestran bases de Degasi o arte no verificable de una nave.",
+    "id_revision": 38
+  },
+  {
+    "nombre": "Enzima 42",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "subnautica__enzima_42.webp",
+    "ruta": "galeria/05/subnautica__enzima_42.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-171",
+        "pregunta": "¿Qué número identifica la enzima que cura la infección de Kharaa en Subnautica?",
+        "respuesta_correcta": "42",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "No se distingue la enzima 42 de otros objetos, enzimas o efectos.",
+    "id_revision": 39
+  },
+  {
+    "nombre": "Paul Torgal",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "subnautica__paul_torgal.webp",
+    "ruta": "galeria/05/subnautica__paul_torgal.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-18",
+        "pregunta": "¿A qué familia pertenecían Paul y Bart, supervivientes de la Degasi?",
+        "respuesta_correcta": "Torgal",
+        "entrega": "Subnautica"
+      },
+      {
+        "id": "0-196",
+        "pregunta": "¿Qué relación familiar tenían Paul y Bart Torgal en Subnautica?",
+        "respuesta_correcta": "Padre e hijo",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "No localicé un retrato identificable; las grabaciones de PDA no son un retrato.",
+    "id_revision": 40
+  },
+  {
+    "nombre": "Sunbeam",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Vehículo",
+    "nombre_archivo_esperado": "subnautica__sunbeam.webp",
+    "ruta": "galeria/05/subnautica__sunbeam.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-170",
+        "pregunta": "¿Qué nave de Subnautica intenta rescatarte tras recibir una señal de auxilio del Aurora?",
+        "respuesta_correcta": "Sunbeam",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "Las referencias del evento no permiten distinguir con suficiente claridad la nave.",
+    "id_revision": 41
+  },
+  {
+    "nombre": "Medidor de oxígeno",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "subnautica__medidor_de_ox_geno.webp",
+    "ruta": "galeria/05/subnautica__medidor_de_ox_geno.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-119",
+        "pregunta": "¿Qué recurso de Subnautica se consume al nadar sumergido fuera de un vehículo y se repone al salir a la superficie?",
+        "respuesta_correcta": "Oxígeno",
+        "entrega": "Subnautica"
+      }
+    ],
+    "id_revision": 42
+  },
+  {
+    "nombre": "Paisaje polar",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica Below Zero",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "subnautica_below_zero__paisaje_polar.webp",
+    "ruta": "galeria/05/subnautica_below_zero__paisaje_polar.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-145",
+        "pregunta": "¿Qué clima predomina en la superficie de Subnautica: Below Zero?",
+        "respuesta_correcta": "Polar",
+        "entrega": "Subnautica Below Zero"
+      }
+    ],
+    "id_revision": 43
+  },
+  {
+    "nombre": "Baúl de objetos",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil 2 (2019)",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "resident_evil_2_2019__baul_de_objetos.webp",
+    "ruta": "galeria/06/resident_evil_2_2019__baul_de_objetos.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-280",
+        "pregunta": "Resident Evil 2 (2019) · Para el trofeo «Minimalist», ¿qué contenedor evitás abrir?",
+        "respuesta_correcta": "baúl",
+        "entrega": "Resident Evil 2 (2019)"
+      }
+    ],
+    "id_revision": 44
+  },
+  {
+    "nombre": "Sherry Birkin",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil 2 (2019)",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "resident_evil_2_2019__sherry_birkin.webp",
+    "ruta": "galeria/06/resident_evil_2_2019__sherry_birkin.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-222",
+        "pregunta": "Resident Evil · ¿Quién escapa de una habitación del orfanato usando un bloque de juguete en el remake de RE2?",
+        "respuesta_correcta": "Sherry",
+        "entrega": "Resident Evil 2 (2019)"
+      },
+      {
+        "id": "0-287",
+        "pregunta": "Resident Evil 2 (2019) · Para el trofeo «Hide and Seek», ¿de quién completás la sección?",
+        "respuesta_correcta": "Sherry",
+        "entrega": "Resident Evil 2 (2019)"
+      }
+    ],
+    "id_revision": 45
+  },
+  {
+    "nombre": "Verdugo",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil 4",
+    "categoria": "Jefe",
+    "nombre_archivo_esperado": "resident_evil_4__verdugo.webp",
+    "ruta": "galeria/06/resident_evil_4__verdugo.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-23",
+        "pregunta": "En Resident Evil 4 original, ¿qué criatura persigue a Leon en la zona de refrigeración bajo el castillo?",
+        "respuesta_correcta": "Verdugo",
+        "entrega": "Resident Evil 4"
+      }
+    ],
+    "id_revision": 46
+  },
+  {
+    "nombre": "Espinela",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil 4 (2023)",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "resident_evil_4_2023__espinela.webp",
+    "ruta": "galeria/06/resident_evil_4_2023__espinela.webp",
+    "estado": "imagen_incorrecta",
+    "preguntas_asociadas": [
+      {
+        "id": "1-321",
+        "pregunta": "Resident Evil · En el remake de Resident Evil 4, ¿qué moneda especial entrega el buhonero por cumplir sus peticiones azules?",
+        "respuesta_correcta": "Espinelas",
+        "entrega": "Resident Evil 4 (2023)"
+      }
+    ],
+    "motivo": "Captura de la versión clásica de Resident Evil 4, anterior al remake de 2023.",
+    "id_revision": 47,
+    "archivo_en_revision": "revision_complemento_2/galeria/06/resident_evil_4_2023__espinela.webp"
+  },
+  {
+    "nombre": "P30",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil 5",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "resident_evil_5__p30.webp",
+    "ruta": "galeria/06/resident_evil_5__p30.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-196",
+        "pregunta": "¿Qué nombre en clave tiene la sustancia que controla a Jill mediante el dispositivo de su pecho en Resident Evil 5?",
+        "respuesta_correcta": "P30",
+        "entrega": "Resident Evil 5"
+      }
+    ],
+    "motivo": "Las referencias muestran el dispositivo o réplicas, sin identificar visualmente la sustancia P30.",
+    "id_revision": 48
+  },
+  {
+    "nombre": "Dulvey",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil 7: Biohazard",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "resident_evil_7_biohazard__dulvey.webp",
+    "ruta": "galeria/06/resident_evil_7_biohazard__dulvey.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-146",
+        "pregunta": "¿Cómo se llama el pueblo ficticio de Luisiana donde se desarrolla Resident Evil 7?",
+        "respuesta_correcta": "Dulvey",
+        "entrega": "Resident Evil 7: Biohazard"
+      }
+    ],
+    "motivo": "No pude verificar una vista del pueblo de Dulvey distinta de la zona de la residencia Baker.",
+    "id_revision": 49
+  },
+  {
+    "nombre": "Rosemary Winters",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil Village",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "resident_evil_village__rosemary_winters.webp",
+    "ruta": "galeria/06/resident_evil_village__rosemary_winters.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-120",
+        "pregunta": "¿A qué familiar busca Ethan en Resident Evil Village tras el ataque a su casa?",
+        "respuesta_correcta": "Su hija",
+        "entrega": "Resident Evil Village"
+      }
+    ],
+    "id_revision": 50
+  },
+  {
+    "nombre": "A Small Carbon Footprint",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil 2 (2019)",
+    "categoria": "Trofeo",
+    "nombre_archivo_esperado": "resident_evil_2_2019__a_small_carbon_footprint.webp",
+    "ruta": "galeria/06/resident_evil_2_2019__a_small_carbon_footprint.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-287",
+        "pregunta": "Resident Evil 2 (2019) · Para el trofeo «A Small Carbon Footprint», ¿cuántos pasos admite como máximo?",
+        "respuesta_correcta": "14000",
+        "entrega": "Resident Evil 2 (2019)"
+      }
+    ],
+    "id_revision": 51
+  },
+  {
+    "nombre": "Cocina (CAM 6)",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "Five Nights at Freddy’s",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "five_nights_at_freddy_s__cocina_cam_6.webp",
+    "ruta": "galeria/07/five_nights_at_freddy_s__cocina_cam_6.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-24",
+        "pregunta": "¿Qué habitación del FNAF original solo transmite audio cuando la seleccionás?",
+        "respuesta_correcta": "Cocina",
+        "entrega": "Five Nights at Freddy’s"
+      }
+    ],
+    "id_revision": 52
+  },
+  {
+    "nombre": "Micrófono de Fazbear Fever",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "Five Nights at Freddy’s 2",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "five_nights_at_freddy_s_2__microfono_de_fazbear_fever.webp",
+    "ruta": "galeria/07/five_nights_at_freddy_s_2__microfono_de_fazbear_fever.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-267",
+        "pregunta": "FNaF 2 · En la Custom Night, ¿qué objeto ganás con Fazbear Fever?",
+        "respuesta_correcta": "Micrófono",
+        "entrega": "Five Nights at Freddy’s 2"
+      }
+    ],
+    "id_revision": 53
+  },
+  {
+    "nombre": "Custom Night - Golden Freddy",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "Five Nights at Freddy’s 2",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "five_nights_at_freddy_s_2__custom_night_golden_freddy.webp",
+    "ruta": "galeria/07/five_nights_at_freddy_s_2__custom_night_golden_freddy.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-267",
+        "pregunta": "FNaF 2 · En la Custom Night, ¿qué valor comparten las diez IA en Golden Freddy?",
+        "respuesta_correcta": "20",
+        "entrega": "Five Nights at Freddy’s 2"
+      }
+    ],
+    "id_revision": 54
+  },
+  {
+    "nombre": "Custom Night - New & Shiny",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "Five Nights at Freddy’s 2",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "five_nights_at_freddy_s_2__custom_night_new_shiny.webp",
+    "ruta": "galeria/07/five_nights_at_freddy_s_2__custom_night_new_shiny.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-271",
+        "pregunta": "FNaF 2 · En la Custom Night, ¿cuántos personajes tienen un valor de IA positivo en New & Shiny?",
+        "respuesta_correcta": "5",
+        "entrega": "Five Nights at Freddy’s 2"
+      }
+    ],
+    "motivo": "Las capturas de Golden Freddy o diseños modificados no corresponden al menú original New & Shiny.",
+    "id_revision": 55
+  },
+  {
+    "nombre": "Custom Night - Fazbear Fever",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "Five Nights at Freddy’s 2",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "five_nights_at_freddy_s_2__custom_night_fazbear_fever.webp",
+    "ruta": "galeria/07/five_nights_at_freddy_s_2__custom_night_fazbear_fever.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-278",
+        "pregunta": "FNaF 2 · En la Custom Night, ¿qué valor comparten las diez IA en Fazbear Fever?",
+        "respuesta_correcta": "10",
+        "entrega": "Five Nights at Freddy’s 2"
+      }
+    ],
+    "id_revision": 56
+  },
+  {
+    "nombre": "Custom Night - Cupcake Challenge",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "Five Nights at Freddy’s 2",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "five_nights_at_freddy_s_2__custom_night_cupcake_challenge.webp",
+    "ruta": "galeria/07/five_nights_at_freddy_s_2__custom_night_cupcake_challenge.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-285",
+        "pregunta": "FNaF 2 · En la Custom Night, ¿qué valor comparten las diez IA en Cupcake Challenge?",
+        "respuesta_correcta": "5",
+        "entrega": "Five Nights at Freddy’s 2"
+      }
+    ],
+    "id_revision": 57
+  },
+  {
+    "nombre": "Custom Night - Ladies Night",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "Five Nights at Freddy’s 2",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "five_nights_at_freddy_s_2__custom_night_ladies_night.webp",
+    "ruta": "galeria/07/five_nights_at_freddy_s_2__custom_night_ladies_night.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-271",
+        "pregunta": "FNaF 2 · En la Custom Night, ¿cuántos personajes están en 20 en Ladies Night?",
+        "respuesta_correcta": "3",
+        "entrega": "Five Nights at Freddy’s 2"
+      }
+    ],
+    "id_revision": 58
+  },
+  {
+    "nombre": "Custom Night - Freddy’s Circus",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "Five Nights at Freddy’s 2",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "five_nights_at_freddy_s_2__custom_night_freddy_s_circus.webp",
+    "ruta": "galeria/07/five_nights_at_freddy_s_2__custom_night_freddy_s_circus.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-285",
+        "pregunta": "FNaF 2 · En la Custom Night, ¿cuántos animatrónicos tienen la IA en 20 en Freddy’s Circus?",
+        "respuesta_correcta": "2",
+        "entrega": "Five Nights at Freddy’s 2"
+      }
+    ],
+    "id_revision": 59
+  },
+  {
+    "nombre": "Bad Trip",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac: Rebirth",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "the_binding_of_isaac_rebirth__bad_trip.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_rebirth__bad_trip.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-198",
+        "pregunta": "Si Isaac tiene solo medio corazón rojo y nada más de salud, ¿cómo actúa la píldora Bad Trip en Rebirth?",
+        "respuesta_correcta": "Full Health",
+        "entrega": "The Binding of Isaac: Rebirth"
+      }
+    ],
+    "motivo": "Los colores de las píldoras varían por partida; no encontré una captura inequívoca del efecto Bad Trip.",
+    "id_revision": 60
+  },
+  {
+    "nombre": "??? (Blue Baby)",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac: Rebirth",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "the_binding_of_isaac_rebirth__blue_baby.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_rebirth__blue_baby.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-148",
+        "pregunta": "¿Con qué personaje debés vencer al jefe Isaac en la Catedral para desbloquear el D6 en Rebirth?",
+        "respuesta_correcta": "Blue Baby",
+        "entrega": "The Binding of Isaac: Rebirth"
+      }
+    ],
+    "id_revision": 61
+  },
+  {
+    "nombre": "Eden",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac: Rebirth",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "the_binding_of_isaac_rebirth__eden.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_rebirth__eden.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-227",
+        "pregunta": "The Binding of Isaac · ¿Quién requiere una ficha para iniciar una partida normal en Rebirth?",
+        "respuesta_correcta": "Eden",
+        "entrega": "The Binding of Isaac: Rebirth"
+      }
+    ],
+    "id_revision": 62
+  },
+  {
+    "nombre": "Llave",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac: Rebirth",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "the_binding_of_isaac_rebirth__llave.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_rebirth__llave.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-97",
+        "pregunta": "En The Binding of Isaac: Rebirth, ¿qué recogés para abrir un cofre dorado cerrado de forma convencional?",
+        "respuesta_correcta": "Una llave",
+        "entrega": "The Binding of Isaac: Rebirth"
+      }
+    ],
+    "id_revision": 63
+  },
+  {
+    "nombre": "Pretty Fly",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac: Rebirth",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "the_binding_of_isaac_rebirth__pretty_fly.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_rebirth__pretty_fly.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-198",
+        "pregunta": "¿Qué efecto produce la píldora Pretty Fly en Isaac: Rebirth?",
+        "respuesta_correcta": "Añade una mosca orbital",
+        "entrega": "The Binding of Isaac: Rebirth"
+      },
+      {
+        "id": "2-199",
+        "pregunta": "¿Cuántas moscas orbitales puede acumular como máximo Isaac usando solo píldoras Pretty Fly en Rebirth?",
+        "respuesta_correcta": "3",
+        "entrega": "The Binding of Isaac: Rebirth"
+      }
+    ],
+    "motivo": "No localicé una imagen verificable de la mosca orbital de la píldora Pretty Fly.",
+    "id_revision": 64
+  },
+  {
+    "nombre": "The Chest",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac: Rebirth",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "the_binding_of_isaac_rebirth__the_chest.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_rebirth__the_chest.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-30",
+        "pregunta": "¿Qué ruta abre The Polaroid al derrotar a Isaac en la Catedral llevando el objeto?",
+        "respuesta_correcta": "The Chest",
+        "entrega": "The Binding of Isaac: Rebirth"
+      }
+    ],
+    "motivo": "Las imágenes muestran cofres o salas cuya procedencia exacta de The Chest en Rebirth no pude confirmar.",
+    "id_revision": 65
+  },
+  {
+    "nombre": "Icono de velocidad de movimiento",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac Repentance",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "the_binding_of_isaac_repentance__icono_de_velocidad_de_movimiento.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_repentance__icono_de_velocidad_de_movimiento.webp",
+    "estado": "imagen_incorrecta",
+    "preguntas_asociadas": [
+      {
+        "id": "0-29",
+        "pregunta": "¿Qué atributo de Isaac representa el icono de una bota en las estadísticas de Repentance?",
+        "respuesta_correcta": "Velocidad de movimiento",
+        "entrega": "The Binding of Isaac Repentance"
+      }
+    ],
+    "motivo": "La comparativa de estadísticas no identifica la bota de velocidad de movimiento. Se necesita el icono o una captura que lo destaque.",
+    "id_revision": 66,
+    "archivo_en_revision": "revision_complemento_2/galeria/08/the_binding_of_isaac_repentance__icono_de_velocidad_de_movimiento.webp"
+  },
+  {
+    "nombre": "Afterbirth",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac Afterbirth",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "the_binding_of_isaac_afterbirth__afterbirth.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_afterbirth__afterbirth.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-28",
+        "pregunta": "¿Cómo se llama en inglés la expansión de Isaac que introdujo el modo Greed?",
+        "respuesta_correcta": "Afterbirth",
+        "entrega": "The Binding of Isaac Afterbirth"
+      }
+    ],
+    "id_revision": 67
+  },
+  {
+    "nombre": "Stevie",
+    "videojuego": "Grand Theft Auto",
+    "tema_del_banco": "Grand Theft Auto",
+    "entrega": "Grand Theft Auto IV",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "grand_theft_auto_iv__stevie.webp",
+    "ruta": "galeria/09/grand_theft_auto_iv__stevie.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-98",
+        "pregunta": "En GTA IV, ¿quién le envía a Niko mensajes de texto con fotos de vehículos para entregar en un garaje de Bohan?",
+        "respuesta_correcta": "Stevie",
+        "entrega": "Grand Theft Auto IV"
+      }
+    ],
+    "motivo": "No localicé un retrato verificable de Stevie.",
+    "id_revision": 68
+  },
+  {
+    "nombre": "Ballas",
+    "videojuego": "Grand Theft Auto",
+    "tema_del_banco": "Grand Theft Auto",
+    "entrega": "GTA San Andreas",
+    "categoria": "Grupo",
+    "nombre_archivo_esperado": "gta_san_andreas__ballas.webp",
+    "ruta": "galeria/09/gta_san_andreas__ballas.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-34",
+        "pregunta": "¿Qué color identifica a los Ballas en GTA San Andreas?",
+        "respuesta_correcta": "Morado",
+        "entrega": "GTA San Andreas"
+      }
+    ],
+    "id_revision": 69
+  },
+  {
+    "nombre": "Grove Street Families",
+    "videojuego": "Grand Theft Auto",
+    "tema_del_banco": "Grand Theft Auto",
+    "entrega": "GTA San Andreas",
+    "categoria": "Grupo",
+    "nombre_archivo_esperado": "gta_san_andreas__grove_street_families.webp",
+    "ruta": "galeria/09/gta_san_andreas__grove_street_families.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-123",
+        "pregunta": "En GTA: San Andreas, ¿qué color identifica a los Grove Street Families?",
+        "respuesta_correcta": "Verde",
+        "entrega": "GTA San Andreas"
+      }
+    ],
+    "motivo": "No logré descargar una imagen comprobable del grupo Grove Street Families.",
+    "id_revision": 70
+  },
+  {
+    "nombre": "Moneda de Connor",
+    "videojuego": "Detroit: Become Human",
+    "tema_del_banco": "Detroit: Become Human",
+    "entrega": "Detroit: Become Human",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "detroit_become_human__moneda_de_connor.webp",
+    "ruta": "galeria/10/detroit_become_human__moneda_de_connor.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-37",
+        "pregunta": "¿Qué objeto manipula Connor al esperar en el ascensor del primer capítulo?",
+        "respuesta_correcta": "Una moneda",
+        "entrega": "Detroit: Become Human"
+      }
+    ],
+    "id_revision": 71
+  },
+  {
+    "nombre": "Pez del departamento de los Phillips",
+    "videojuego": "Detroit: Become Human",
+    "tema_del_banco": "Detroit: Become Human",
+    "entrega": "Detroit: Become Human",
+    "categoria": "Criatura",
+    "nombre_archivo_esperado": "detroit_become_human__pez_del_departamento_de_los_phillips.webp",
+    "ruta": "galeria/10/detroit_become_human__pez_del_departamento_de_los_phillips.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-37",
+        "pregunta": "¿Qué animal puede salvar Connor del suelo al entrar al departamento en La rehén?",
+        "respuesta_correcta": "Pez",
+        "entrega": "Detroit: Become Human"
+      }
+    ],
+    "id_revision": 72
+  },
+  {
+    "nombre": "CyberLife",
+    "videojuego": "Detroit: Become Human",
+    "tema_del_banco": "Detroit: Become Human",
+    "entrega": "Detroit: Become Human",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "detroit_become_human__cyberlife.webp",
+    "ruta": "galeria/10/detroit_become_human__cyberlife.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-175",
+        "pregunta": "¿Qué empresa fabrica a los androides de Detroit: Become Human?",
+        "respuesta_correcta": "CyberLife",
+        "entrega": "Detroit: Become Human"
+      }
+    ],
+    "id_revision": 73
+  },
+  {
+    "nombre": "Artifact of the Pack",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "ark_survival_evolved__artifact_of_the_pack.webp",
+    "ruta": "galeria/11/ark_survival_evolved__artifact_of_the_pack.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-152",
+        "pregunta": "¿Qué conjunto de artefactos pide el Megapithecus Gamma en The Island de ARK: Survival Evolved?",
+        "respuesta_correcta": "Brute, Devourer y Pack",
+        "entrega": "ARK: Survival Evolved"
+      }
+    ],
+    "id_revision": 74
+  },
+  {
+    "nombre": "Carne de cordero cruda",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "ark_survival_evolved__carne_de_cordero_cruda.webp",
+    "ruta": "galeria/11/ark_survival_evolved__carne_de_cordero_cruda.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-329",
+        "pregunta": "ARK · ¿Qué recurso deja una oveja Ovis al recolectar su cuerpo en ARK, además de piel y lana?",
+        "respuesta_correcta": "Carne de cordero cruda",
+        "entrega": "ARK: Survival Evolved"
+      }
+    ],
+    "id_revision": 75
+  },
+  {
+    "nombre": "Exceptional Kibble",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "ark_survival_evolved__exceptional_kibble.webp",
+    "ruta": "galeria/11/ark_survival_evolved__exceptional_kibble.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-329",
+        "pregunta": "ARK · En ARK, ¿qué categoría de croqueta se fabrica con un huevo normal de Rex en el sistema de 2019?",
+        "respuesta_correcta": "Exceptional",
+        "entrega": "ARK: Survival Evolved"
+      }
+    ],
+    "id_revision": 76
+  },
+  {
+    "nombre": "Miel de abeja gigante",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "ark_survival_evolved__miel_de_abeja_gigante.webp",
+    "ruta": "galeria/11/ark_survival_evolved__miel_de_abeja_gigante.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-110",
+        "pregunta": "En ARK: Survival Evolved, ¿qué ingrediente dulce exige la receta estándar de Extraordinary Kibble?",
+        "respuesta_correcta": "Miel de abeja gigante",
+        "entrega": "ARK: Survival Evolved"
+      }
+    ],
+    "id_revision": 77
+  },
+  {
+    "nombre": "Moschops",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved",
+    "categoria": "Criatura",
+    "nombre_archivo_esperado": "ark_survival_evolved__moschops.webp",
+    "ruta": "galeria/11/ark_survival_evolved__moschops.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-226",
+        "pregunta": "ARK · ¿Qué criatura puede pedir distintos alimentos en sucesivas tomas de domesticación pasiva?",
+        "respuesta_correcta": "Moschops",
+        "entrega": "ARK: Survival Evolved"
+      }
+    ],
+    "id_revision": 78
+  },
+  {
+    "nombre": "Obsidiana",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "ark_survival_evolved__obsidiana.webp",
+    "ruta": "galeria/11/ark_survival_evolved__obsidiana.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-41",
+        "pregunta": "¿Qué recurso se obtiene principalmente de las vetas negras brillantes de zonas volcánicas en The Island?",
+        "respuesta_correcta": "Obsidiana",
+        "entrega": "ARK: Survival Evolved"
+      }
+    ],
+    "id_revision": 79
+  },
+  {
+    "nombre": "Paja",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "ark_survival_evolved__paja.webp",
+    "ruta": "galeria/11/ark_survival_evolved__paja.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-42",
+        "pregunta": "¿Qué recurso deja normalmente un árbol de The Island junto con madera?",
+        "respuesta_correcta": "Paja",
+        "entrega": "ARK: Survival Evolved"
+      }
+    ],
+    "id_revision": 80
+  },
+  {
+    "nombre": "Perlas negras",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "ark_survival_evolved__perlas_negras.webp",
+    "ruta": "galeria/11/ark_survival_evolved__perlas_negras.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-138",
+        "pregunta": "En ARK, ¿qué recurso poco común puede recuperar una nutria al cazar peces además de perlas de sílice?",
+        "respuesta_correcta": "Perlas negras",
+        "entrega": "ARK: Survival Evolved"
+      }
+    ],
+    "id_revision": 81
+  },
+  {
+    "nombre": "Regular Kibble",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "ark_survival_evolved__regular_kibble.webp",
+    "ruta": "galeria/11/ark_survival_evolved__regular_kibble.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-329",
+        "pregunta": "ARK · En Survival Evolved con las recetas modernas, ¿qué kibble corresponde al tamaño del huevo de Ankylosaurus?",
+        "respuesta_correcta": "Regular",
+        "entrega": "ARK: Survival Evolved"
+      }
+    ],
+    "id_revision": 82
+  },
+  {
+    "nombre": "Simple Kibble",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "ark_survival_evolved__simple_kibble.webp",
+    "ruta": "galeria/11/ark_survival_evolved__simple_kibble.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-327",
+        "pregunta": "ARK · En Survival Evolved con las recetas modernas, ¿qué kibble corresponde al tamaño del huevo de Raptor común?",
+        "respuesta_correcta": "Simple",
+        "entrega": "ARK: Survival Evolved"
+      }
+    ],
+    "id_revision": 83
+  },
+  {
+    "nombre": "Superior Kibble",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "ark_survival_evolved__superior_kibble.webp",
+    "ruta": "galeria/11/ark_survival_evolved__superior_kibble.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-328",
+        "pregunta": "ARK · En Survival Evolved con las recetas modernas, ¿qué kibble corresponde al tamaño del huevo de Argentavis?",
+        "respuesta_correcta": "Superior",
+        "entrega": "ARK: Survival Evolved"
+      }
+    ],
+    "id_revision": 84
+  },
+  {
+    "nombre": "Leche de wyvern",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved – Scorched Earth",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "ark_survival_evolved_scorched_earth__leche_de_wyvern.webp",
+    "ruta": "galeria/11/ark_survival_evolved_scorched_earth__leche_de_wyvern.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-203",
+        "pregunta": "¿Qué alimento especial necesitan las crías de wyvern en ARK: Scorched Earth con ajustes clásicos?",
+        "respuesta_correcta": "Leche de wyvern",
+        "entrega": "ARK: Survival Evolved – Scorched Earth"
+      },
+      {
+        "id": "3-201",
+        "pregunta": "¿Cuántas unidades de leche hay en el inventario de una hembra de wyvern salvaje normal recién dormida en Scorched Earth si nadie la ordeñó antes?",
+        "respuesta_correcta": "5",
+        "entrega": "ARK: Survival Evolved – Scorched Earth"
+      }
+    ],
+    "id_revision": 85
+  },
+  {
+    "nombre": "The World Scar",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK: Survival Evolved – Scorched Earth",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "ark_survival_evolved_scorched_earth__the_world_scar.webp",
+    "ruta": "galeria/11/ark_survival_evolved_scorched_earth__the_world_scar.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-203",
+        "pregunta": "¿Cómo se llama en inglés la gran grieta volcánica con nidos de wyvern en ARK: Scorched Earth?",
+        "respuesta_correcta": "The World Scar",
+        "entrega": "ARK: Survival Evolved – Scorched Earth"
+      }
+    ],
+    "id_revision": 86
+  },
+  {
+    "nombre": "Icono de frío",
+    "videojuego": "ARK",
+    "tema_del_banco": "ARK",
+    "entrega": "ARK Survival Evolved",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "ark_survival_evolved__icono_de_fr_o.webp",
+    "ruta": "galeria/11/ark_survival_evolved__icono_de_fr_o.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-43",
+        "pregunta": "¿Qué símbolo suele aparecer en la interfaz cuando el personaje tiene frío en ARK?",
+        "respuesta_correcta": "Copo de nieve",
+        "entrega": "ARK Survival Evolved"
+      }
+    ],
+    "id_revision": 87
+  },
+  {
+    "nombre": "Water sausages",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "undertale__water_sausages.webp",
+    "ruta": "galeria/12/undertale__water_sausages.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-178",
+        "pregunta": "¿Cómo llama el texto en inglés de Undertale a las plantas alargadas del pasillo de la casa de Toriel después de conocer su nombre?",
+        "respuesta_correcta": "Water sausages",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "No pude verificar que la planta mostrada sea la del pasillo de la casa de Toriel.",
+    "id_revision": 88
+  },
+  {
+    "nombre": "Menú ACT",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "undertale__men_act.webp",
+    "ruta": "galeria/12/undertale__men_act.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-47",
+        "pregunta": "¿Qué acción de combate permite interactuar con el enemigo en vez de atacarlo en la versión inglesa?",
+        "respuesta_correcta": "ACT",
+        "entrega": "Undertale"
+      }
+    ],
+    "id_revision": 89
+  },
+  {
+    "nombre": "Ataque azul claro",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "undertale__ataque_azul_claro.webp",
+    "ruta": "galeria/12/undertale__ataque_azul_claro.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-45",
+        "pregunta": "¿Cómo se evitan los ataques azules claros en Undertale?",
+        "respuesta_correcta": "Quedándose quieto",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "Las capturas localizadas correspondían a recreaciones de fans o no mostraban un ataque azul claro verificable.",
+    "id_revision": 90
+  },
+  {
+    "nombre": "UNDERTALE Soundtrack",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "undertale__undertale_soundtrack.webp",
+    "ruta": "galeria/12/undertale__undertale_soundtrack.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-101",
+        "pregunta": "¿Qué tema abre la banda sonora oficial de Undertale publicada por Toby Fox?",
+        "respuesta_correcta": "Once Upon a Time",
+        "entrega": "Undertale"
+      },
+      {
+        "id": "3-101",
+        "pregunta": "¿Qué número de pista tiene His Theme en el álbum original UNDERTALE Soundtrack de Toby Fox?",
+        "respuesta_correcta": "90",
+        "entrega": "Undertale"
+      },
+      {
+        "id": "3-111",
+        "pregunta": "¿Qué pista viene justo después de Once Upon a Time en la banda sonora original de Undertale?",
+        "respuesta_correcta": "Start Menu",
+        "entrega": "Undertale"
+      }
+    ],
+    "id_revision": 91
+  },
+  {
+    "nombre": "Mew Mew Kissy Cutie",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "undertale__mew_mew_kissy_cutie.webp",
+    "ruta": "galeria/12/undertale__mew_mew_kissy_cutie.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-126",
+        "pregunta": "En Undertale, ¿cómo se llama el programa de anime que entusiasma a Alphys durante el concurso de Mettaton?",
+        "respuesta_correcta": "Mew Mew Kissy Cutie",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "Las referencias encontradas corresponden a Mew Mew Kissy Cutie 2, no a la escena del concurso indicada.",
+    "id_revision": 92
+  },
+  {
+    "nombre": "Fry-Pan Mountain",
+    "videojuego": "Dragon Ball",
+    "tema_del_banco": "Dragon Ball",
+    "entrega": "Dragon Ball",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "dragon_ball__fry_pan_mountain.webp",
+    "ruta": "galeria/13/dragon_ball__fry_pan_mountain.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-331",
+        "pregunta": "Dragon Ball · ¿Cómo se llama la montaña que arde alrededor del castillo del Rey Gyuma en Dragon Ball?",
+        "respuesta_correcta": "Fry-Pan Mountain",
+        "entrega": "Dragon Ball"
+      }
+    ],
+    "id_revision": 93
+  },
+  {
+    "nombre": "La Luna",
+    "videojuego": "Dragon Ball",
+    "tema_del_banco": "Dragon Ball",
+    "entrega": "Dragon Ball",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "dragon_ball__la_luna.webp",
+    "ruta": "galeria/13/dragon_ball__la_luna.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-139",
+        "pregunta": "En la final del 21.º torneo de Dragon Ball, ¿qué destruye Jackie Chun para detener la transformación de Goku?",
+        "respuesta_correcta": "La Luna",
+        "entrega": "Dragon Ball"
+      }
+    ],
+    "id_revision": 94
+  },
+  {
+    "nombre": "Dabura",
+    "videojuego": "Dragon Ball",
+    "tema_del_banco": "Dragon Ball",
+    "entrega": "Dragon Ball Z",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "dragon_ball_z__dabura.webp",
+    "ruta": "galeria/13/dragon_ball_z__dabura.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-206",
+        "pregunta": "¿Qué efecto tiene la saliva de Dabura sobre Piccolo y Krilin en Dragon Ball Z?",
+        "respuesta_correcta": "Los petrifica",
+        "entrega": "Dragon Ball Z"
+      }
+    ],
+    "id_revision": 95
+  },
+  {
+    "nombre": "Capsule Corporation",
+    "videojuego": "Dragon Ball",
+    "tema_del_banco": "Dragon Ball",
+    "entrega": "Dragon Ball",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "dragon_ball__capsule_corporation.webp",
+    "ruta": "galeria/13/dragon_ball__capsule_corporation.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-50",
+        "pregunta": "¿Qué compañía aparece en la ropa y los vehículos de la familia de Bulma?",
+        "respuesta_correcta": "Capsule Corporation",
+        "entrega": "Dragon Ball"
+      }
+    ],
+    "id_revision": 96
+  },
+  {
+    "nombre": "Patrulla Roja",
+    "videojuego": "Dragon Ball",
+    "tema_del_banco": "Dragon Ball",
+    "entrega": "Dragon Ball",
+    "categoria": "Grupo",
+    "nombre_archivo_esperado": "dragon_ball__patrulla_roja.webp",
+    "ruta": "galeria/13/dragon_ball__patrulla_roja.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-51",
+        "pregunta": "En Dragon Ball, ¿qué nombre tiene el ejército del comandante Red que va tras las esferas?",
+        "respuesta_correcta": "Patrulla Roja",
+        "entrega": "Dragon Ball"
+      }
+    ],
+    "id_revision": 97
+  },
+  {
+    "nombre": "Akamaru",
+    "videojuego": "Naruto",
+    "tema_del_banco": "Naruto",
+    "entrega": "Naruto",
+    "categoria": "Criatura",
+    "nombre_archivo_esperado": "naruto__akamaru.webp",
+    "ruta": "galeria/14/naruto__akamaru.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-54",
+        "pregunta": "¿Cómo se llama el perro que acompaña a Kiba en Naruto?",
+        "respuesta_correcta": "Akamaru",
+        "entrega": "Naruto"
+      }
+    ],
+    "id_revision": 98
+  },
+  {
+    "nombre": "Arena de Gaara",
+    "videojuego": "Naruto",
+    "tema_del_banco": "Naruto",
+    "entrega": "Naruto",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "naruto__arena_de_gaara.webp",
+    "ruta": "galeria/14/naruto__arena_de_gaara.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-57",
+        "pregunta": "¿Qué elemento controla Gaara desde pequeño para protegerse?",
+        "respuesta_correcta": "Arena",
+        "entrega": "Naruto"
+      }
+    ],
+    "id_revision": 99
+  },
+  {
+    "nombre": "Globo de agua",
+    "videojuego": "Naruto",
+    "tema_del_banco": "Naruto",
+    "entrega": "Naruto",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "naruto__globo_de_agua.webp",
+    "ruta": "galeria/14/naruto__globo_de_agua.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-206",
+        "pregunta": "¿Qué contiene el globo de la primera etapa del entrenamiento del Rasengan en Naruto?",
+        "respuesta_correcta": "Agua",
+        "entrega": "Naruto"
+      }
+    ],
+    "id_revision": 100
+  },
+  {
+    "nombre": "País de las Olas",
+    "videojuego": "Naruto",
+    "tema_del_banco": "Naruto",
+    "entrega": "Naruto",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "naruto__pais_de_las_olas.webp",
+    "ruta": "galeria/14/naruto__pais_de_las_olas.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-59",
+        "pregunta": "¿En qué país se desarrolla el primer gran arco de la historia de Naruto tras la formación del equipo 7?",
+        "respuesta_correcta": "País de las Olas",
+        "entrega": "Naruto"
+      }
+    ],
+    "id_revision": 101
+  },
+  {
+    "nombre": "Pelota de goma",
+    "videojuego": "Naruto",
+    "tema_del_banco": "Naruto",
+    "entrega": "Naruto",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "naruto__pelota_de_goma.webp",
+    "ruta": "galeria/14/naruto__pelota_de_goma.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-207",
+        "pregunta": "¿Qué objeto debe reventar Naruto en la segunda etapa del entrenamiento del Rasengan?",
+        "respuesta_correcta": "Una pelota de goma",
+        "entrega": "Naruto"
+      }
+    ],
+    "motivo": "No encontré una imagen distinta que confirme inequívocamente la pelota de goma de la segunda etapa.",
+    "id_revision": 102
+  },
+  {
+    "nombre": "Clan Yamanaka",
+    "videojuego": "Naruto",
+    "tema_del_banco": "Naruto",
+    "entrega": "Naruto",
+    "categoria": "Grupo",
+    "nombre_archivo_esperado": "naruto__clan_yamanaka.webp",
+    "ruta": "galeria/14/naruto__clan_yamanaka.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-57",
+        "pregunta": "¿Qué clan de Konoha utiliza una técnica para transferir la mente a otro cuerpo?",
+        "respuesta_correcta": "Yamanaka",
+        "entrega": "Naruto"
+      }
+    ],
+    "id_revision": 103
+  },
+  {
+    "nombre": "Losas de roble",
+    "videojuego": "Minecraft",
+    "tema_del_banco": "Minecraft",
+    "entrega": "Minecraft: Java Edition 1.20",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "minecraft_java_edition_1_20__losas_de_roble.webp",
+    "ruta": "galeria/15/minecraft_java_edition_1_20__losas_de_roble.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-247",
+        "pregunta": "Minecraft Java 1.20 · ¿Qué cantidad de losas de roble da una sola fabricación en la mesa?",
+        "respuesta_correcta": "6",
+        "entrega": "Minecraft: Java Edition 1.20"
+      }
+    ],
+    "id_revision": 104
+  },
+  {
+    "nombre": "Mapa de exploración del bosque",
+    "videojuego": "Minecraft",
+    "tema_del_banco": "Minecraft",
+    "entrega": "Minecraft: Java Edition 1.21",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "minecraft_java_edition_1_21__mapa_de_exploracion_del_bosque.webp",
+    "ruta": "galeria/15/minecraft_java_edition_1_21__mapa_de_exploracion_del_bosque.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-62",
+        "pregunta": "En Minecraft Java 1.21, ¿qué instrumento localiza una mansión del bosque a través de un intercambio con un cartógrafo?",
+        "respuesta_correcta": "Mapa de exploración del bosque",
+        "entrega": "Minecraft: Java Edition 1.21"
+      }
+    ],
+    "id_revision": 105
+  },
+  {
+    "nombre": "Rayo sobre cobre",
+    "videojuego": "Minecraft",
+    "tema_del_banco": "Minecraft",
+    "entrega": "Minecraft",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "minecraft__rayo_sobre_cobre.webp",
+    "ruta": "galeria/15/minecraft__rayo_sobre_cobre.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-104",
+        "pregunta": "En Minecraft, ¿qué fenómeno natural puede revertir la oxidación de bloques de cobre sin encerar?",
+        "respuesta_correcta": "Un rayo",
+        "entrega": "Minecraft"
+      }
+    ],
+    "id_revision": 106
+  },
+  {
+    "nombre": "DJVI",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash__djvi.webp",
+    "ruta": "galeria/16/geometry_dash__djvi.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-184",
+        "pregunta": "¿Quién compuso Back On Track en Geometry Dash?",
+        "respuesta_correcta": "DJVI",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "Solo se localizaron logotipos y portadas musicales, no retrato comprobable.",
+    "id_revision": 107
+  },
+  {
+    "nombre": "Estrella",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "geometry_dash__estrella.webp",
+    "ruta": "galeria/16/geometry_dash__estrella.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-64",
+        "pregunta": "¿Qué recompensa con forma de astro obtenés al completar por primera vez un nivel oficial clásico de Geometry Dash?",
+        "respuesta_correcta": "Estrellas",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "Solo se localizó una estrella genérica, no el sprite comprobado del juego.",
+    "id_revision": 108
+  },
+  {
+    "nombre": "F-777",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash__f_777.webp",
+    "ruta": "galeria/16/geometry_dash__f_777.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-64",
+        "pregunta": "¿Quién compuso el tema de Deadlocked en Geometry Dash?",
+        "respuesta_correcta": "F-777",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "id_revision": 109
+  },
+  {
+    "nombre": "MDK",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash__mdk.webp",
+    "ruta": "galeria/16/geometry_dash__mdk.webp",
+    "estado": "imagen_incorrecta",
+    "preguntas_asociadas": [
+      {
+        "id": "3-67",
+        "pregunta": "¿Qué artista figura en los créditos musicales del nivel principal Dash?",
+        "respuesta_correcta": "MDK",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "La fuente presenta a un guitarrista homónimo. No acredita a Morgan David King, autor de Dash.",
+    "id_revision": 110,
+    "archivo_en_revision": "revision_complemento_2/galeria/16/geometry_dash__mdk.webp"
+  },
+  {
+    "nombre": "Moneda de usuario",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "geometry_dash__moneda_de_usuario.webp",
+    "ruta": "galeria/16/geometry_dash__moneda_de_usuario.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-66",
+        "pregunta": "¿Qué tipo de moneda distingue las recogidas verificadas de los niveles de usuario frente a las secretas doradas de RobTop?",
+        "respuesta_correcta": "Plateadas",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "Las capturas no aíslan la moneda de usuario auténtica; no se pudo verificar el sprite.",
+    "id_revision": 111
+  },
+  {
+    "nombre": "Portal dual",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "geometry_dash__portal_dual.webp",
+    "ruta": "galeria/16/geometry_dash__portal_dual.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-130",
+        "pregunta": "En Geometry Dash, ¿qué modo permite manejar dos iconos simultáneamente al atravesar su portal?",
+        "respuesta_correcta": "Dual",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "La lámina encontrada contiene ilustraciones de fans, no un portal dual auténtico aislado.",
+    "id_revision": 112
+  },
+  {
+    "nombre": "Portal mini",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "geometry_dash__portal_mini.webp",
+    "ruta": "galeria/16/geometry_dash__portal_mini.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-65",
+        "pregunta": "¿Qué color tiene el portal que reduce el icono a tamaño mini en el juego clásico?",
+        "respuesta_correcta": "Rosa",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "La lámina encontrada contiene ilustraciones de fans, no el portal mini auténtico aislado.",
+    "id_revision": 113
+  },
+  {
+    "nombre": "Step",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash__step.webp",
+    "ruta": "galeria/16/geometry_dash__step.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-184",
+        "pregunta": "¿Quién aparece como artista de la pista Polargeist de Geometry Dash?",
+        "respuesta_correcta": "Step",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "No se encontró fotografía atribuible con seguridad al músico.",
+    "id_revision": 114
+  },
+  {
+    "nombre": "Waterflame",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash__waterflame.webp",
+    "ruta": "galeria/16/geometry_dash__waterflame.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-114",
+        "pregunta": "¿Quién compuso la música de Electroman Adventures en Geometry Dash?",
+        "respuesta_correcta": "Waterflame",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "No pude obtener una fotografía comprobable del músico.",
+    "id_revision": 115
+  },
+  {
+    "nombre": "Dex Arson",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash World",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash_world__dex_arson.webp",
+    "ruta": "galeria/16/geometry_dash_world__dex_arson.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-207",
+        "pregunta": "¿Qué artista compuso Embers de Geometry Dash World?",
+        "respuesta_correcta": "Dex Arson",
+        "entrega": "Geometry Dash World"
+      }
+    ],
+    "id_revision": 116
+  },
+  {
+    "nombre": "Waterflame",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash World",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash_world__waterflame.webp",
+    "ruta": "galeria/16/geometry_dash_world__waterflame.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-206",
+        "pregunta": "¿Quién compuso Space Pirates para Geometry Dash World?",
+        "respuesta_correcta": "Waterflame",
+        "entrega": "Geometry Dash World"
+      }
+    ],
+    "motivo": "No pude obtener una fotografía comprobable del músico.",
+    "id_revision": 117
+  },
+  {
+    "nombre": "Modo plataformas",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "geometry_dash__modo_plataformas.webp",
+    "ruta": "galeria/16/geometry_dash__modo_plataformas.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-67",
+        "pregunta": "¿Qué modalidad de la versión 2.2 permite desplazarse hacia atrás y detener el icono en el suelo?",
+        "respuesta_correcta": "Plataformas",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "id_revision": 118
+  },
+  {
+    "nombre": "Dave Johnston",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike (original)",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "counter_strike_original__dave_johnston.webp",
+    "ruta": "galeria/17/counter_strike_original__dave_johnston.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-131",
+        "pregunta": "¿Qué diseñador creó el Dust II original para Counter-Strike?",
+        "respuesta_correcta": "Dave Johnston",
+        "entrega": "Counter-Strike (original)"
+      }
+    ],
+    "motivo": "No localicé un retrato atribuible de forma inequívoca al creador de Dust.",
+    "id_revision": 119
+  },
+  {
+    "nombre": "Glen Cooper",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike (original)",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "counter_strike_original__glen_cooper.webp",
+    "ruta": "galeria/17/counter_strike_original__glen_cooper.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-185",
+        "pregunta": "¿Quién diseñó el mapa Italy original de Counter-Strike usando el alias glenC?",
+        "respuesta_correcta": "Glen Cooper",
+        "entrega": "Counter-Strike (original)"
+      }
+    ],
+    "motivo": "No localicé un retrato verificable del creador.",
+    "id_revision": 120
+  },
+  {
+    "nombre": "Jaison Green (DigiChaos)",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike (original)",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "counter_strike_original__jaison_green_digichaos.webp",
+    "ruta": "galeria/17/counter_strike_original__jaison_green_digichaos.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-186",
+        "pregunta": "¿Qué alias utilizó Jaison Green al trabajar en las texturas del mapa Italy de Counter-Strike clásico?",
+        "respuesta_correcta": "DigiChaos",
+        "entrega": "Counter-Strike (original)"
+      }
+    ],
+    "motivo": "No localicé un retrato verificable del creador.",
+    "id_revision": 121
+  },
+  {
+    "nombre": "Trofeo Major",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "counter_strike__trofeo_major.webp",
+    "ruta": "galeria/17/counter_strike__trofeo_major.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-68",
+        "pregunta": "¿Cómo se llama la competición de mayor categoría patrocinada por Valve en Counter-Strike?",
+        "respuesta_correcta": "Major",
+        "entrega": "Counter-Strike"
+      }
+    ],
+    "id_revision": 122
+  },
+  {
+    "nombre": "Tabla de puntuación",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "counter_strike__tabla_de_puntuaci_n.webp",
+    "ruta": "galeria/17/counter_strike__tabla_de_puntuaci_n.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-69",
+        "pregunta": "¿Qué función tiene la tabla de puntuación durante una partida de Counter-Strike?",
+        "respuesta_correcta": "Consultar estadísticas",
+        "entrega": "Counter-Strike"
+      }
+    ],
+    "id_revision": 123
+  },
+  {
+    "nombre": "Ace",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "counter_strike__ace.webp",
+    "ruta": "galeria/17/counter_strike__ace.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-70",
+        "pregunta": "¿Qué término usa la comunidad de Counter-Strike para un jugador que consigue las cinco eliminaciones rivales en una ronda de cinco contra cinco?",
+        "respuesta_correcta": "Ace",
+        "entrega": "Counter-Strike"
+      }
+    ],
+    "id_revision": 124
+  },
+  {
+    "nombre": "Steam",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike 2",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "counter_strike_2__steam.webp",
+    "ruta": "galeria/17/counter_strike_2__steam.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-71",
+        "pregunta": "¿Qué plataforma distribuye oficialmente Counter-Strike 2 en PC?",
+        "respuesta_correcta": "Steam",
+        "entrega": "Counter-Strike 2"
+      }
+    ],
+    "id_revision": 125
+  },
+  {
+    "nombre": "Source 2",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike 2",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "counter_strike_2__source_2.webp",
+    "ruta": "galeria/17/counter_strike_2__source_2.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-68",
+        "pregunta": "¿Qué motor gráfico utiliza Counter-Strike 2?",
+        "respuesta_correcta": "Source 2",
+        "entrega": "Counter-Strike 2"
+      }
+    ],
+    "id_revision": 126
+  },
+  {
+    "nombre": "Premier",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike 2",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "counter_strike_2__premier.webp",
+    "ruta": "galeria/17/counter_strike_2__premier.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-69",
+        "pregunta": "¿Qué nombre lleva el sistema competitivo de CS2 que incluye selección y veto de mapas y una puntuación numérica?",
+        "respuesta_correcta": "Premier",
+        "entrega": "Counter-Strike 2"
+      }
+    ],
+    "id_revision": 127
+  },
+  {
+    "nombre": "Wingman",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike 2",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "counter_strike_2__wingman.webp",
+    "ruta": "galeria/17/counter_strike_2__wingman.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-70",
+        "pregunta": "¿Qué modo oficial de Counter-Strike enfrenta a dos jugadores por equipo en mapas reducidos?",
+        "respuesta_correcta": "Wingman",
+        "entrega": "Counter-Strike 2"
+      }
+    ],
+    "id_revision": 128
+  },
+  {
+    "nombre": "Cloud9",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike Global Offensive",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "counter_strike_global_offensive__cloud9.webp",
+    "ruta": "galeria/17/counter_strike_global_offensive__cloud9.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-69",
+        "pregunta": "¿Qué organización ganó el Major de Boston en enero de 2018?",
+        "respuesta_correcta": "Cloud9",
+        "entrega": "Counter-Strike Global Offensive"
+      }
+    ],
+    "id_revision": 129
+  },
+  {
+    "nombre": "SK Gaming",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike Global Offensive",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "counter_strike_global_offensive__sk_gaming.webp",
+    "ruta": "galeria/17/counter_strike_global_offensive__sk_gaming.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-70",
+        "pregunta": "¿Qué organización brasileña ganó el Major de Colonia de 2016?",
+        "respuesta_correcta": "SK Gaming",
+        "entrega": "Counter-Strike Global Offensive"
+      }
+    ],
+    "id_revision": 130
+  },
+  {
+    "nombre": "Virtus.pro",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike Global Offensive",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "counter_strike_global_offensive__virtus_pro.webp",
+    "ruta": "galeria/17/counter_strike_global_offensive__virtus_pro.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-69",
+        "pregunta": "¿Qué equipo ganó el Major de Katowice 2014 ante Ninjas in Pyjamas?",
+        "respuesta_correcta": "Virtus.pro",
+        "entrega": "Counter-Strike Global Offensive"
+      }
+    ],
+    "id_revision": 131
+  },
+  {
+    "nombre": "Team EnVyUs",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike Global Offensive",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "counter_strike_global_offensive__team_envyus.webp",
+    "ruta": "galeria/17/counter_strike_global_offensive__team_envyus.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-70",
+        "pregunta": "¿Quién se llevó el título en el Major de Cluj-Napoca 2015?",
+        "respuesta_correcta": "Team EnVyUs",
+        "entrega": "Counter-Strike Global Offensive"
+      }
+    ],
+    "id_revision": 132
+  },
+  {
+    "nombre": "FaZe Clan",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike Global Offensive",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "counter_strike_global_offensive__faze_clan.webp",
+    "ruta": "galeria/17/counter_strike_global_offensive__faze_clan.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-71",
+        "pregunta": "¿Qué organización ganó su primer Major de CS:GO en Amberes en 2022 con karrigan como capitán?",
+        "respuesta_correcta": "FaZe Clan",
+        "entrega": "Counter-Strike Global Offensive"
+      }
+    ],
+    "id_revision": 133
+  },
+  {
+    "nombre": "Half-Life",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "counter_strike__half_life.webp",
+    "ruta": "galeria/17/counter_strike__half_life.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-160",
+        "pregunta": "¿Qué juego sirvió de base para el mod original de Counter-Strike?",
+        "respuesta_correcta": "Half-Life",
+        "entrega": "Counter-Strike"
+      }
+    ],
+    "id_revision": 134
+  },
+  {
+    "nombre": "Primera beta de Counter-Strike",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "counter_strike__primera_beta_de_counter_strike.webp",
+    "ruta": "galeria/17/counter_strike__primera_beta_de_counter_strike.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-160",
+        "pregunta": "¿En qué década apareció la primera beta pública de Counter-Strike?",
+        "respuesta_correcta": "Años 90",
+        "entrega": "Counter-Strike"
+      }
+    ],
+    "id_revision": 135
+  },
+  {
+    "nombre": "Hidden Path Entertainment",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike Global Offensive",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "counter_strike_global_offensive__hidden_path_entertainment.webp",
+    "ruta": "galeria/17/counter_strike_global_offensive__hidden_path_entertainment.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-160",
+        "pregunta": "¿Qué estudio colaboró con Valve en el desarrollo original de Counter-Strike: Global Offensive?",
+        "respuesta_correcta": "Hidden Path Entertainment",
+        "entrega": "Counter-Strike Global Offensive"
+      }
+    ],
+    "id_revision": 136
+  },
+  {
+    "nombre": "Ninjas in Pyjamas",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "counter_strike__ninjas_in_pyjamas.webp",
+    "ruta": "galeria/17/counter_strike__ninjas_in_pyjamas.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-211",
+        "pregunta": "En los torneos de Counter-Strike, ¿qué significan las siglas NiP?",
+        "respuesta_correcta": "Ninjas in Pyjamas",
+        "entrega": "Counter-Strike"
+      }
+    ],
+    "id_revision": 137
+  },
+  {
+    "nombre": "Fnatic",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike Global Offensive",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "counter_strike_global_offensive__fnatic.webp",
+    "ruta": "galeria/17/counter_strike_global_offensive__fnatic.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-210",
+        "pregunta": "¿Qué equipo se proclamó campeón del primer Major de CS:GO en DreamHack Winter 2013?",
+        "respuesta_correcta": "Fnatic",
+        "entrega": "Counter-Strike Global Offensive"
+      }
+    ],
+    "id_revision": 138
+  },
+  {
+    "nombre": "Ninjas in Pyjamas",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike Global Offensive",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "counter_strike_global_offensive__ninjas_in_pyjamas.webp",
+    "ruta": "galeria/17/counter_strike_global_offensive__ninjas_in_pyjamas.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-211",
+        "pregunta": "¿Qué equipo ganó el Major ESL One Cologne 2014 de CS:GO?",
+        "respuesta_correcta": "Ninjas in Pyjamas",
+        "entrega": "Counter-Strike Global Offensive"
+      }
+    ],
+    "id_revision": 139
+  },
+  {
+    "nombre": "Team LDLC",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike Global Offensive",
+    "categoria": "Equipo",
+    "nombre_archivo_esperado": "counter_strike_global_offensive__team_ldlc.webp",
+    "ruta": "galeria/17/counter_strike_global_offensive__team_ldlc.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-208",
+        "pregunta": "¿Qué conjunto francés ganó el Major de CS:GO DreamHack Winter 2014?",
+        "respuesta_correcta": "Team LDLC",
+        "entrega": "Counter-Strike Global Offensive"
+      }
+    ],
+    "id_revision": 140
+  },
+  {
+    "nombre": "DreamHack Winter 2013 en Jönköping",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike Global Offensive",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "counter_strike_global_offensive__dreamhack_winter_2013_en_j_nk_ping.webp",
+    "ruta": "galeria/17/counter_strike_global_offensive__dreamhack_winter_2013_en_j_nk_ping.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-209",
+        "pregunta": "¿En qué ciudad sueca se disputó la final del primer Major de CS:GO en 2013?",
+        "respuesta_correcta": "Jönköping",
+        "entrega": "Counter-Strike Global Offensive"
+      }
+    ],
+    "id_revision": 141
+  },
+  {
+    "nombre": "Superchampiñón",
+    "videojuego": "Super Mario",
+    "tema_del_banco": "Super Mario",
+    "entrega": "Super Mario Bros.",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "super_mario_bros__superchampinon.webp",
+    "ruta": "galeria/18/super_mario_bros__superchampinon.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-73",
+        "pregunta": "¿Qué objeto permite a Mario crecer desde su forma pequeña en Super Mario Bros. de NES?",
+        "respuesta_correcta": "Superchampiñón",
+        "entrega": "Super Mario Bros."
+      }
+    ],
+    "id_revision": 142
+  },
+  {
+    "nombre": "Caparazón azul",
+    "videojuego": "Super Mario",
+    "tema_del_banco": "Super Mario",
+    "entrega": "Super Mario World",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "super_mario_world__caparazon_azul.webp",
+    "ruta": "galeria/18/super_mario_world__caparazon_azul.webp",
+    "estado": "imagen_incorrecta",
+    "preguntas_asociadas": [
+      {
+        "id": "1-107",
+        "pregunta": "En Super Mario World, ¿qué efecto obtiene Yoshi al mantener un caparazón azul en la boca?",
+        "respuesta_correcta": "Puede volar",
+        "entrega": "Super Mario World"
+      }
+    ],
+    "motivo": "El sprite es el caparazón de Mask Koopa. Se necesita el caparazón azul normal de Super Mario World.",
+    "id_revision": 143,
+    "archivo_en_revision": "revision_complemento_2/galeria/18/super_mario_world__caparazon_azul.webp"
+  },
+  {
+    "nombre": "Reznor",
+    "videojuego": "Super Mario",
+    "tema_del_banco": "Super Mario",
+    "entrega": "Super Mario World",
+    "categoria": "Jefe",
+    "nombre_archivo_esperado": "super_mario_world__reznor.webp",
+    "ruta": "galeria/18/super_mario_world__reznor.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-74",
+        "pregunta": "¿Cómo se llama el dinosaurio de Super Mario World que aparece en grupos sobre plataformas giratorias en las fortalezas?",
+        "respuesta_correcta": "Reznor",
+        "entrega": "Super Mario World"
+      }
+    ],
+    "id_revision": 144
+  },
+  {
+    "nombre": "Square",
+    "videojuego": "Super Mario",
+    "tema_del_banco": "Super Mario",
+    "entrega": "Super Mario RPG",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "super_mario_rpg__square.webp",
+    "ruta": "galeria/18/super_mario_rpg__square.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-73",
+        "pregunta": "¿Quién desarrolló Super Mario RPG para SNES junto con Nintendo?",
+        "respuesta_correcta": "Square",
+        "entrega": "Super Mario RPG"
+      }
+    ],
+    "id_revision": 145
+  },
+  {
+    "nombre": "Tower of Babel",
+    "videojuego": "DOOM",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "DOOM (1993)",
+    "categoria": "Mapa o nivel",
+    "nombre_archivo_esperado": "doom_1993__tower_of_babel.webp",
+    "ruta": "galeria/20/doom_1993__tower_of_babel.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-83",
+        "pregunta": "¿Qué nivel del DOOM original alberga al Cyberdemon al final del segundo episodio?",
+        "respuesta_correcta": "Tower of Babel",
+        "entrega": "DOOM (1993)"
+      }
+    ],
+    "id_revision": 146
+  },
+  {
+    "nombre": "Bossfight",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "Geometry Dash SubZero",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash_subzero__bossfight.webp",
+    "ruta": "galeria/20/geometry_dash_subzero__bossfight.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-159",
+        "pregunta": "¿Qué artista compuso Nock Em para Geometry Dash SubZero?",
+        "respuesta_correcta": "Bossfight",
+        "entrega": "Geometry Dash SubZero"
+      }
+    ],
+    "motivo": "No localicé una fotografía verificable del productor Bossfight.",
+    "id_revision": 147
+  },
+  {
+    "nombre": "Gordon Freeman",
+    "videojuego": "Half-Life 2",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "Half-Life 2",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "half_life_2__gordon_freeman.webp",
+    "ruta": "galeria/20/half_life_2__gordon_freeman.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-87",
+        "pregunta": "¿En qué perspectiva se controla normalmente a Gordon en Half-Life 2?",
+        "respuesta_correcta": "Primera persona",
+        "entrega": "Half-Life 2"
+      }
+    ],
+    "id_revision": 148
+  },
+  {
+    "nombre": "Kabuto",
+    "videojuego": "Pokémon Rojo y Azul",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "Pokémon Rojo y Azul",
+    "categoria": "Criatura",
+    "nombre_archivo_esperado": "pokemon_rojo_y_azul__kabuto.webp",
+    "ruta": "galeria/20/pokemon_rojo_y_azul__kabuto.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-80",
+        "pregunta": "En Pokémon Rojo y Azul, ¿qué especie se obtiene al revivir el fósil domo?",
+        "respuesta_correcta": "Kabuto",
+        "entrega": "Pokémon Rojo y Azul"
+      }
+    ],
+    "id_revision": 149
+  },
+  {
+    "nombre": "Marowak",
+    "videojuego": "Pokémon Rojo y Azul",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "Pokémon Rojo y Azul",
+    "categoria": "Criatura",
+    "nombre_archivo_esperado": "pokemon_rojo_y_azul__marowak.webp",
+    "ruta": "galeria/20/pokemon_rojo_y_azul__marowak.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-80",
+        "pregunta": "¿Qué especie de Pokémon aparece como fantasma al final de la Torre Pokémon antes de ser identificada con el Scope Silph en Rojo y Azul?",
+        "respuesta_correcta": "Marowak",
+        "entrega": "Pokémon Rojo y Azul"
+      }
+    ],
+    "id_revision": 150
+  },
+  {
+    "nombre": "Cubo de compañía",
+    "videojuego": "Portal",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "Portal",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "portal__cubo_de_compania.webp",
+    "ruta": "galeria/20/portal__cubo_de_compania.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-85",
+        "pregunta": "¿Qué figura geométrica tiene el compañero con corazones en Portal?",
+        "respuesta_correcta": "Cubo",
+        "entrega": "Portal"
+      }
+    ],
+    "id_revision": 151
+  },
+  {
+    "nombre": "Luciérnagas",
+    "videojuego": "The Last of Us",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "The Last of Us",
+    "categoria": "Grupo",
+    "nombre_archivo_esperado": "the_last_of_us__luci_rnagas.webp",
+    "ruta": "galeria/20/the_last_of_us__luci_rnagas.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-87",
+        "pregunta": "¿Qué organización se identifica con un símbolo de insecto luminoso en The Last of Us?",
+        "respuesta_correcta": "Luciérnagas",
+        "entrega": "The Last of Us"
+      }
+    ],
+    "id_revision": 152
+  },
+  {
+    "nombre": "HAL Laboratory",
+    "videojuego": "Kirby’s Dream Land",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "Kirby’s Dream Land",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "kirby_s_dream_land__hal_laboratory.webp",
+    "ruta": "galeria/20/kirby_s_dream_land__hal_laboratory.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-109",
+        "pregunta": "¿Qué estudio desarrolló Kirby’s Dream Land para Game Boy?",
+        "respuesta_correcta": "HAL Laboratory",
+        "entrega": "Kirby’s Dream Land"
+      }
+    ],
+    "id_revision": 153
+  },
+  {
+    "nombre": "Valve",
+    "videojuego": "Valve",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "Valve",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "valve__valve.webp",
+    "ruta": "galeria/20/valve__valve.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-339",
+        "pregunta": "Historia y creadores · ¿Qué empresa cofundaron Gabe Newell y Mike Harrington en 1996?",
+        "respuesta_correcta": "Valve",
+        "entrega": "Valve"
+      }
+    ],
+    "id_revision": 154
+  },
+  {
+    "nombre": "Atari",
+    "videojuego": "Atari",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "Atari",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "atari__atari.webp",
+    "ruta": "galeria/20/atari__atari.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-339",
+        "pregunta": "Historia y creadores · ¿Qué empresa fundaron Nolan Bushnell y Ted Dabney en 1972?",
+        "respuesta_correcta": "Atari",
+        "entrega": "Atari"
+      }
+    ],
+    "motivo": "No se pudo descargar un logotipo de Atari verificable en esta revisión.",
+    "id_revision": 155
+  },
+  {
+    "nombre": "Dragon Age: Inquisition",
+    "videojuego": "Dragon Age: Inquisition",
+    "tema_del_banco": "GOTY",
+    "entrega": "Dragon Age: Inquisition",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "dragon_age_inquisition__dragon_age_inquisition.webp",
+    "ruta": "galeria/21/dragon_age_inquisition__dragon_age_inquisition.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-340",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2014?",
+        "respuesta_correcta": "Dragon Age: Inquisition",
+        "entrega": "Dragon Age: Inquisition"
+      }
+    ],
+    "id_revision": 156
+  },
+  {
+    "nombre": "The Witcher 3: Wild Hunt",
+    "videojuego": "The Witcher 3: Wild Hunt",
+    "tema_del_banco": "GOTY",
+    "entrega": "The Witcher 3: Wild Hunt",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "the_witcher_3_wild_hunt__the_witcher_3_wild_hunt.webp",
+    "ruta": "galeria/21/the_witcher_3_wild_hunt__the_witcher_3_wild_hunt.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-341",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2015?",
+        "respuesta_correcta": "The Witcher 3: Wild Hunt",
+        "entrega": "The Witcher 3: Wild Hunt"
+      }
+    ],
+    "id_revision": 157
+  },
+  {
+    "nombre": "Overwatch",
+    "videojuego": "Overwatch",
+    "tema_del_banco": "GOTY",
+    "entrega": "Overwatch",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "overwatch__overwatch.webp",
+    "ruta": "galeria/21/overwatch__overwatch.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-342",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2016?",
+        "respuesta_correcta": "Overwatch",
+        "entrega": "Overwatch"
+      }
+    ],
+    "id_revision": 158
+  },
+  {
+    "nombre": "The Legend of Zelda: Breath of the Wild",
+    "videojuego": "The Legend of Zelda: Breath of the Wild",
+    "tema_del_banco": "GOTY",
+    "entrega": "The Legend of Zelda: Breath of the Wild",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "the_legend_of_zelda_breath_of_the_wild__the_legend_of_zelda_breath_of_the_wild.webp",
+    "ruta": "galeria/21/the_legend_of_zelda_breath_of_the_wild__the_legend_of_zelda_breath_of_the_wild.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-343",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2017?",
+        "respuesta_correcta": "The Legend of Zelda: Breath of the Wild",
+        "entrega": "The Legend of Zelda: Breath of the Wild"
+      }
+    ],
+    "id_revision": 159
+  },
+  {
+    "nombre": "God of War",
+    "videojuego": "God of War",
+    "tema_del_banco": "GOTY",
+    "entrega": "God of War",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "god_of_war__god_of_war.webp",
+    "ruta": "galeria/21/god_of_war__god_of_war.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-344",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2018?",
+        "respuesta_correcta": "God of War",
+        "entrega": "God of War"
+      }
+    ],
+    "id_revision": 160
+  },
+  {
+    "nombre": "Sekiro: Shadows Die Twice",
+    "videojuego": "Sekiro: Shadows Die Twice",
+    "tema_del_banco": "GOTY",
+    "entrega": "Sekiro: Shadows Die Twice",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "sekiro_shadows_die_twice__sekiro_shadows_die_twice.webp",
+    "ruta": "galeria/21/sekiro_shadows_die_twice__sekiro_shadows_die_twice.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-345",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2019?",
+        "respuesta_correcta": "Sekiro: Shadows Die Twice",
+        "entrega": "Sekiro: Shadows Die Twice"
+      }
+    ],
+    "id_revision": 161
+  },
+  {
+    "nombre": "The Last of Us Part II",
+    "videojuego": "The Last of Us Part II",
+    "tema_del_banco": "GOTY",
+    "entrega": "The Last of Us Part II",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "the_last_of_us_part_ii__the_last_of_us_part_ii.webp",
+    "ruta": "galeria/21/the_last_of_us_part_ii__the_last_of_us_part_ii.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-346",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2020?",
+        "respuesta_correcta": "The Last of Us Part II",
+        "entrega": "The Last of Us Part II"
+      }
+    ],
+    "id_revision": 162
+  },
+  {
+    "nombre": "It Takes Two",
+    "videojuego": "It Takes Two",
+    "tema_del_banco": "GOTY",
+    "entrega": "It Takes Two",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "it_takes_two__it_takes_two.webp",
+    "ruta": "galeria/21/it_takes_two__it_takes_two.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-347",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2021?",
+        "respuesta_correcta": "It Takes Two",
+        "entrega": "It Takes Two"
+      }
+    ],
+    "id_revision": 163
+  },
+  {
+    "nombre": "Elden Ring",
+    "videojuego": "Elden Ring",
+    "tema_del_banco": "GOTY",
+    "entrega": "Elden Ring",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "elden_ring__elden_ring.webp",
+    "ruta": "galeria/21/elden_ring__elden_ring.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-348",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2022?",
+        "respuesta_correcta": "Elden Ring",
+        "entrega": "Elden Ring"
+      }
+    ],
+    "id_revision": 164
+  },
+  {
+    "nombre": "Baldur's Gate 3",
+    "videojuego": "Baldur's Gate 3",
+    "tema_del_banco": "GOTY",
+    "entrega": "Baldur's Gate 3",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "baldur_s_gate_3__baldur_s_gate_3.webp",
+    "ruta": "galeria/21/baldur_s_gate_3__baldur_s_gate_3.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-349",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2023?",
+        "respuesta_correcta": "Baldur's Gate 3",
+        "entrega": "Baldur's Gate 3"
+      }
+    ],
+    "id_revision": 165
+  },
+  {
+    "nombre": "Astro Bot",
+    "videojuego": "Astro Bot",
+    "tema_del_banco": "GOTY",
+    "entrega": "Astro Bot",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "astro_bot__astro_bot.webp",
+    "ruta": "galeria/21/astro_bot__astro_bot.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-350",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2024?",
+        "respuesta_correcta": "Astro Bot",
+        "entrega": "Astro Bot"
+      }
+    ],
+    "id_revision": 166
+  },
+  {
+    "nombre": "Clair Obscur: Expedition 33",
+    "videojuego": "Clair Obscur: Expedition 33",
+    "tema_del_banco": "GOTY",
+    "entrega": "Clair Obscur: Expedition 33",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "clair_obscur_expedition_33__clair_obscur_expedition_33.webp",
+    "ruta": "galeria/21/clair_obscur_expedition_33__clair_obscur_expedition_33.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-351",
+        "pregunta": "GOTY · ¿Qué juego ganó el GOTY de The Game Awards en 2025?",
+        "respuesta_correcta": "Clair Obscur: Expedition 33",
+        "entrega": "Clair Obscur: Expedition 33"
+      }
+    ],
+    "id_revision": 167
+  },
+  {
+    "nombre": "Trofeo de The Game Awards",
+    "videojuego": "The Game Awards",
+    "tema_del_banco": "GOTY",
+    "entrega": "The Game Awards",
+    "categoria": "Trofeo",
+    "nombre_archivo_esperado": "the_game_awards__trofeo_de_the_game_awards.webp",
+    "ruta": "galeria/21/the_game_awards__trofeo_de_the_game_awards.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-352",
+        "pregunta": "GOTY · ¿Qué significa GOTY en inglés?",
+        "respuesta_correcta": "Game of the Year",
+        "entrega": "The Game Awards"
+      }
+    ],
+    "id_revision": 168
+  },
+  {
+    "nombre": "BioWare",
+    "videojuego": "BioWare",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__bioware.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__bioware.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-340",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló Dragon Age: Inquisition, ganador del GOTY en 2014?",
+        "respuesta_correcta": "BioWare",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "id_revision": 169
+  },
+  {
+    "nombre": "CD Projekt Red",
+    "videojuego": "CD Projekt Red",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__cd_projekt_red.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__cd_projekt_red.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-341",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló The Witcher 3: Wild Hunt, ganador del GOTY en 2015?",
+        "respuesta_correcta": "CD Projekt Red",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "id_revision": 170
+  },
+  {
+    "nombre": "Blizzard Entertainment",
+    "videojuego": "Blizzard Entertainment",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__blizzard_entertainment.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__blizzard_entertainment.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-342",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló Overwatch, ganador del GOTY en 2016?",
+        "respuesta_correcta": "Blizzard Entertainment",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "id_revision": 171
+  },
+  {
+    "nombre": "Nintendo EPD",
+    "videojuego": "Nintendo EPD",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__nintendo_epd.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__nintendo_epd.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-343",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló The Legend of Zelda: Breath of the Wild, ganador del GOTY en 2017?",
+        "respuesta_correcta": "Nintendo EPD",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "motivo": "No se verificó un logotipo propio de Nintendo EPD; el logotipo general de Nintendo no lo reemplaza.",
+    "id_revision": 172
+  },
+  {
+    "nombre": "Santa Monica Studio",
+    "videojuego": "Santa Monica Studio",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__santa_monica_studio.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__santa_monica_studio.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-344",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló God of War, ganador del GOTY en 2018?",
+        "respuesta_correcta": "Santa Monica Studio",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "id_revision": 173
+  },
+  {
+    "nombre": "FromSoftware",
+    "videojuego": "FromSoftware",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__fromsoftware.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__fromsoftware.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-345",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló Sekiro: Shadows Die Twice, ganador del GOTY en 2019?",
+        "respuesta_correcta": "FromSoftware",
+        "entrega": "Estudios de videojuegos"
+      },
+      {
+        "id": "1-348",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló Elden Ring, ganador del GOTY en 2022?",
+        "respuesta_correcta": "FromSoftware",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "id_revision": 174
+  },
+  {
+    "nombre": "Naughty Dog",
+    "videojuego": "Naughty Dog",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__naughty_dog.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__naughty_dog.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-346",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló The Last of Us Part II, ganador del GOTY en 2020?",
+        "respuesta_correcta": "Naughty Dog",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "id_revision": 175
+  },
+  {
+    "nombre": "Hazelight Studios",
+    "videojuego": "Hazelight Studios",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__hazelight_studios.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__hazelight_studios.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-347",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló It Takes Two, ganador del GOTY en 2021?",
+        "respuesta_correcta": "Hazelight Studios",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "id_revision": 176
+  },
+  {
+    "nombre": "Larian Studios",
+    "videojuego": "Larian Studios",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__larian_studios.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__larian_studios.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-349",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló Baldur's Gate 3, ganador del GOTY en 2023?",
+        "respuesta_correcta": "Larian Studios",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "id_revision": 177
+  },
+  {
+    "nombre": "Team Asobi",
+    "videojuego": "Team Asobi",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__team_asobi.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__team_asobi.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-350",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló Astro Bot, ganador del GOTY en 2024?",
+        "respuesta_correcta": "Team Asobi",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "id_revision": 178
+  },
+  {
+    "nombre": "Sandfall Interactive",
+    "videojuego": "Sandfall Interactive",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__sandfall_interactive.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__sandfall_interactive.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-351",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló Clair Obscur: Expedition 33, ganador del GOTY en 2025?",
+        "respuesta_correcta": "Sandfall Interactive",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "id_revision": 179
+  },
+  {
+    "nombre": "Hearthstone",
+    "videojuego": "Hearthstone",
+    "tema_del_banco": "GOTY",
+    "entrega": "Hearthstone",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "hearthstone__hearthstone.webp",
+    "ruta": "galeria/21/hearthstone__hearthstone.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-340",
+        "pregunta": "GOTY · ¿Qué título de Blizzard Entertainment compitió por el GOTY en 2014?",
+        "respuesta_correcta": "Hearthstone",
+        "entrega": "Hearthstone"
+      }
+    ],
+    "id_revision": 180
+  },
+  {
+    "nombre": "Bloodborne",
+    "videojuego": "Bloodborne",
+    "tema_del_banco": "GOTY",
+    "entrega": "Bloodborne",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "bloodborne__bloodborne.webp",
+    "ruta": "galeria/21/bloodborne__bloodborne.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-341",
+        "pregunta": "GOTY · ¿Qué título de FromSoftware compitió por el GOTY en 2015?",
+        "respuesta_correcta": "Bloodborne",
+        "entrega": "Bloodborne"
+      }
+    ],
+    "id_revision": 181
+  },
+  {
+    "nombre": "Inside",
+    "videojuego": "Inside",
+    "tema_del_banco": "GOTY",
+    "entrega": "Inside",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "inside__inside.webp",
+    "ruta": "galeria/21/inside__inside.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-342",
+        "pregunta": "GOTY · ¿Qué título de Playdead compitió por el GOTY en 2016?",
+        "respuesta_correcta": "Inside",
+        "entrega": "Inside"
+      }
+    ],
+    "id_revision": 182
+  },
+  {
+    "nombre": "Horizon Zero Dawn",
+    "videojuego": "Horizon Zero Dawn",
+    "tema_del_banco": "GOTY",
+    "entrega": "Horizon Zero Dawn",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "horizon_zero_dawn__horizon_zero_dawn.webp",
+    "ruta": "galeria/21/horizon_zero_dawn__horizon_zero_dawn.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-343",
+        "pregunta": "GOTY · ¿Qué título de Guerrilla Games compitió por el GOTY en 2017?",
+        "respuesta_correcta": "Horizon Zero Dawn",
+        "entrega": "Horizon Zero Dawn"
+      }
+    ],
+    "id_revision": 183
+  },
+  {
+    "nombre": "Celeste",
+    "videojuego": "Celeste",
+    "tema_del_banco": "GOTY",
+    "entrega": "Celeste",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "celeste__celeste.webp",
+    "ruta": "galeria/21/celeste__celeste.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-344",
+        "pregunta": "GOTY · ¿Qué título de Maddy Makes Games compitió por el GOTY en 2018?",
+        "respuesta_correcta": "Celeste",
+        "entrega": "Celeste"
+      }
+    ],
+    "id_revision": 184
+  },
+  {
+    "nombre": "Control",
+    "videojuego": "Control",
+    "tema_del_banco": "GOTY",
+    "entrega": "Control",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "control__control.webp",
+    "ruta": "galeria/21/control__control.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-345",
+        "pregunta": "GOTY · ¿Qué título de Remedy Entertainment compitió por el GOTY en 2019?",
+        "respuesta_correcta": "Control",
+        "entrega": "Control"
+      }
+    ],
+    "id_revision": 185
+  },
+  {
+    "nombre": "Hades",
+    "videojuego": "Hades",
+    "tema_del_banco": "GOTY",
+    "entrega": "Hades",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "hades__hades.webp",
+    "ruta": "galeria/21/hades__hades.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-346",
+        "pregunta": "GOTY · ¿Qué título de Supergiant Games compitió por el GOTY en 2020?",
+        "respuesta_correcta": "Hades",
+        "entrega": "Hades"
+      }
+    ],
+    "id_revision": 186
+  },
+  {
+    "nombre": "Psychonauts 2",
+    "videojuego": "Psychonauts 2",
+    "tema_del_banco": "GOTY",
+    "entrega": "Psychonauts 2",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "psychonauts_2__psychonauts_2.webp",
+    "ruta": "galeria/21/psychonauts_2__psychonauts_2.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-347",
+        "pregunta": "GOTY · ¿Qué título de Double Fine compitió por el GOTY en 2021?",
+        "respuesta_correcta": "Psychonauts 2",
+        "entrega": "Psychonauts 2"
+      }
+    ],
+    "id_revision": 187
+  },
+  {
+    "nombre": "Stray",
+    "videojuego": "Stray",
+    "tema_del_banco": "GOTY",
+    "entrega": "Stray",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "stray__stray.webp",
+    "ruta": "galeria/21/stray__stray.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-348",
+        "pregunta": "GOTY · ¿Qué título de BlueTwelve Studio compitió por el GOTY en 2022?",
+        "respuesta_correcta": "Stray",
+        "entrega": "Stray"
+      }
+    ],
+    "id_revision": 188
+  },
+  {
+    "nombre": "Alan Wake 2",
+    "videojuego": "Alan Wake 2",
+    "tema_del_banco": "GOTY",
+    "entrega": "Alan Wake 2",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "alan_wake_2__alan_wake_2.webp",
+    "ruta": "galeria/21/alan_wake_2__alan_wake_2.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-349",
+        "pregunta": "GOTY · ¿Qué título de Remedy Entertainment compitió por el GOTY en 2023?",
+        "respuesta_correcta": "Alan Wake 2",
+        "entrega": "Alan Wake 2"
+      }
+    ],
+    "id_revision": 189
+  },
+  {
+    "nombre": "Balatro",
+    "videojuego": "Balatro",
+    "tema_del_banco": "GOTY",
+    "entrega": "Balatro",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "balatro__balatro.webp",
+    "ruta": "galeria/21/balatro__balatro.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-350",
+        "pregunta": "GOTY · ¿Qué título de LocalThunk compitió por el GOTY en 2024?",
+        "respuesta_correcta": "Balatro",
+        "entrega": "Balatro"
+      }
+    ],
+    "id_revision": 190
+  },
+  {
+    "nombre": "Hollow Knight: Silksong",
+    "videojuego": "Hollow Knight: Silksong",
+    "tema_del_banco": "GOTY",
+    "entrega": "Hollow Knight: Silksong",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "hollow_knight_silksong__hollow_knight_silksong.webp",
+    "ruta": "galeria/21/hollow_knight_silksong__hollow_knight_silksong.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-351",
+        "pregunta": "GOTY · ¿Qué título de Team Cherry compitió por el GOTY en 2025?",
+        "respuesta_correcta": "Hollow Knight: Silksong",
+        "entrega": "Hollow Knight: Silksong"
+      }
+    ],
+    "id_revision": 191
+  },
+  {
+    "nombre": "Christopher Nolan",
+    "videojuego": "The Game Awards",
+    "tema_del_banco": "GOTY",
+    "entrega": "The Game Awards 2020",
+    "categoria": "Persona",
+    "nombre_archivo_esperado": "the_game_awards_2020__christopher_nolan.webp",
+    "ruta": "galeria/21/the_game_awards_2020__christopher_nolan.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-352",
+        "pregunta": "GOTY · ¿Qué director de cine anunció el GOTY de 2020?",
+        "respuesta_correcta": "Christopher Nolan",
+        "entrega": "The Game Awards 2020"
+      }
+    ],
+    "id_revision": 192
+  },
+  {
+    "nombre": "Bayonetta 2",
+    "videojuego": "Bayonetta 2",
+    "tema_del_banco": "GOTY",
+    "entrega": "Bayonetta 2",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "bayonetta_2__bayonetta_2.webp",
+    "ruta": "galeria/21/bayonetta_2__bayonetta_2.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-340",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY Bayonetta 2 de PlatinumGames?",
+        "respuesta_correcta": "2014",
+        "entrega": "Bayonetta 2"
+      }
+    ],
+    "id_revision": 193
+  },
+  {
+    "nombre": "Fallout 4",
+    "videojuego": "Fallout 4",
+    "tema_del_banco": "GOTY",
+    "entrega": "Fallout 4",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "fallout_4__fallout_4.webp",
+    "ruta": "galeria/21/fallout_4__fallout_4.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-341",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY Fallout 4 de Bethesda Game Studios?",
+        "respuesta_correcta": "2015",
+        "entrega": "Fallout 4"
+      }
+    ],
+    "id_revision": 194
+  },
+  {
+    "nombre": "Titanfall 2",
+    "videojuego": "Titanfall 2",
+    "tema_del_banco": "GOTY",
+    "entrega": "Titanfall 2",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "titanfall_2__titanfall_2.webp",
+    "ruta": "galeria/21/titanfall_2__titanfall_2.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-342",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY Titanfall 2 de Respawn Entertainment?",
+        "respuesta_correcta": "2016",
+        "entrega": "Titanfall 2"
+      }
+    ],
+    "id_revision": 195
+  },
+  {
+    "nombre": "Persona 5",
+    "videojuego": "Persona 5",
+    "tema_del_banco": "GOTY",
+    "entrega": "Persona 5",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "persona_5__persona_5.webp",
+    "ruta": "galeria/21/persona_5__persona_5.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-343",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY Persona 5 de P-Studio?",
+        "respuesta_correcta": "2017",
+        "entrega": "Persona 5"
+      }
+    ],
+    "id_revision": 196
+  },
+  {
+    "nombre": "Monster Hunter: World",
+    "videojuego": "Monster Hunter: World",
+    "tema_del_banco": "GOTY",
+    "entrega": "Monster Hunter: World",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "monster_hunter_world__monster_hunter_world.webp",
+    "ruta": "galeria/21/monster_hunter_world__monster_hunter_world.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-344",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY Monster Hunter: World de Capcom?",
+        "respuesta_correcta": "2018",
+        "entrega": "Monster Hunter: World"
+      }
+    ],
+    "id_revision": 197
+  },
+  {
+    "nombre": "The Outer Worlds",
+    "videojuego": "The Outer Worlds",
+    "tema_del_banco": "GOTY",
+    "entrega": "The Outer Worlds",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "the_outer_worlds__the_outer_worlds.webp",
+    "ruta": "galeria/21/the_outer_worlds__the_outer_worlds.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-345",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY The Outer Worlds de Obsidian Entertainment?",
+        "respuesta_correcta": "2019",
+        "entrega": "The Outer Worlds"
+      }
+    ],
+    "id_revision": 198
+  },
+  {
+    "nombre": "Ghost of Tsushima",
+    "videojuego": "Ghost of Tsushima",
+    "tema_del_banco": "GOTY",
+    "entrega": "Ghost of Tsushima",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "ghost_of_tsushima__ghost_of_tsushima.webp",
+    "ruta": "galeria/21/ghost_of_tsushima__ghost_of_tsushima.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-346",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY Ghost of Tsushima de Sucker Punch Productions?",
+        "respuesta_correcta": "2020",
+        "entrega": "Ghost of Tsushima"
+      }
+    ],
+    "id_revision": 199
+  },
+  {
+    "nombre": "Metroid Dread",
+    "videojuego": "Metroid Dread",
+    "tema_del_banco": "GOTY",
+    "entrega": "Metroid Dread",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "metroid_dread__metroid_dread.webp",
+    "ruta": "galeria/21/metroid_dread__metroid_dread.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-347",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY Metroid Dread de MercurySteam?",
+        "respuesta_correcta": "2021",
+        "entrega": "Metroid Dread"
+      }
+    ],
+    "id_revision": 200
+  },
+  {
+    "nombre": "Xenoblade Chronicles 3",
+    "videojuego": "Xenoblade Chronicles 3",
+    "tema_del_banco": "GOTY",
+    "entrega": "Xenoblade Chronicles 3",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "xenoblade_chronicles_3__xenoblade_chronicles_3.webp",
+    "ruta": "galeria/21/xenoblade_chronicles_3__xenoblade_chronicles_3.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-348",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY Xenoblade Chronicles 3 de Monolith Soft?",
+        "respuesta_correcta": "2022",
+        "entrega": "Xenoblade Chronicles 3"
+      }
+    ],
+    "id_revision": 201
+  },
+  {
+    "nombre": "Resident Evil 4 (2023)",
+    "videojuego": "Resident Evil 4 (2023)",
+    "tema_del_banco": "GOTY",
+    "entrega": "Resident Evil 4 (2023)",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "resident_evil_4_2023__resident_evil_4_2023.webp",
+    "ruta": "galeria/21/resident_evil_4_2023__resident_evil_4_2023.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-349",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY Resident Evil 4 de Capcom (remake)?",
+        "respuesta_correcta": "2023",
+        "entrega": "Resident Evil 4 (2023)"
+      }
+    ],
+    "id_revision": 202
+  },
+  {
+    "nombre": "Metaphor: ReFantazio",
+    "videojuego": "Metaphor: ReFantazio",
+    "tema_del_banco": "GOTY",
+    "entrega": "Metaphor: ReFantazio",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "metaphor_refantazio__metaphor_refantazio.webp",
+    "ruta": "galeria/21/metaphor_refantazio__metaphor_refantazio.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-350",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY Metaphor: ReFantazio de Studio Zero?",
+        "respuesta_correcta": "2024",
+        "entrega": "Metaphor: ReFantazio"
+      }
+    ],
+    "id_revision": 203
+  },
+  {
+    "nombre": "Kingdom Come: Deliverance II",
+    "videojuego": "Kingdom Come: Deliverance II",
+    "tema_del_banco": "GOTY",
+    "entrega": "Kingdom Come: Deliverance II",
+    "categoria": "Portada",
+    "nombre_archivo_esperado": "kingdom_come_deliverance_ii__kingdom_come_deliverance_ii.webp",
+    "ruta": "galeria/21/kingdom_come_deliverance_ii__kingdom_come_deliverance_ii.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-351",
+        "pregunta": "GOTY · ¿En qué edición de The Game Awards fue finalista del GOTY Kingdom Come: Deliverance II de Warhorse Studios?",
+        "respuesta_correcta": "2025",
+        "entrega": "Kingdom Come: Deliverance II"
+      }
+    ],
+    "id_revision": 204
+  },
+  {
+    "nombre": "Yuji Itadori",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__yuji_itadori.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__yuji_itadori.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-353",
+        "pregunta": "Jujutsu Kaisen · ¿Quién se traga un objeto maldito para salvar a sus compañeros al inicio?",
+        "respuesta_correcta": "Yuji Itadori",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 205
+  },
+  {
+    "nombre": "Dedo de Sukuna",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "jujutsu_kaisen__dedo_de_sukuna.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__dedo_de_sukuna.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-354",
+        "pregunta": "Jujutsu Kaisen · ¿Qué parte del cuerpo de Sukuna consume Yuji en la escuela?",
+        "respuesta_correcta": "Un dedo",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 206
+  },
+  {
+    "nombre": "Satoru Gojo",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__satoru_gojo.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__satoru_gojo.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-355",
+        "pregunta": "Jujutsu Kaisen · ¿Qué profesor de pelo blanco suele cubrirse los ojos con una venda negra?",
+        "respuesta_correcta": "Satoru Gojo",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 207
+  },
+  {
+    "nombre": "Nobara Kugisaki",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__nobara_kugisaki.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__nobara_kugisaki.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-356",
+        "pregunta": "Jujutsu Kaisen · ¿Quién pelea con un martillo y clavos?",
+        "respuesta_correcta": "Nobara Kugisaki",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 208
+  },
+  {
+    "nombre": "Megumi Fushiguro",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__megumi_fushiguro.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__megumi_fushiguro.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-357",
+        "pregunta": "Jujutsu Kaisen · ¿Quién invoca perros divinos con las manos?",
+        "respuesta_correcta": "Megumi Fushiguro",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 209
+  },
+  {
+    "nombre": "Ryomen Sukuna",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__ryomen_sukuna.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__ryomen_sukuna.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-358",
+        "pregunta": "Jujutsu Kaisen · ¿Qué apodo recibe Sukuna?",
+        "respuesta_correcta": "Rey de las Maldiciones",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 210
+  },
+  {
+    "nombre": "Panda",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__panda.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__panda.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-359",
+        "pregunta": "Jujutsu Kaisen · ¿Qué animal parece ser el compañero de Maki que también tiene un núcleo de gorila?",
+        "respuesta_correcta": "Un panda",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 211
+  },
+  {
+    "nombre": "Escuela de hechicería de Tokio",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "jujutsu_kaisen__escuela_de_hechicer_a_de_tokio.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__escuela_de_hechicer_a_de_tokio.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-360",
+        "pregunta": "Jujutsu Kaisen · ¿Qué ciudad alberga la escuela de hechicería de Yuji?",
+        "respuesta_correcta": "Tokio",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 212
+  },
+  {
+    "nombre": "Partido de béisbol",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Escena",
+    "nombre_archivo_esperado": "jujutsu_kaisen__partido_de_b_isbol.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__partido_de_b_isbol.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-361",
+        "pregunta": "Jujutsu Kaisen · ¿Qué deporte juegan las escuelas al final del intercambio de la primera temporada?",
+        "respuesta_correcta": "Béisbol",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 213
+  },
+  {
+    "nombre": "Toge Inumaki",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__toge_inumaki.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__toge_inumaki.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-362",
+        "pregunta": "Jujutsu Kaisen · ¿Qué usa Toge Inumaki para hablar sin activar órdenes peligrosas?",
+        "respuesta_correcta": "Ingredientes de onigiri",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 214
+  },
+  {
+    "nombre": "Yuta Okkotsu",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen 0",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen_0__yuta_okkotsu.webp",
+    "ruta": "galeria/22/jujutsu_kaisen_0__yuta_okkotsu.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-363",
+        "pregunta": "Jujutsu Kaisen · ¿Quién protagoniza la película Jujutsu Kaisen 0?",
+        "respuesta_correcta": "Yuta Okkotsu",
+        "entrega": "Jujutsu Kaisen 0"
+      }
+    ],
+    "id_revision": 215
+  },
+  {
+    "nombre": "Shibuya",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "jujutsu_kaisen__shibuya.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__shibuya.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "0-364",
+        "pregunta": "Jujutsu Kaisen · ¿Qué barrio de Tokio da nombre al incidente de Halloween?",
+        "respuesta_correcta": "Shibuya",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 216
+  },
+  {
+    "nombre": "Escuela de hechicería de Kioto",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "jujutsu_kaisen__escuela_de_hechicer_a_de_kioto.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__escuela_de_hechicer_a_de_kioto.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-352",
+        "pregunta": "Jujutsu Kaisen · ¿Qué ciudad representa la escuela rival en el intercambio?",
+        "respuesta_correcta": "Kioto",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "motivo": "La imagen candidata de la escuela de Kioto no se pudo descargar.",
+    "id_revision": 217
+  },
+  {
+    "nombre": "Aoi Todo",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__aoi_todo.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__aoi_todo.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-353",
+        "pregunta": "Jujutsu Kaisen · ¿Quién llama hermano a Yuji tras preguntarle qué tipo de mujer le gusta?",
+        "respuesta_correcta": "Aoi Todo",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 218
+  },
+  {
+    "nombre": "Boogie Woogie",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Técnica",
+    "nombre_archivo_esperado": "jujutsu_kaisen__boogie_woogie.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__boogie_woogie.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-354",
+        "pregunta": "Jujutsu Kaisen · ¿Qué gesto usa Todo originalmente para activar Boogie Woogie?",
+        "respuesta_correcta": "Aplaudir",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 219
+  },
+  {
+    "nombre": "Kento Nanami",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__kento_nanami.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__kento_nanami.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-355",
+        "pregunta": "Jujutsu Kaisen · ¿Qué antiguo oficinista lleva corbata y combate con una hoja envuelta?",
+        "respuesta_correcta": "Kento Nanami",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 220
+  },
+  {
+    "nombre": "Mahito",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__mahito.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__mahito.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-356",
+        "pregunta": "Jujutsu Kaisen · ¿Quién altera la forma del alma al tocar a sus víctimas?",
+        "respuesta_correcta": "Mahito",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 221
+  },
+  {
+    "nombre": "Jogo",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__jogo.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__jogo.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-357",
+        "pregunta": "Jujutsu Kaisen · ¿Qué maldición tiene un volcán en la cabeza?",
+        "respuesta_correcta": "Jogo",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 222
+  },
+  {
+    "nombre": "Mai Zenin",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__mai_zenin.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__mai_zenin.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-358",
+        "pregunta": "Jujutsu Kaisen · ¿Quién es la hermana gemela de Maki?",
+        "respuesta_correcta": "Mai Zenin",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 223
+  },
+  {
+    "nombre": "Rika Orimoto",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen 0",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen_0__rika_orimoto.webp",
+    "ruta": "galeria/22/jujutsu_kaisen_0__rika_orimoto.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-359",
+        "pregunta": "Jujutsu Kaisen · ¿Cómo se llama la amiga de la infancia que persigue a Yuta como maldición?",
+        "respuesta_correcta": "Rika Orimoto",
+        "entrega": "Jujutsu Kaisen 0"
+      }
+    ],
+    "id_revision": 224
+  },
+  {
+    "nombre": "Suguru Geto",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__suguru_geto.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__suguru_geto.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-360",
+        "pregunta": "Jujutsu Kaisen · ¿Qué hechicero fue el mejor amigo de Gojo durante sus estudios?",
+        "respuesta_correcta": "Suguru Geto",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 225
+  },
+  {
+    "nombre": "Club de ocultismo",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Escena",
+    "nombre_archivo_esperado": "jujutsu_kaisen__club_de_ocultismo.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__club_de_ocultismo.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-361",
+        "pregunta": "Jujutsu Kaisen · ¿A qué club pertenece Yuji al comienzo de la serie?",
+        "respuesta_correcta": "Ocultismo",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 226
+  },
+  {
+    "nombre": "Momo Nishimiya con su escoba",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Escena",
+    "nombre_archivo_esperado": "jujutsu_kaisen__momo_nishimiya_con_su_escoba.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__momo_nishimiya_con_su_escoba.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-362",
+        "pregunta": "Jujutsu Kaisen · ¿Qué medio de transporte usa Momo Nishimiya para volar?",
+        "respuesta_correcta": "Una escoba",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 227
+  },
+  {
+    "nombre": "Moon Dregs",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__moon_dregs.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__moon_dregs.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-363",
+        "pregunta": "Jujutsu Kaisen · ¿Qué criatura acuática inspira la forma del shikigami de Junpei?",
+        "respuesta_correcta": "Medusa",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 228
+  },
+  {
+    "nombre": "Púrpura",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Técnica",
+    "nombre_archivo_esperado": "jujutsu_kaisen__p_rpura.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__p_rpura.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "1-364",
+        "pregunta": "Jujutsu Kaisen · ¿Qué combinación de colores origina el Púrpura de Gojo?",
+        "respuesta_correcta": "Azul y rojo",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 229
+  },
+  {
+    "nombre": "Masamichi Yaga",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__masamichi_yaga.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__masamichi_yaga.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-353",
+        "pregunta": "Jujutsu Kaisen · ¿Quién creó a Panda como cadáver maldito autónomo?",
+        "respuesta_correcta": "Masamichi Yaga",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 230
+  },
+  {
+    "nombre": "Técnica de proporción de Nanami",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Técnica",
+    "nombre_archivo_esperado": "jujutsu_kaisen__t_cnica_de_proporci_n_de_nanami.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__t_cnica_de_proporci_n_de_nanami.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-354",
+        "pregunta": "Jujutsu Kaisen · ¿Qué proporción usa Nanami para marcar un punto débil?",
+        "respuesta_correcta": "7 a 3",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 231
+  },
+  {
+    "nombre": "Kokichi Muta",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__kokichi_muta.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__kokichi_muta.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-355",
+        "pregunta": "Jujutsu Kaisen · ¿Qué estudiante controla a Mechamaru a distancia?",
+        "respuesta_correcta": "Kokichi Muta",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 232
+  },
+  {
+    "nombre": "Riko Amanai",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__riko_amanai.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__riko_amanai.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-356",
+        "pregunta": "Jujutsu Kaisen · ¿Quién debe fusionarse con Tengen durante la misión de Gojo y Geto?",
+        "respuesta_correcta": "Riko Amanai",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 233
+  },
+  {
+    "nombre": "Toji Fushiguro",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__toji_fushiguro.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__toji_fushiguro.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-357",
+        "pregunta": "Jujutsu Kaisen · ¿Qué asesino usa la Lanza Invertida del Cielo contra Gojo?",
+        "respuesta_correcta": "Toji Fushiguro",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 234
+  },
+  {
+    "nombre": "Shoko Ieiri",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__shoko_ieiri.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__shoko_ieiri.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-358",
+        "pregunta": "Jujutsu Kaisen · ¿Quién se encarga de la atención médica en la escuela de Tokio?",
+        "respuesta_correcta": "Shoko Ieiri",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 235
+  },
+  {
+    "nombre": "Gakuganji con su guitarra",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Escena",
+    "nombre_archivo_esperado": "jujutsu_kaisen__gakuganji_con_su_guitarra.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__gakuganji_con_su_guitarra.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-359",
+        "pregunta": "Jujutsu Kaisen · ¿Qué instrumento eléctrico toca el director Gakuganji para atacar?",
+        "respuesta_correcta": "Guitarra",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 236
+  },
+  {
+    "nombre": "Eso y Kechizu",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__eso_y_kechizu.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__eso_y_kechizu.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-360",
+        "pregunta": "Jujutsu Kaisen · ¿Qué dos hermanos de Choso enfrentan a Yuji y Nobara al final de la primera temporada?",
+        "respuesta_correcta": "Eso y Kechizu",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 237
+  },
+  {
+    "nombre": "Nue",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__nue.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__nue.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-361",
+        "pregunta": "Jujutsu Kaisen · ¿Qué shikigami alado de Megumi produce descargas eléctricas?",
+        "respuesta_correcta": "Nue",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 238
+  },
+  {
+    "nombre": "Dagon",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__dagon.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__dagon.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-362",
+        "pregunta": "Jujutsu Kaisen · ¿Qué maldición despliega un dominio con playa y palmeras en Shibuya?",
+        "respuesta_correcta": "Dagon",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 239
+  },
+  {
+    "nombre": "Prison Realm",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "jujutsu_kaisen__prison_realm.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__prison_realm.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-363",
+        "pregunta": "Jujutsu Kaisen · ¿Qué objeto usa el grupo de Kenjaku para sellar a Gojo?",
+        "respuesta_correcta": "Prison Realm",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 240
+  },
+  {
+    "nombre": "Avatar de Gege Akutami",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen (manga)",
+    "categoria": "Avatar",
+    "nombre_archivo_esperado": "jujutsu_kaisen_manga__avatar_de_gege_akutami.webp",
+    "ruta": "galeria/22/jujutsu_kaisen_manga__avatar_de_gege_akutami.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "2-364",
+        "pregunta": "Jujutsu Kaisen · ¿Quién escribió e ilustró el manga Jujutsu Kaisen?",
+        "respuesta_correcta": "Gege Akutami",
+        "entrega": "Jujutsu Kaisen (manga)"
+      }
+    ],
+    "id_revision": 241
+  },
+  {
+    "nombre": "Wasuke Itadori",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__wasuke_itadori.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__wasuke_itadori.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-352",
+        "pregunta": "Jujutsu Kaisen · ¿Cómo se llama el abuelo de Yuji?",
+        "respuesta_correcta": "Wasuke",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 242
+  },
+  {
+    "nombre": "Yuko Ozawa",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__yuko_ozawa.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__yuko_ozawa.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-353",
+        "pregunta": "Jujutsu Kaisen · ¿Qué apellido tiene la compañera de secundaria de Yuji que se reencuentra con él a través de Nobara?",
+        "respuesta_correcta": "Ozawa",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 243
+  },
+  {
+    "nombre": "Tsumiki Fushiguro",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__tsumiki_fushiguro.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__tsumiki_fushiguro.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-354",
+        "pregunta": "Jujutsu Kaisen · ¿Cómo se llama la hermanastra de Megumi?",
+        "respuesta_correcta": "Tsumiki",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 244
+  },
+  {
+    "nombre": "Misato Kuroi",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__misato_kuroi.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__misato_kuroi.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-355",
+        "pregunta": "Jujutsu Kaisen · ¿Quién cuidaba a Riko Amanai desde que perdió a sus padres?",
+        "respuesta_correcta": "Misato Kuroi",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 245
+  },
+  {
+    "nombre": "Yu Haibara",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__yu_haibara.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__yu_haibara.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-356",
+        "pregunta": "Jujutsu Kaisen · ¿Qué compañero de Nanami muere en una misión durante sus años de estudiante?",
+        "respuesta_correcta": "Yu Haibara",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 246
+  },
+  {
+    "nombre": "Juzo Kumiya",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__juzo_kumiya.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__juzo_kumiya.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-357",
+        "pregunta": "Jujutsu Kaisen · ¿Qué usuario de maldiciones fabrica un perchero en sus fantasías con el cuerpo de Gojo?",
+        "respuesta_correcta": "Juzo Kumiya",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 247
+  },
+  {
+    "nombre": "Bird Strike",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Técnica",
+    "nombre_archivo_esperado": "jujutsu_kaisen__bird_strike.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__bird_strike.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-358",
+        "pregunta": "Jujutsu Kaisen · ¿Qué nombre recibe la técnica de Mei Mei que sacrifica un cuervo en un ataque suicida?",
+        "respuesta_correcta": "Bird Strike",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 248
+  },
+  {
+    "nombre": "Noritoshi Kamo de Kioto",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__noritoshi_kamo_de_kioto.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__noritoshi_kamo_de_kioto.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-359",
+        "pregunta": "Jujutsu Kaisen · ¿Qué apellido comparte el estudiante de Kioto Noritoshi con un hechicero infame de la era Meiji?",
+        "respuesta_correcta": "Kamo",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 249
+  },
+  {
+    "nombre": "Mei Mei",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__mei_mei.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__mei_mei.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-360",
+        "pregunta": "Jujutsu Kaisen · ¿Quién acompaña a Utahime en la mansión encantada al inicio de la segunda temporada?",
+        "respuesta_correcta": "Mei Mei",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 250
+  },
+  {
+    "nombre": "Deidad de la viruela",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__deidad_de_la_viruela.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__deidad_de_la_viruela.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-361",
+        "pregunta": "Jujutsu Kaisen · ¿Qué espíritu de grado especial encierra a sus víctimas en un ataúd y las entierra en Shibuya?",
+        "respuesta_correcta": "Deidad de la viruela",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 251
+  },
+  {
+    "nombre": "Ui Ui",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__ui_ui.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__ui_ui.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-362",
+        "pregunta": "Jujutsu Kaisen · ¿Qué nombre tiene el hermano menor de Mei Mei?",
+        "respuesta_correcta": "Ui Ui",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 252
+  },
+  {
+    "nombre": "Jiro Awasaka",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__jiro_awasaka.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__jiro_awasaka.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-363",
+        "pregunta": "Jujutsu Kaisen · ¿Quién usa la técnica Inversa que debilita los golpes fuertes bajo una cortina de Shibuya?",
+        "respuesta_correcta": "Jiro Awasaka",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 253
+  },
+  {
+    "nombre": "Fumi",
+    "videojuego": "Jujutsu Kaisen",
+    "tema_del_banco": "Jujutsu Kaisen",
+    "entrega": "Jujutsu Kaisen",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "jujutsu_kaisen__fumi.webp",
+    "ruta": "galeria/22/jujutsu_kaisen__fumi.webp",
+    "estado": "disponible",
+    "preguntas_asociadas": [
+      {
+        "id": "3-364",
+        "pregunta": "Jujutsu Kaisen · ¿Qué amiga de la infancia de Nobara se queda en el pueblo cuando ella parte hacia Tokio, mientras Saori ya vive en la ciudad?",
+        "respuesta_correcta": "Fumi",
+        "entrega": "Jujutsu Kaisen"
+      }
+    ],
+    "id_revision": 254
+  }
+]

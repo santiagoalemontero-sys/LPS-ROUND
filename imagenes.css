@@ -1,0 +1,11 @@
+/* El fondo de la pregunta es ambiental y no depende de la solución. */
+[data-fase="pregunta"] .paisaje img{filter:blur(7px) saturate(.9) brightness(.78);scale:1.12}
+.revelacion{display:flex;align-items:center;justify-content:center;gap:clamp(12px,3vw,30px);width:min(560px,100%);margin:14px auto;padding:12px;background:linear-gradient(120deg,#ffffff0c,#ffffff03);border:1px solid #ffffff24;border-radius:18px}
+.revelacion img{width:46%;height:clamp(114px,22vh,206px);object-fit:contain;min-width:0;border-radius:10px;background:radial-gradient(ellipse,#ffffff0d,transparent 70%)}
+.revelacion.pixel img{image-rendering:pixelated}
+.revelacion figcaption{text-align:left;min-width:0;overflow-wrap:anywhere;flex:1}
+.revelacion strong{display:block;font-size:clamp(18px,3vw,28px);margin-top:6px;line-height:1.1}
+@media(prefers-reduced-motion:no-preference){.revelacion{animation:revelarFoto .28s ease-out}}
+@keyframes revelarFoto{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+.explicacion{margin:12px auto 18px;line-height:1.45;overflow-wrap:anywhere}
