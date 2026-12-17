@@ -37,16 +37,16 @@ Al llegar a cero se descarta la jugada pendiente. Si hay empate en el primer pue
 
 Tenés 20 segundos para confirmar cada respuesta desde que aparece la pregunta. La pausa detiene ambos relojes. Los comodines y las recargas no reinician el plazo. Si se acaba, se registra un error con cero puntos y se muestra la respuesta correcta. El límite no afecta a los ataques ni a los desempates.
 
-El banco tiene 1560 preguntas, 390 por dificultad. El dado sortea entre los niveles que tienen contenido inédito. Primero aparecen los temas nunca jugados y después las demás preguntas nuevas. Una vez agotadas, continúa la rotación sin límite de turnos. Las ampliaciones se incorporan a las partidas en curso.
+El banco tiene 1660 preguntas, 415 por dificultad. El dado sortea entre los niveles que tienen contenido inédito. Primero aparecen los temas nunca jugados y después las demás preguntas nuevas. Una vez agotadas, continúa la rotación sin límite de turnos. Las ampliaciones se incorporan a las partidas en curso.
 
 El navegador conserva el historial entre partidas mientras el almacenamiento local esté habilitado y no se borren los datos. En cada modalidad de duelo se ofrecen primero juegos que nadie eligió antes y luego los que tienen variantes sin estrenar. Al elegir un juego se priorizan sus variantes inéditas. Mentiroso recuerda los juegos elegidos y permite repetirlos.
 
 | Dificultad | Premio base | Pista | 50/50 | Opción múltiple | Escritas |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Fácil | 1 | 1 | 1 | 262 | 128 |
-| Normal | 3 | 2 | 2 | 283 | 107 |
-| Difícil | 5 | 4 | 3 | 248 | 142 |
-| Imposible | 10 | 8 | 7 | 237 | 153 |
+| Fácil | 1 | 1 | 1 | 286 | 129 |
+| Normal | 3 | 2 | 2 | 306 | 109 |
+| Difícil | 5 | 4 | 3 | 269 | 146 |
+| Imposible | 10 | 8 | 7 | 240 | 175 |
 
 Después de leer la pregunta podés gastar un multiplicador y una ayuda. Tenés siete dobles, siete triples y diez ayudas. En opción múltiple podés elegir entre una pista y descartar dos respuestas incorrectas con el 50/50. En las escritas solo hay pista. Ambas ayudas bloquean el uso de cualquiera de las dos en tu próxima pregunta individual. Los turnos ajenos y los duelos no afectan ese bloqueo.
 
@@ -54,7 +54,9 @@ El juego calcula dos tercios del premio multiplicado y redondea al entero más c
 
 La ronda 11 suma 50 preguntas de GOTY (The Game Awards de 2014 a 2025) y 50 de Jujutsu Kaisen (incluye la película 0 y las dos primeras temporadas).
 
-La ronda 12 incorpora 100 preguntas en ambos modos, 25 por dificultad. Conserva los identificadores de las primeras 1460 cartas.
+La ronda 13 incorpora 100 preguntas en ambos modos, 25 por dificultad. Conserva los identificadores de las primeras 1560 cartas.
+
+Ambos modos comparten el dado y la animación de dados.js. En las salas, el servidor determina la cara y reserva 1,02 segundos para la animación antes de los 20 segundos de respuesta. Las portadas de selección se incluyen al compilar para evitar descargas simultáneas durante el duelo.
 
 ## Dado de ataque
 

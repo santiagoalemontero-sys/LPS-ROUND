@@ -38,3 +38,11 @@ for (const ruta of archivos) {
   fs.copyFileSync(ruta, destino)
 }
 console.log(archivos.size + ' archivos en dist, ' + referencias.size + ' imágenes del catálogo verificadas.')
+
+// Una descarga al entrar evita una ráfaga de 15 solicitudes por jugador durante el duelo.
+const portadas = {}
+for (const fondo of catalogo.fondos) {
+  const ruta = 'galeria/' + fondo
+  portadas[ruta] = 'data:image/webp;base64,' + fs.readFileSync(ruta).toString('base64')
+}
+fs.writeFileSync('dist/online.js', leer('online.js').replace('const portadas={}', 'const portadas=' + JSON.stringify(portadas)))

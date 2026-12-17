@@ -3,6 +3,7 @@ const $=s=>document.querySelector(s)
 const main=$('main'), aviso=t=>$('#aviso').textContent=t||''
 const url=new URL(location.href)
 const codigo=(url.searchParams.get('sala')||'').trim().toUpperCase()
+const portadas={}
 const modosRed=['Aproximación','Quién es Quién','Último en Pie','Mentiroso']
 const socket=typeof io==='function'?io({transports:['websocket']}):null
 let s,delta=0,ocupado=false,activo=false
@@ -56,6 +57,13 @@ function formato(fin){
   return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')
 }
 function tick(){
+  const barra=$('#relojPregunta')
+  if(barra){
+    const segundos=Math.max(0,(s.fin-Date.now()-delta)/1000)
+    barra.style.setProperty('--restante',Math.min(1,segundos/(s.fase==='serie'?25:20)))
+    barra.classList.toggle('alerta',segundos<=5)
+    barra.querySelector('b').textContent=Math.ceil(segundos)+' s'
+  }
   if($('#salaTiempo'))$('#salaTiempo').textContent=formato(s.finSala)
   if($('#tiempoRed'))$('#tiempoRed').textContent=formato(s.fin)
 }
@@ -79,6 +87,39 @@ function charla(){
   return '<div class="charla">'+s.mensajes.map(x=>'<p><b>'+n(x.i)+'</b> '+esc(x.texto)+'</p>').join('')+'</div>'+
     (s.ids.includes(s.yo)?campo('mensaje','Enviar','Mensaje público del duelo',false,180):'')
 }
+const dadoRed=ataque=>{
+  const {caras,niveles,puntos}=s.dado
+  return '<button class="dado'+(ataque?' rojo':'')+'" data-tipo="'+(ataque?'dado':'tirar')+'" data-valor="" '+(s.yo===s.turno?'':'disabled')+'>'+interiorDado(ataque,caras,niveles,puntos)+'</button>'
+}
+function tablero(){
+  if(s.fase==='sala')return ''
+  const orden=s.jugadores.map((p,i)=>({...p,i})).sort((a,b)=>b.score-a.score)
+  const fichas=orden.map(({i,perfil,score,stock,conectado},k)=>
+    '<article style="--c:'+paletas[perfil.paleta][1]+'" class="'+(i===s.turno?'turno ':'')+(conectado?'':'ausente')+'">'+
+    '<small>'+(score===orden[0].score?'♛ Líder':(k+1)+'º')+(i===s.turno?' · TURNO':'')+(i===s.yo?' · Vos':'')+'</small>'+
+    '<h3>'+avatar(i,perfil)+n(i)+'</h3><strong>'+score+' pts</strong><div>'+
+    (conectado?'💡 '+stock[0]+'　×2 '+stock[1]+'　×3 '+stock[2]:'Desconectado')+'</div></article>').join('')
+  const usadas=s.total-s.restan
+  return '<div class="grid jugadores" style="--n:'+orden.length+'">'+fichas+'</div>'+
+    '<div class="avance"><span>Turnos · '+s.turnos+'</span><i><b style="width:'+100*usadas/s.total+'%"></b></i><span>Ciclo '+s.ciclo+' · '+usadas+' / '+s.total+' preguntas</span></div>'
+}
+const descripciones=['Dos números secretos · 20 s','Identidades privadas · 3 intentos','Por turnos · 25 s sin repetir','Consigna libre · Decide un árbitro']
+let pendiente
+function recibir(nuevo){
+  const b=$('.dado')
+  const d=nuevo.fase==='pregunta'?nuevo.carta.d:nuevo.fase==='temas'?nuevo.ataque:null
+  if(pendiente&&pendiente.epoca===nuevo.epoca){pendiente=nuevo;return}
+  pendiente=null
+  if(!b||d==null||!s?.dado||matchMedia('(prefers-reduced-motion: reduce)').matches)return dibujar(nuevo)
+  pendiente=nuevo
+  b.classList.add('girando')
+  main.querySelectorAll('button').forEach(x=>x.disabled=true)
+  animarDado(b,d,s.dado.niveles,s.dado.puntos,()=>pendiente?.epoca===nuevo.epoca,()=>{
+    const estado=pendiente
+    pendiente=null
+    dibujar(estado)
+  })
+}
 function panel(){
   const propio=s.turno===s.yo,host=s.host===s.yo,participa=s.ids?.includes(s.yo)
   const espera='<p>Esperando a '+n(s.turno)+'…</p>'
@@ -87,14 +128,14 @@ function panel(){
   const grupo=a=>'<div class="grupo">'+a.join('')+'</div>'
   switch(s.fase){
     case 'sala':return '<small>Sala privada</small><div class="codigo">'+s.codigo+'</div><p>Compartí el código o enviá este enlace</p><input id="enlace" aria-label="Invitación" readonly value="'+esc(url.href)+'">'+btn('copiar','Copiar enlace')+'<p>'+s.jugadores.length+' / 6 · Anfitrión '+n(s.host)+'</p>'+iniciar
-    case 'mesa':return (propio?'<h2>Es tu turno</h2>'+btn('tirar','⚄ Tirar dado','','primario')+btn('ataque','⚡ Atacar'):espera)+(host?'<p>'+btn('finalizar','Finalizar partida')+'</p>':'')
-    case 'rival':return '<h2>Elegir rival</h2>'+(propio?s.jugadores.map((p,i)=>i!==s.yo&&p.conectado?btn('rival',p.nombre,i):'').join('')+volver:espera)
-    case 'modalidad':return '<h2>Elegir duelo</h2>'+(propio?grupo(modosRed.map((t,i)=>s.modos[i]?btn('modo',t,i):''))+(!s.modos[3]?'<p>Mentiroso requiere un tercer jugador conectado.</p>':'')+volver:espera)
-    case 'dadoAtaque':return propio?btn('dado','⚄ Tirar dado de ataque','','primario')+volver:espera
-    case 'temas':return '<h2>Elegir tema</h2>'+grupo(s.temas.map((t,i)=>'<button data-tipo="tema" data-valor="'+i+'" '+(propio?'':'disabled')+'>'+esc(t)+'</button>'))
-    case 'pregunta':return (s.pista?'<p>Pista · '+esc(s.pista)+'</p>':'')+
+    case 'mesa':return '<small>Turno '+(s.turnos+1)+'</small><h2>'+n(s.turno)+(propio?', te toca':' está jugando')+'</h2>'+dadoRed(false)+(propio?'<p>'+btn('ataque','⚡ Atacar','','atacar')+'</p><small>Solo duelos</small>':espera)+(host?'<p>'+btn('finalizar','Finalizar partida')+'</p>':'')
+    case 'rival':return '<h2>¿A quién atacás?</h2><div class="rivales">'+s.jugadores.map((p,i)=>i!==s.turno&&p.conectado?'<button data-tipo="rival" data-valor="'+i+'" '+(propio?'':'disabled')+'>'+avatar(i,p.perfil)+n(i)+'</button>':'').join('')+'</div>'+(propio?volver:espera)
+    case 'modalidad':return '<h2>Elegí el duelo</h2><div class="modos">'+modosRed.map((t,i)=>'<button data-tipo="modo" data-valor="'+i+'" '+(propio&&s.modos[i]?'':'disabled')+'><strong>'+t+'</strong><span>'+descripciones[i]+'</span></button>').join('')+'</div>'+(!s.modos[3]?'<p>Mentiroso requiere un tercer jugador conectado.</p>':'')+(propio?volver:espera)
+    case 'dadoAtaque':return '<h2>'+esc(s.modo)+'</h2>'+dadoRed(true)+'<p>Si ganás, sumás 5 o 10 puntos. Solo perdés 15 si te gana tu rival. Empatar vale cero.</p>'+(propio?volver:espera)
+    case 'temas':return '<h2>Elegí el juego</h2><div class="grid mazos">'+s.temas.map((t,i)=>'<button data-tipo="tema" data-valor="'+i+'" '+(propio?'':'disabled')+'><img loading="lazy" alt="" src="'+esc(portadas[s.fondos[i]]||s.fondos[i])+'">'+esc(t)+'</button>').join('')+'</div>'
+    case 'pregunta':return (s.pista?'<p class="pista">💡 '+esc(s.pista)+'</p>':'')+
       (s.opciones?grupo(s.opciones.map(x=>propio?btn('opcion',x,x):'<article>'+esc(x)+'</article>')):propio?campo('responder','Confirmar','Tu respuesta',false,250):espera)+
-      (propio?'<p>'+['Pista','Doble','Triple','50/50'].map((x,i)=>s.poderes[i%3]&&(i!==3||s.opciones)?btn('poder',x+' · '+s.stock[i%3],i):'').join('')+'</p>':'')
+      (propio?'<div class="poderes">'+['Pista','Doble','Triple','50/50'].map((x,i)=>s.poderes[i%3]&&(i!==3||s.opciones)?btn('poder',x+' · '+s.stock[i%3],i):'').join('')+'</div>':'')
     case 'numero':return (participa?(s.enviado?'<p>Respuesta guardada. Esperando al rival.</p>':campo('numero','Confirmar','Entero de 0 a 99999',true,5)):'<p>Respuestas ocultas hasta el cierre.</p>')+(s.anterior?'<h3>Empate · Ronda anterior</h3>'+resultado(s.anterior):'')
     case 'privado':return (participa?'<small>Solo vos ves tu identidad</small><h2>'+esc(s.identidad)+'</h2>'+(s.retrato?'<img class="fotoRed" alt="" src="galeria/'+esc(s.retrato)+'">':'')+'<p>Intentos restantes · '+s.intentos+'</p>'+(s.intentos?campo('adivinar','Adivinar','Personaje del rival'):'<p>Sin intentos. Esperando a tu rival.</p>'):'<p>Identidades privadas</p>')+charla()
     case 'serie':return '<h3>Responde '+n(s.activo)+'</h3>'+(s.activo===s.yo?campo('palabra','Enviar','Sin repetir · Español o inglés'):'')+'<p>Respuestas aceptadas · '+s.usados.length+'</p><p>'+s.usados.map(esc).join(' · ')+'</p>'
@@ -112,8 +153,10 @@ function dibujar(nuevo){
   const gente=s.jugadores.map((p,i)=>'<article class="'+(i===s.turno?'turno ':'')+(p.conectado?'':'ausente')+'" style="--jugador:'+paletas[p.perfil.paleta][1]+'">'+avatar(i,p.perfil)+'<div>'+n(i)+(i===s.yo?' (vos)':'')+(s.host===i?' ♛':'')+'<br>'+(p.conectado?s.fase==='sala'?'En línea':p.score+' pts':'Desconectado · '+p.score+' pts')+'</div></article>').join('')
   const c=s.carta
   const tiempos=s.fase==='sala'||s.fase==='fin'?'':'<div class="tiempos">'+(s.finSala?'Sala <b id="salaTiempo"></b> · ':'Desempate final · ')+n(s.turno)+(s.rival!=null?' vs. '+n(s.rival):' juega')+(s.fin?' · <strong id="tiempoRed"></strong>':'')+'</div>'
-  const cabecera=c&&s.fase!=='resultado'?'<div class="temaRed" style="--fondo:url(&quot;'+esc(c.fondo)+'&quot;)"><small>'+esc(c.tema)+' · '+c.nivel+(s.finalistas?'':' · +'+c.puntos+' pts')+'</small><h2>'+esc(c.q)+'</h2></div>':''
-  main.innerHTML=tiempos+'<div class="gente">'+gente+'</div><section class="panel">'+(s.modo&&s.fase!=='fin'?'<small>'+esc(s.modo)+(s.ataque&&!s.finalistas?' · +'+(s.ataque===2?5:10)+' / −15 pts':'')+(s.ids&&!s.ids.includes(s.yo)&&s.arbitro!==s.yo?' · Espectador':'')+'</small>':'')+cabecera+panel()+'</section>'+
+  const cabecera=c&&s.fase!=='resultado'?'<div class="paisaje temaRed"><img alt="" src="'+esc(c.fondo)+'"><div><small>'+esc(c.nivel)+(s.modo?'':' · '+esc(c.tipo))+'</small><h3 class="tema">'+esc(c.tema)+'</h3></div></div>'+(s.finalistas?'':'<small class="valor">+'+c.puntos+' pts</small>'):''
+  const reloj=s.fin?'<div id="relojPregunta" role="timer"><span>Tiempo restante</span><i></i><b></b></div>':''
+  const pregunta=c&&s.fase!=='resultado'&&s.fase!=='mentiroso'?'<h2>'+esc(c.q)+'</h2>':''
+  main.innerHTML=tiempos+(s.fase==='sala'?'<div class="gente">'+gente+'</div>':tablero())+'<section class="panel '+(igual?'':'entra ')+(c?'d'+c.d:'')+'">'+cabecera+(s.modo&&!['fin','dadoAtaque'].includes(s.fase)?'<small>'+esc(s.modo)+(s.ataque&&!s.finalistas?' · +'+(s.ataque===2?5:10)+' / −15 pts':'')+(s.ids&&!s.ids.includes(s.yo)&&s.arbitro!==s.yo?' · Espectador':'')+'</small>':'')+reloj+pregunta+panel()+'</section>'+
     (s.resultado?.final?resultado(s.resultado):'')+(s.historial?'<details><summary>Sala '+s.codigo+' · '+s.turnos+' turnos · '+s.cantidad+' preguntas</summary>'+s.historial.map(x=>'<p>'+esc(x)+'</p>').join('')+'</details>':'')
   for(const [tipo,v,foco] of campos){
     const el=$('form[data-accion="'+tipo+'"] input')
@@ -167,9 +210,9 @@ if(!socket){
     if(sesion)entrar(sesion)
     else main.querySelectorAll('button').forEach(b=>b.disabled=false)
   })
-  socket.on('estado',dibujar)
+  socket.on('estado',recibir)
   socket.on('disconnect',razon=>{
-    activo=false;ocupado=false
+    pendiente=null;activo=false;ocupado=false
     $('#conexion').textContent='Sin conexión'
     aviso(razon==='io server disconnect'?'Sesión abierta en otra pestaña':'Reconectando con la sala…')
     if(s?.fase==='privado')main.innerHTML='<p>Identidad oculta hasta reconectar.</p>'

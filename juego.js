@@ -162,8 +162,7 @@ function marcadores(){
 }
 function dado(ataque=false){
  const disponibles=ataque?[2,3]:nivelesDisponibles()
- const caras=niveles.map((x,d)=>'<span data-nivel="'+d+'" class="d'+d+'">'+('⚀⚁⚂⚃'[d])+' '+x+' · '+puntos[d]+'</span>')
- return boton('<b class="cubo" aria-hidden="true">⚃</b><strong>'+(ataque?'Tirar dado de ataque':'Tirar dado')+'</strong><div class="caras">'+caras.filter((_,d)=>disponibles.includes(d)).join('')+'</div>',ataque?'lanzar(true)':'lanzar()',false,'dado'+(ataque?' rojo':''),false)
+ return boton(interiorDado(ataque,disponibles,niveles,puntos),ataque?'lanzar(true)':'lanzar()',false,'dado'+(ataque?' rojo':''),false)
 }
 function lanzar(ataque=false){
  if(g.fase!==(ataque?'dadoAtaque':'mesa'))return
@@ -176,21 +175,7 @@ function lanzar(ataque=false){
  tocar(ataque?'ataque':'carta')
  if(matchMedia('(prefers-reduced-motion: reduce)').matches){pintar();return}
  const partida=g,fase=g.fase,d=carta().d
- const caras=b.querySelectorAll('.caras span'),cubo=b.querySelector('.cubo')
- let paso=0
- const animacion=setInterval(()=>{
-  if(!b.isConnected||partida!==g||fase!==g.fase){clearInterval(animacion);return}
-  const destino=paso===7
-  const cara=destino?d:Number(caras[paso%caras.length].dataset.nivel)
-  cubo.textContent='⚀⚁⚂⚃'[cara]
-  caras.forEach(x=>x.classList.toggle('sorteada',Number(x.dataset.nivel)===cara))
-  if(destino){
-   clearInterval(animacion)
-   b.querySelector('strong').textContent=niveles[d]+' · '+puntos[d]+' pts'
-   setTimeout(()=>{if(g===partida&&g.fase===fase&&b.isConnected)pintar()},420)
-  }
-  paso++
- },75)
+ animarDado(b,d,niveles,puntos,()=>partida===g&&fase===g.fase,pintar)
 }
 function rivales(fn){return g.ps.filter(p=>p.i!==g.t).map(p=>boton(avatar(p.i)+nombre(p.i),fn+p.i+')')).join('')}
 function campo(t){

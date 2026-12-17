@@ -164,7 +164,9 @@ class Sala {
     }else{
       exigir(i===g.t)
       if(fase==='mesa'&&tipo==='tirar'){
-        m.tirar();g.vencePregunta=ahora+20000;this.resultado=null
+        m.tirar()
+        // Ocho pasos de 75 ms y 420 ms para mostrar la cara antes de los 20 s.
+        g.vencePregunta=ahora+21020;this.resultado=null
       }else if(fase==='mesa'&&tipo==='ataque')m.prepararAtaque()
       else if(fase==='rival'&&tipo==='rival'){
         exigir(Number.isInteger(v)&&v!==i&&this.jugadores[v]?.socket)
@@ -229,19 +231,22 @@ class Sala {
   vista(j){
     const i=this.jugadores.indexOf(j),g=this.g
     const s={codigo:this.codigo,yo:i,host:this.anfitrion,epoca:this.epoca,seq:j.seq,ahora:Date.now(),
-      jugadores:this.jugadores.map((p,k)=>({nombre:p.nombre,perfil:p.perfil,conectado:!!p.socket,score:g?.ps[k].score??0})),
+      jugadores:this.jugadores.map((p,k)=>({nombre:p.nombre,perfil:p.perfil,conectado:!!p.socket,stock:g?.ps[k].stock,score:g?.ps[k].score??0})),
       fase:g?.fase||'sala'}
     if(!g)return s
     m.usar(g)
     Object.assign(s,{turno:g.t,rival:g.obj,finSala:g.finalistas||g.fase==='fin'?null:g.vence,
       finalistas:g.finalistas,rey:g.rey,turnos:g.log.length,cantidad:g.completadas+m.total-g.mazos.flat().length,
-      modo:g.tipo,ataque:g.ataque,resultado:this.resultado,historial:g.log.slice(0,12)})
+      total:m.total,ciclo:g.ciclos+1,restan:g.mazos.flat().length,modo:g.tipo,ataque:g.ataque,resultado:this.resultado,historial:g.log.slice(0,12)})
     if(g.fase==='fin'){s.estadisticas=g.ps;return s}
     if(g.fase==='modalidad')s.modos=this.modos()
-    if(g.fase==='temas')s.temas=g.oferta
+    if(['mesa','dadoAtaque'].includes(g.fase)){
+      s.dado={niveles:m.niveles,puntos:m.puntos,caras:g.fase==='mesa'?m.nivelesDisponibles():[2,3]}
+    }
+    if(g.fase==='temas'){s.temas=g.oferta;s.fondos=g.oferta.map(fondo)}
     if(g.fase==='pregunta'||g.fase==='resultado'||g.du){
       const c=m.carta()
-      s.carta={tema:c.tema,fondo:fondo(c.tema),q:c.q,nivel:m.niveles[c.d],puntos:m.premio()}
+      s.carta={d:c.d,tipo:c.tipo,tema:c.tema,fondo:fondo(c.tema),q:c.q,nivel:m.niveles[c.d],puntos:m.premio()}
     }
     if(g.fase==='pregunta'){
       s.fin=g.vencePregunta;s.opciones=g.op;s.stock=g.ps[g.t].stock
