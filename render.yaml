@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: lps-round
+    runtime: static
+    branch: main
+    autoDeployTrigger: commit
+    buildCommand: node pruebas.js && node scripts/publicar.cjs
+    staticPublishPath: ./dist
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
