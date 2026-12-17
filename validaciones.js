@@ -2,7 +2,7 @@
 const acepta=(arr,v)=>arr.some(x=>norm(x)===norm(v))
 function validar(){
  function exigir(ok,m){if(!ok)throw Error(m)}
- exigir(banco.length>=1760&&(banco.length-360)%100===0,'Total de preguntas')
+ exigir(banco.length>=1860&&(banco.length-360)%100===0,'Total de preguntas')
  const excluidos=new Set([temas[8],temas[17]])
  exigir(banco.slice(860).every(c=>!excluidos.has(c.tema)),'Tema excluido desde la ronda 6')
  exigir(banco.slice(860,1060).every(c=>c.tema!==temas[19]&&c.tema!==temas[18]),'Exclusiones de rondas 6 y 7')
@@ -33,3 +33,40 @@ function validar(){
  }
 }
 validar()
+
+// Los alias conocidos tienen prioridad. La tolerancia de una letra solo se
+// aplica a nombres del repertorio, nunca a cifras, ediciones ni opciones.
+const formaNombre=s=>norm(s).replace(/[’' ._‐‑–-]/g,'')
+const variantesNombre=[
+ ['Alphys','Alphis','Alfys','Alfis'],['Undyne','Undine'],['Papyrus','Papirus'],
+ ['Mettaton','Metaton'],['Krillin','Krilin'],['Frieza','Freezer'],
+ ['Kakarot','Kakaroto','Kakarotto'],['Atreus','Atreo'],['Athena','Atenea'],
+ ['Gojo','Gojou'],['Yuji','Yuuji'],['Jotunheim','Jotunheimr']
+].map(grupo=>grupo.map(formaNombre))
+const canonNombre=s=>{
+ const clave=formaNombre(s)
+ return variantesNombre.find(grupo=>grupo.includes(clave))?.[0]||clave
+}
+const identidadesBanco=new Set(variantes.flatMap(v=>v.datos?.lista||[]).map(canonNombre))
+const respuestasBanco=new Set(banco.flatMap(c=>c.opciones||c.respuestas).map(canonNombre))
+function unaErrata(a,b){
+ if(Math.abs(a.length-b.length)>1)return false
+ let i=0
+ while(i<a.length&&a[i]===b[i])i++
+ if(a.length!==b.length)return a.length>b.length?a.slice(i+1)===b.slice(i):a.slice(i)===b.slice(i+1)
+ return a.slice(i+1)===b.slice(i+1)||
+  (a[i]===b[i+1]&&b[i]===a[i+1]&&a.slice(i+2)===b.slice(i+2))
+}
+function coincideNombre(valor,objetivo){
+ const a=canonNombre(valor),b=canonNombre(objetivo)
+ if(!a||!b||!/[a-z]/.test(b)||/[^a-z]/.test(a+b))return false
+ if(a===b)return true
+ if(!identidadesBanco.has(b)||b.length<6||a.length<5||respuestasBanco.has(a)||identidadesBanco.has(a)||!unaErrata(a,b))return false
+ for(const otro of identidadesBanco)if(otro!==b&&unaErrata(a,otro))return false
+ return true
+}
+function evaluarRespuesta(c,valor){
+ if(acepta(c.respuestas,valor))return norm(valor)===norm(c.respuestas[0])?'exacta':'variante'
+ if(!c.opciones&&c.respuestas.some(r=>coincideNombre(valor,r)))return 'variante'
+ return 'incorrecta'
+}

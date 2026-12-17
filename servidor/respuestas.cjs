@@ -36,7 +36,10 @@ function respuesta(titulo,texto){
   if(titulo==='Juegos de Resident Evil') n=n.replace(/^(residentevil|re)(?=.)/,'')
   if(titulo==='Juegos de FNAF') n=n.replace(/^(fivenightsatfreddys|fnaf)(?=.)/,'')
   const mapa=categorias.get(titulo)
-  return mapa.get(n) || mapa.get(n.replace(/^(el|la|los|las|the)/,'')) || mapa.get('the'+n)
+  const exacta=mapa.get(n) || mapa.get(n.replace(/^(el|la|los|las|the)/,'')) || mapa.get('the'+n)
+  if(exacta||!/^(Personajes|Ninjas|Jefes|Dioses|Agentes|Campeones|Animatrónicos|Leyendas) de /.test(titulo))return exacta
+  const posibles=new Set([...mapa].filter(([nombre])=>m.coincideNombre(texto,nombre)).map(([,valor])=>valor))
+  if(posibles.size===1)return [...posibles][0]
 }
 const alias = [
  'CJ|Carl Johnson','Goku|Son Goku|Kakaroto|Kakarotto','Freezer|Frieza','Krillin|Krilin','Atreus|Atreo',
@@ -57,6 +60,7 @@ function adivina(lista,objetivo,texto) {
   if(directos.length)return directos.includes(objetivo)
   const candidatos=lista.filter(x=>alias.some(a=>a.includes(n)&&a.includes(normal(x)))||
     (n.length>=3 && x.split(/\s+/).some(p=>normal(p)===n)&&!['the','toy','mr','super','phantom','nightmare','withered','shadow','king'].includes(n)))
+  if(!candidatos.length)candidatos.push(...lista.filter(x=>m.coincideNombre(texto,x)))
   return candidatos.length===1 && candidatos[0]===objetivo
 }
 module.exports={respuesta,adivina,categorias}

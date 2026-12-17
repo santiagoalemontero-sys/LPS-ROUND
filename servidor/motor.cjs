@@ -14,7 +14,7 @@ module.exports = vm.runInContext(`({
   crear(nombres) { nueva(nombres); return g },
   carta, tirar, pasar, finalizar, resolver, resolverFinal, rondaFinal, consumir, disponible, premio,
   prepararAtaque, seleccionarRival, cancelarAtaque, elegirModo, tirarAtaque, elegirTema,
-  juegosDe, mezcla, nivelesDisponibles, puntos, niveles, modos, variantes, temas, norm, acepta, perfilValido,
+  juegosDe, mezcla, nivelesDisponibles, puntos, niveles, modos, variantes, temas, norm, acepta, evaluarRespuesta, coincideNombre, perfilValido,
   total: banco.length, fondos: galeriaLPS.fondos,
   foto(tema, nombre) {
     const tabla = galeriaLPS.imagenes[temas.indexOf(tema)]

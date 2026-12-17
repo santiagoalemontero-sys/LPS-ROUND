@@ -71,7 +71,7 @@ class Sala {
   prepararDuelo(ahora){
     const g=this.g,u=g.du
     if(g.tipo===NUM){u.fin=ahora+20000;u.val=[null,null];u.historial=[g.variante]}
-    if(g.tipo===QUIEN)u.intentos=[3,3]
+    if(g.tipo===QUIEN){u.intentos=[3,3];u.propuestas=[[],[]]}
     if(g.tipo===PIE){g.fase='serie';u.fin=ahora+25000}
     if(g.tipo===MENT){u.consigna='';this.arbitrar()}
     this.mensajes=[]
@@ -79,16 +79,19 @@ class Sala {
   cerrar(ganador,info){
     const g=this.g,c=m.carta()
     this.resultado={ganador,tema:c.tema,pregunta:c.q,...info}
+    if(info.secretos)this.resultado.propuestas=g.du.propuestas
     if(g.finalistas){
       m.resolverFinal(ganador,'')
       this.resultado.final=true
     }else m.resolver(ganador,'',!!info.tiempo)
     this.epoca++
   }
-  individual(acierto,tiempo=false){
+  individual(enviada){
+    const tiempo=enviada===null
     const c=m.carta(),a=c.respuestas[0]
     const foto=m.foto(c.tema,a),detalle=m.detalle(c)
-    this.cerrar(acierto?this.g.t:-1,{tiempo,correcta:a,explicacion:c.e,imagen:foto||detalle?.[1],etiqueta:foto?a:detalle?.[0]})
+    const tipo=tiempo?'incorrecta':m.evaluarRespuesta(c,enviada)
+    this.cerrar(tipo!=='incorrecta'?this.g.t:-1,{tiempo,enviada,autor:this.g.t,variante:tipo==='variante',correcta:a,explicacion:c.e,imagen:foto||detalle?.[1],etiqueta:foto?a:detalle?.[0]})
   }
   numeros(ahora){
     const g=this.g,u=g.du
@@ -144,6 +147,7 @@ class Sala {
       exigir(tipo==='adivinar'&&k>=0&&u.intentos[k]>0&&texto(v))
       const secretos=this.secretos()
       u.intentos[k]--
+      u.propuestas[k].push(v)
       if(adivina(m.carta().datos.lista,secretos[1-k],v))this.cerrar(i,{secretos,ids:u.ids})
       else if(!u.intentos.some(Boolean))this.cerrar(null,{secretos,ids:u.ids})
     }else if(fase==='serie'){
@@ -185,7 +189,7 @@ class Sala {
         m.consumir(indice,v===3?'mitad':'pista')
       }else if(fase==='pregunta'&&tipo==='responder'){
         exigir(texto(v,250)&&(!g.op||g.op.includes(v)))
-        this.individual(m.acepta(m.carta().respuestas,v))
+        this.individual(v)
       }else if(fase==='resultado'&&tipo==='pasar'){m.pasar();this.resultado=null}
       else exigir(false)
       if(fase!==g.fase)this.epoca++
@@ -214,7 +218,7 @@ class Sala {
     const u=g.du
     if(!g.finalistas&&ahora>=g.vence){
       this.resultado=null;g.agotado=true;m.finalizar();this.epoca++
-    }else if(g.fase==='pregunta'&&ahora>=g.vencePregunta)this.individual(false,true)
+    }else if(g.fase==='pregunta'&&ahora>=g.vencePregunta)this.individual(null)
     else if(g.fase==='numero'&&ahora>=u.fin)this.numeros(ahora)
     else if(g.fase==='serie'&&ahora>=u.fin)this.cerrar(u.ids[1-u.k],{tiempo:true,usados:u.usados})
     else if(g.fase==='mentiroso'&&u.sinArbitro!=null&&ahora-u.sinArbitro>=espera){
@@ -238,6 +242,13 @@ class Sala {
     Object.assign(s,{turno:g.t,rival:g.obj,finSala:g.finalistas||g.fase==='fin'?null:g.vence,
       finalistas:g.finalistas,rey:g.rey,turnos:g.log.length,cantidad:g.completadas+m.total-g.mazos.flat().length,
       total:m.total,ciclo:g.ciclos+1,restan:g.mazos.flat().length,modo:g.tipo,ataque:g.ataque,resultado:this.resultado,historial:g.log.slice(0,12)})
+    // Solo cada participante recibe sus propios intentos, después del cierre.
+    if(s.resultado?.propuestas){
+      const {propuestas,...publico}=s.resultado
+      const k=publico.ids.indexOf(i)
+      s.resultado=publico
+      if(k>=0)s.resultado.misIntentos=propuestas[k]
+    }
     if(g.fase==='fin'){s.estadisticas=g.ps;return s}
     if(g.fase==='modalidad')s.modos=this.modos()
     if(['mesa','dadoAtaque'].includes(g.fase)){

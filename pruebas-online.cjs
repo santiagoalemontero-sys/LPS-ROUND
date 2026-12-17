@@ -7,14 +7,14 @@ const {Sala}=require('./servidor/sala.cjs')
 const m=require('./servidor/motor.cjs')
 const {categorias,respuesta,adivina}=require('./servidor/respuestas.cjs')
 const perfil=i=>({nombre:'Jugador '+i,figura:i,paleta:i})
-test('la ronda 14 se juega también en las salas y no renumera las anteriores',()=>{
+test('la ronda 15 se juega también en las salas y no renumera las anteriores',()=>{
   const sala=new Sala('BANCO')
   for(let i=0;i<2;i++)sala.unir({},perfil(i))
   sala.iniciar()
-  assert.ok(m.total>=1760)
+  assert.ok(m.total>=1860)
   for(let d=0;d<4;d++){
     const mazo=sala.g.mazos[d]
-    for(let i=365;i<440;i++)assert.ok(mazo.includes(d+'-'+i))
+    for(let i=365;i<465;i++)assert.ok(mazo.includes(d+'-'+i))
   }
 })
 const esperar=async f=>{
@@ -72,6 +72,7 @@ test('cuatro dispositivos, privacidad, turnos y cuatro duelos',{timeout:30000},a
   const c=m.carta()
   await jugar(0,'responder',c.respuestas[0])
   await esperar(()=>estados.every(s=>s.jugadores[0].score===c.p*2))
+  assert(estados.every(s=>s.resultado.enviada===c.respuestas[0]&&s.resultado.correcta===c.respuestas[0]))
   await jugar(0,'pasar')
   async function duelo(i,j,modo){
     await jugar(i,'ataque')
@@ -111,6 +112,9 @@ test('cuatro dispositivos, privacidad, turnos y cuatro duelos',{timeout:30000},a
   assert.equal(estados[2].intentos,2)
   await jugar(2,'adivinar',identidad)
   assert.equal(estados[2].resultado.ganador,2)
+  assert.deepEqual(estados[2].resultado.misIntentos,['zzzzzzzz',identidad])
+  assert(estados.every(s=>!s.resultado.propuestas))
+  assert(!estados[0].resultado.misIntentos)
   await jugar(2,'pasar')
   await duelo(3,0,2)
   const q=estados[3].carta.q
@@ -177,4 +181,24 @@ test('desempates, reloj, aislamiento y límites de intentos',()=>{
   assert.equal(respuesta('Mobs de Minecraft','ZOMBIE'),respuesta('Mobs de Minecraft','zombi'))
   assert(adivina(['Satoru Gojo','Yuta'],'Satoru Gojo','GOJŌ'))
   assert.equal(categorias.size,110)
+})
+
+test('Alphis se acepta como variante de Alphys y conserva la respuesta enviada',()=>{
+  const sala=new Sala('NOMBRES')
+  const js=[0,1].map(i=>sala.unir({},perfil(i)))
+  sala.iniciar()
+  const j=js[0],g=sala.g
+  const accion=(tipo,valor)=>sala.accion(j,{tipo,valor,epoca:sala.epoca,seq:j.seq})
+  g.historia.preguntas=g.mazos.flat().filter(id=>id!=='1-126')
+  accion('tirar')
+  assert.equal(sala.vista(j).resultado,null)
+  accion('responder','Alphis')
+  const r=sala.vista(j).resultado
+  assert.equal(r.enviada,'Alphis')
+  assert.equal(r.correcta,'Alphys')
+  assert.equal(r.variante,true)
+  assert.equal(g.ps[0].score,3)
+  assert(adivina(['Alphys','Undyne'],'Alphys','Alphis'))
+  assert(!adivina(['Alphys','Undyne'],'Alphys','Undine'))
+  assert.equal(respuesta('Personajes de Undertale','Alphis'),'Alphys')
 })

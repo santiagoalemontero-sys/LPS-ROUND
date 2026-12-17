@@ -105,10 +105,15 @@ function resultado(r){
   if(!r)return ''
   let h='<article class="ronda"><small>'+esc(r.tema)+'</small><h3>'+esc(r.pregunta)+'</h3>'
   if(r.ganador!==undefined)h+='<b>'+(r.ganador===null?'Empate':r.ganador<0?(r.tiempo?'Tiempo agotado':'Respuesta incorrecta'):'Ganó '+n(r.ganador))+'</b>'
-  if(r.correcta!==undefined)h+='<p>Correcta · <b>'+esc(r.correcta)+'</b></p>'
+  if(r.autor!==undefined)h+='<div class="comparacion">'+compararRespuesta(r.enviada,r.correcta,r.variante,r.autor===s.yo?'Tu respuesta':'Respuesta de '+s.jugadores[r.autor].nombre)+'</div>'
+  else if(r.correcta!==undefined)h+='<p>Correcta · <b>'+esc(r.correcta)+'</b></p>'
   if(r.explicacion)h+='<p>'+esc(r.explicacion)+'</p>'
   if(r.imagen)h+='<img class="fotoRed" alt="'+esc(r.etiqueta)+'" src="galeria/'+esc(r.imagen)+'">'
   if(r.valores)h+=r.ids.map((id,k)=>'<p>'+n(id)+' · '+(r.valores[k]===null?'Sin respuesta':r.valores[k]+' · Diferencia '+r.diferencias[k])+'</p>').join('')
+  if(r.misIntentos){
+    const rival=r.secretos[1-r.ids.indexOf(s.yo)]
+    h+='<div class="comparacion">'+compararRespuesta(r.misIntentos.join(' · ')||null,rival,r.ganador===s.yo&&r.misIntentos.at(-1)?.toLowerCase()!==rival.toLowerCase(),'Tus intentos')+'</div>'
+  }
   if(r.secretos)h+=r.ids.map((id,k)=>'<p>'+n(id)+' · '+esc(r.secretos[k])+'</p>').join('')
   if(r.usados)h+='<p>'+r.usados.map(esc).join(' · ')+'</p>'
   if(r.motivo||r.consigna)h+='<p>'+esc(r.motivo||r.consigna)+'</p>'

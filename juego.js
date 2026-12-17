@@ -297,7 +297,8 @@ main.onsubmit=e=>{
  if(g.fase==='pregunta'){
  let c=carta(),x=g.op?g.op[+new FormData(f).get('op')]:v
  if(!x){$('#dato')?.focus();return}
- resolver(acepta(c.respuestas,x)?g.t:-1,'<p>Tu respuesta · '+esc(x)+'</p><h3>Correcta · '+esc(c.respuestas[0])+'</h3>'+c.e)
+ const evaluacion=evaluarRespuesta(c,x)
+ resolver(evaluacion!=='incorrecta'?g.t:-1,compararRespuesta(x,c.respuestas[0],evaluacion==='variante')+'<p>'+c.e+'</p>')
  }else if(g.fase==='numero')estimar(Number(v))
 
  pintar()

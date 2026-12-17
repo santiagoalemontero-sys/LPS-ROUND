@@ -54,3 +54,9 @@ function avatar(i,perfil=perfilDe(i)){
 const esc=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const nombre=i=>esc(g.ps[i].nombre)
 const orden=()=>g.ps.slice().sort((a,b)=>b.score-a.score||Number(b.i===g.rey)-Number(a.i===g.rey))
+
+function compararRespuesta(enviada,correcta,variante,rotulo='Tu respuesta'){
+ return '<p>'+esc(rotulo)+' · <b>'+esc(enviada??'Sin respuesta')+'</b></p>'+
+  '<h3>Respuesta correcta · <b>'+esc(correcta)+'</b></h3>'+
+  (variante?'<p>✓ Variante aceptada</p>':'')
+}

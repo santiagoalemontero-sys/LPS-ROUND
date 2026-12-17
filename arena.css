@@ -95,3 +95,11 @@ main .proyectil svg{width:100%;height:100%;margin:0}
 .red [data-accion=numero] input::placeholder{font-size:16px}
 main[data-fase=serie] progress{accent-color:#73f4d9;width:min(500px,80%);height:18px}
 main[data-fase=mentiroso] .panel h2,.reto{padding:16px;border-radius:14px;background:linear-gradient(120deg,#50274366,#241f46);border:1px solid #ffb79442}
+
+.comparacion{margin:14px auto;max-width:760px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.comparacion>p,.comparacion>h3{margin:0;padding:12px;border:1px solid #ffffff24;background:#202740;border-radius:14px;font:500 15px Outfit;color:#d5daf2}
+.comparacion>h3{border-color:#64e6b977;background:#123638}
+.comparacion b{display:block;font:700 22px Space;color:white;overflow-wrap:anywhere}
+.comparacion>h3 b,.comparacion>p:last-child{color:#86ffda}
+.comparacion>p:nth-child(n+3){grid-column:1/-1;padding:6px}
+@media(max-width:500px){.comparacion{grid-template-columns:1fr}.comparacion b{font-size:18px}}

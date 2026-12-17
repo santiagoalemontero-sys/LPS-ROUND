@@ -172,6 +172,12 @@ function probar(){
  const ampliada=leerEstado(JSON.stringify(vieja))
  ok(ampliada.mazos.every(m=>m.length===banco.length/4)&&ampliada.version===5,'migrar el banco anterior')
  ok(!nueva(['Solo'])&&!nueva([...nombres,'G'])&&!nueva(['José',' JOSE '])&&!nueva(['a',' ']),'nombres')
+ const alphys=buscarCarta('1-126')
+ for(const v of ['Alphis','alfys','Alpyhs','AlphysS','Alpys'])ok(evaluarRespuesta(alphys,v)==='variante','variante '+v)
+ for(const v of ['Al','Alphys 2','Asriel','Alphzz','<b>Alphys</b>'])ok(evaluarRespuesta(alphys,v)==='incorrecta','respuesta incorrecta '+v)
+ ok(evaluarRespuesta(buscarCarta('3-220'),'Alphis')==='incorrecta','las opciones siguen siendo exactas')
+ ok(evaluarRespuesta({respuestas:['20']},'21')==='incorrecta','números exactos')
+ ok(!compararRespuesta('<img src=x>','Alphys',false).includes('<img'),'respuesta escapada')
  ok(acepta(['José Luis'],' JOSE   luis ')&&!acepta(['Luis'],'Luiz'),'escrita')
  if(browser){
   reset();tirar();pintar()
@@ -450,6 +456,15 @@ function probar(){
  }
  for(const tema of ['GOTY','Jujutsu Kaisen'])ok(banco.slice(1360,1460).filter(c=>c.tema===tema).length===50,'ronda 11 · '+tema)
  const prioritarios=[1,2,3,6,7,8,11,13,14,15,20]
+ const ronda15=banco.slice(1760,1860)
+ for(let d=0;d<4;d++){
+  const lote=ronda15.filter(c=>c.d===d)
+  ok(lote.length===25&&lote.every((c,j)=>c.id===d+'-'+(440+j)),'ronda 15 e identificadores '+d)
+ }
+ for(const tema of prioritarios){
+  const cantidad=ronda15.filter(c=>c.tema===temas[tema-1]).length
+  ok(cantidad===9||cantidad===10,'distribución ronda 15 '+tema)
+ }
  const ronda14=banco.slice(1660,1760)
  for(let d=0;d<4;d++){
   const lote=ronda14.filter(c=>c.d===d)

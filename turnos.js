@@ -9,7 +9,7 @@ function tiempoPregunta(ahora=Date.now()){
 function vencerPregunta(ahora=Date.now()){
  if(tiempoPregunta(ahora)!==0)return false
  const c=carta()
- resolver(-1,'<h3>Correcta · '+esc(c.respuestas[0])+'</h3>'+c.e,true)
+ resolver(-1,compararRespuesta(null,c.respuestas[0],false)+'<p>'+c.e+'</p>',true)
  return true
 }
 function limpiarRelojPregunta(){

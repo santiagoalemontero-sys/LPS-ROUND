@@ -29,6 +29,7 @@ if(typeof document!=='undefined')document.addEventListener('error',e=>{
 
 function detalleFinal(c){
  const imagen=fotoDeResultado(c)
+ if(c?.respuestas&&g.detalle.startsWith('<p>Tu respuesta · <b>'))return '<div class="comparacion">'+g.detalle+'</div>'+imagen
  if(!imagen)return g.detalle
  const titulo='<h3>Correcta · '+esc(c.respuestas[0])+'</h3>'
  const detalle=imagenDe(c.tema,c.respuestas[0])?g.detalle.replace(titulo,''):g.detalle
