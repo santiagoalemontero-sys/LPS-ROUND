@@ -1,1 +1,12 @@
-﻿{"private":true,"type":"commonjs","scripts":{"test":"node pruebas.js"}}
+{
+  "private": true,
+  "type": "commonjs",
+  "engines": {"node": ">=22 <25"},
+  "scripts": {
+    "test": "node pruebas.js && node --test pruebas-online.cjs",
+    "build": "node scripts/publicar.cjs",
+    "start": "node servidor/index.cjs"
+  },
+  "dependencies": {"express":"5.3.0","socket.io":"4.8.4"},
+  "devDependencies": {"socket.io-client":"4.8.4"}
+}

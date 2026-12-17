@@ -450,6 +450,15 @@ function probar(){
  }
  for(const tema of ['GOTY','Jujutsu Kaisen'])ok(banco.slice(1360,1460).filter(c=>c.tema===tema).length===50,'ronda 11 · '+tema)
  const prioritarios=[1,2,3,6,7,8,11,13,14,15,20]
+ const ronda12=banco.slice(1460,1560)
+ for(let d=0;d<4;d++){
+  const lote=ronda12.filter(c=>c.d===d)
+  ok(lote.length===25&&lote.every((c,j)=>c.id===d+'-'+(365+j)),'ronda 12 e identificadores '+d)
+ }
+ for(const tema of prioritarios){
+  const cantidad=ronda12.filter(c=>c.tema===temas[tema-1]).length
+  ok(cantidad===9||cantidad===10,'distribución ronda 12 '+tema)
+ }
  const totales=temas.map(t=>banco.filter(c=>c.tema===t).length)
  ok(Math.min(...totales.filter((_,i)=>prioritarios.includes(i+1)))>Math.max(...totales.filter((_,i)=>!prioritarios.includes(i+1))),'balance entre grupos')
  ok(temas[18]==='Brawlhalla'&&totales[18]>=40,'reemplazo del tema 19')

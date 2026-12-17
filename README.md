@@ -4,6 +4,29 @@ Abrí `index.html`, elegí de 2 a 6 jugadores e ingresá nombres distintos. La p
 
 En la ficha de cada jugador, tocá **Editar** para combinar 18 personajes y 12 paletas de colores. Los personajes se pueden repetir. Cada jugador tiene una paleta exclusiva y el sorteo solo usa colores libres. Podés cancelar o confirmar con **Listo**. El navegador recuerda la elección por posición de jugador. Si una partida anterior tiene colores repetidos, el primer jugador que usa cada color lo conserva y los demás reciben colores libres.
 
+## Modo online
+
+Abrí la URL del **Web Service** y elegí **Modo online**. Elegí nombre, color y avatar. Creá una sala privada y compartí el enlace o el código de ocho caracteres. El anfitrión puede empezar con 2 a 6 personas conectadas. Los demás ven la partida y solo pueden intervenir cuando les corresponde. No compartas el código fuera de tu grupo.
+
+El servidor decide el turno, las cartas, las ayudas, los tiempos y los puntajes. El chat de los duelos es visible para la sala. Usá el campo de adivinanza para responder en privado. El modo online conserva el banco del juego local, que es público. El servidor filtra las vistas por participante, pero no puede impedir que alguien consulte el banco offline por separado.
+
+- **Quién es Quién.** Cada participante ve su identidad y tiene tres intentos para adivinar la del rival. Las identidades se revelan al finalizar.
+- **Aproximación.** Ambos responden en 20 segundos. El empate y la falta de respuestas generan otra pregunta del mismo tema. Si solo responde uno, gana.
+- **Último en Pie.** Cada turno dura 25 segundos. El servidor consulta el repertorio bilingüe de `servidor/categorias.txt`. Cada línea comienza con la consigna exacta. Separá conceptos con `|` y equivalencias con `/`. Una respuesta fuera del repertorio puede rechazarse aunque sea válida. El reloj sigue corriendo si hay un error o una repetición.
+- **Mentiroso.** Requiere dos rivales y un árbitro conectado. El atacante elige el tema y puede publicar la consigna. Solo el árbitro decide el ganador. Si se desconecta, otra persona disponible lo reemplaza. Sin reemplazo durante 30 segundos el duelo termina sin puntos.
+
+Si se corta la conexión, mantené abierta la misma pestaña o recargala. El token privado queda en el almacenamiento de sesión y nunca se agrega al enlace. El anfitrión conserva el puesto durante 30 segundos de desconexión. Los relojes continúan. Después del margen de reconexión se saltean los turnos ausentes y se cierran los duelos sin reloj interrumpidos. Una revancha en la misma sala conserva la prioridad del contenido inédito.
+
+Las salas están en memoria, en una sola instancia. Se eliminan tras diez minutos sin participantes conectados. Un reinicio, una suspensión o un despliegue termina las salas activas. Los guardados offline son independientes y continúan en el navegador de origen.
+
+### Ejecutar y desplegar
+
+Con Node.js 24, ejecutá `npm ci --include=dev`, `npm run build`, `npm test` y `npm start`. Abrí `http://localhost:3000` en sesiones separadas. El servidor usa `PORT` si se define. El build copia los recursos públicos a `dist/`. El servidor, las pruebas y el repertorio de validación quedan fuera de esa carpeta.
+
+Para publicar, en Render elegí **New → Blueprint**, conectá el repositorio de GitHub, seleccioná `main`, mantené `render.yaml` en la raíz y confirmá **Deploy Blueprint**. Revisá que cree un Web Service gratuito de Node y mantené Auto-Deploy en **On Commit**. Usá la URL HTTPS que Render asigne a ese servicio. Un sitio estático anterior no ejecuta el servidor de salas. La ruta `/salud` permite comprobar el servicio.
+
+Para jugar offline sin servidor ni Internet, conservá la carpeta local con el código y los recursos y abrí `index.html`. No se necesitan las dependencias de Node para el modo local.
+
 ## Tiempo de sala
 
 Cada jugador aporta 15 minutos. Con 2, 3, 4, 5 o 6 jugadores, el reloj comienza en 30, 45, 60, 75 o 90 minutos respectivamente. Los diálogos de pausa, instrucciones, historial y confirmación detienen el reloj. Si cerrás el navegador durante el juego, el tiempo sigue corriendo. Pausá antes de salir para conservar el tiempo disponible. Las partidas guardadas sin reloj reciben la duración completa al continuar.
@@ -14,22 +37,24 @@ Al llegar a cero se descarta la jugada pendiente. Si hay empate en el primer pue
 
 Tenés 20 segundos para confirmar cada respuesta desde que aparece la pregunta. La pausa detiene ambos relojes. Los comodines y las recargas no reinician el plazo. Si se acaba, se registra un error con cero puntos y se muestra la respuesta correcta. El límite no afecta a los ataques ni a los desempates.
 
-El banco tiene 1460 preguntas, 365 por dificultad. El dado sortea entre los niveles que tienen contenido inédito. Primero aparecen los temas nunca jugados y después las demás preguntas nuevas. Una vez agotadas, continúa la rotación sin límite de turnos. Las ampliaciones se incorporan a las partidas en curso.
+El banco tiene 1560 preguntas, 390 por dificultad. El dado sortea entre los niveles que tienen contenido inédito. Primero aparecen los temas nunca jugados y después las demás preguntas nuevas. Una vez agotadas, continúa la rotación sin límite de turnos. Las ampliaciones se incorporan a las partidas en curso.
 
 El navegador conserva el historial entre partidas mientras el almacenamiento local esté habilitado y no se borren los datos. En cada modalidad de duelo se ofrecen primero juegos que nadie eligió antes y luego los que tienen variantes sin estrenar. Al elegir un juego se priorizan sus variantes inéditas. Mentiroso recuerda los juegos elegidos y permite repetirlos.
 
 | Dificultad | Premio base | Pista | 50/50 | Opción múltiple | Escritas |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Fácil | 1 | 1 | 1 | 252 | 113 |
-| Normal | 3 | 2 | 2 | 269 | 96 |
-| Difícil | 5 | 4 | 3 | 236 | 129 |
-| Imposible | 10 | 8 | 7 | 230 | 135 |
+| Fácil | 1 | 1 | 1 | 262 | 128 |
+| Normal | 3 | 2 | 2 | 283 | 107 |
+| Difícil | 5 | 4 | 3 | 248 | 142 |
+| Imposible | 10 | 8 | 7 | 237 | 153 |
 
 Después de leer la pregunta podés gastar un multiplicador y una ayuda. Tenés siete dobles, siete triples y diez ayudas. En opción múltiple podés elegir entre una pista y descartar dos respuestas incorrectas con el 50/50. En las escritas solo hay pista. Ambas ayudas bloquean el uso de cualquiera de las dos en tu próxima pregunta individual. Los turnos ajenos y los duelos no afectan ese bloqueo.
 
 El juego calcula dos tercios del premio multiplicado y redondea al entero más cercano. La pista suma un punto al resultado solo en Difícil e Imposible. Una imposible con doble vale 14 puntos con pista o 13 con 50/50. Fallar o quedarse sin tiempo vale cero y consume los comodines activados.
 
 La ronda 11 suma 50 preguntas de GOTY (The Game Awards de 2014 a 2025) y 50 de Jujutsu Kaisen (incluye la película 0 y las dos primeras temporadas).
+
+La ronda 12 incorpora 100 preguntas en ambos modos, 25 por dificultad. Conserva los identificadores de las primeras 1460 cartas.
 
 ## Dado de ataque
 

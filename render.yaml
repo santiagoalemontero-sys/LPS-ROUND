@@ -1,12 +1,13 @@
 services:
   - type: web
-    name: lps-round
-    runtime: static
+    name: lps-round-online
+    runtime: node
+    plan: free
     branch: main
     autoDeployTrigger: commit
-    buildCommand: node pruebas.js && node scripts/publicar.cjs
-    staticPublishPath: ./dist
-    headers:
-      - path: /*
-        name: Cache-Control
-        value: public, max-age=0, must-revalidate
+    buildCommand: npm ci --include=dev && npm run build && npm test
+    startCommand: npm start
+    healthCheckPath: /salud
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
