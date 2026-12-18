@@ -460,6 +460,13 @@ function probar(){
   const c=cartaElegida({tipo:v.tipo,variante:v.id,ataque:2})
   ok(c.q===(v.tipo===quien?v.tema:v.q),'título de duelo '+v.id)
  }
+ const ronda17=banco.slice(1960,3000)
+ for(let d=0;d<4;d++){
+  const lote=ronda17.filter(c=>c.d===d)
+  ok(lote.length===260&&lote.every((c,j)=>c.id===d+'-'+(490+j)),'ronda 17 e identificadores '+d)
+  for(const tema of temas)ok([11,12].includes(lote.filter(c=>c.tema===tema).length),'ronda 17 por nivel '+tema)
+ }
+ for(const tema of temas)ok([47,48].includes(ronda17.filter(c=>c.tema===tema).length),'distribución ronda 17 '+tema)
  const ronda16=banco.slice(1860,1960)
  for(let d=0;d<4;d++){
   const lote=ronda16.filter(c=>c.d===d)

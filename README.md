@@ -41,16 +41,16 @@ Tenés 20 segundos para confirmar cada respuesta desde que aparece la pregunta. 
 
 Al cerrar una pregunta se comparan la respuesta enviada y la correcta. Las respuestas escritas admiten alias como Alphis para Alphys y una errata en nombres del repertorio de al menos seis letras cuando la coincidencia es única. Se mantienen exactas las opciones y las cifras. En Quién es Quién, al final cada participante ve sus propios intentos junto a la identidad rival.
 
-El banco tiene 1960 preguntas, 490 por dificultad. El dado sortea entre los niveles que tienen contenido inédito. Primero aparecen los temas nunca jugados y después las demás preguntas nuevas. Una vez agotadas, continúa la rotación sin límite de turnos. Las ampliaciones se incorporan a las partidas en curso.
+El banco tiene 3000 preguntas, 750 por dificultad. El dado sortea entre los niveles que tienen contenido inédito. Primero aparecen los temas nunca jugados y después las demás preguntas nuevas. Una vez agotadas, continúa la rotación sin límite de turnos. Las ampliaciones se incorporan a las partidas en curso.
 
 El navegador conserva el historial entre partidas mientras el almacenamiento local esté habilitado y no se borren los datos. En cada modalidad de duelo se ofrecen primero juegos que nadie eligió antes y luego los que tienen variantes sin estrenar. Al elegir un juego se priorizan sus variantes inéditas. Mentiroso recuerda los juegos elegidos y permite repetirlos.
 
 | Dificultad | Premio base | Pista | 50/50 | Opción múltiple | Escritas |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Fácil | 1 | 1 | 1 | 358 | 132 |
-| Normal | 3 | 2 | 2 | 342 | 148 |
-| Difícil | 5 | 4 | 3 | 288 | 202 |
-| Imposible | 10 | 8 | 7 | 240 | 250 |
+| Fácil | 1 | 1 | 1 | 546 | 204 |
+| Normal | 3 | 2 | 2 | 515 | 235 |
+| Difícil | 5 | 4 | 3 | 451 | 299 |
+| Imposible | 10 | 8 | 7 | 364 | 386 |
 
 Después de leer la pregunta podés gastar un multiplicador y una ayuda. Tenés siete dobles, siete triples y diez ayudas. En opción múltiple podés elegir entre una pista y descartar dos respuestas incorrectas con el 50/50. En las escritas solo hay pista. Ambas ayudas bloquean el uso de cualquiera de las dos en tu próxima pregunta individual. Los turnos ajenos y los duelos no afectan ese bloqueo.
 
@@ -58,7 +58,7 @@ El juego calcula dos tercios del premio multiplicado y redondea al entero más c
 
 La ronda 11 suma 50 preguntas de GOTY (The Game Awards de 2014 a 2025) y 50 de Jujutsu Kaisen (incluye la película 0 y las dos primeras temporadas).
 
-La ronda 16 incorpora 100 preguntas en ambos modos, 25 por dificultad. Conserva los identificadores de las primeras 1860 cartas.
+La ronda 17 incorpora 1040 preguntas en ambos modos, 260 por dificultad y 47 o 48 por cada uno de los 22 temas, incluidos Grand Theft Auto y Super Mario. Conserva los identificadores de las primeras 1960 cartas.
 
 El perfil ofrece 18 avatares y 24 colores. El audio es opcional y se genera en el dispositivo con Web Audio. Las fuentes Outfit y Space Grotesk se distribuyen localmente con sus licencias en arte.
 

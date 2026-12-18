@@ -5127,3 +5127,43 @@ const galeriaLPS={
   }
  ]
 }
+
+// Ronda 17 · Recursos existentes con otro nombre o asociados al enunciado.
+Object.assign(galeriaLPS.detalles, {
+  "1-555": [
+    "Reino de las Arenas",
+    "18/super_mario_odyssey__reino_de_las_arenas.webp"
+  ],
+  "1-727": [
+    "Obito Uchiha",
+    "14/naruto__obito_uchiha.webp"
+  ],
+  "1-728": [
+    "Vallas de roble",
+    "15/minecraft_java_edition_1_20__vallas_de_roble.webp"
+  ],
+  "2-510": [
+    "Bills",
+    "13/4236.webp"
+  ],
+  "3-535": [
+    "Spider Donut",
+    "12/4218.webp"
+  ],
+  "3-550": [
+    "Cyclops",
+    "05/1291.png"
+  ],
+  "3-572": [
+    "Seamoth",
+    "05/1413.png"
+  ],
+  "3-638": [
+    "Cyclops",
+    "05/1291.png"
+  ],
+  "3-682": [
+    "Cyclops",
+    "05/1291.png"
+  ]
+})
