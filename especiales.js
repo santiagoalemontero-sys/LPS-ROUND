@@ -53,7 +53,11 @@ const juegosPorDuelo=15
 function cartaElegida(s){
  if(s.ataque==null)return buscarCarta(s.id)
  if(s.tipo===mentiroso)return {tipo:mentiroso,tema:s.temaDuelo,q:s.temaDuelo,datos:true,d:s.ataque,p:puntos[s.ataque]}
- return {tipo:s.tipo,...variantes[s.variante],d:s.ataque,p:puntos[s.ataque]}
+ const v=variantes[s.variante]
+ // El grupo solo sirve para sortear las identidades. Su nombre daría una pista.
+ const c={tipo:s.tipo,...v,d:s.ataque,p:puntos[s.ataque]}
+ if(c.tipo===quien)c.q=c.tema
+ return c
 }
 function pendientes(s,tipo,tema){
  return variantes.filter(v=>v.tipo===tipo&&v.tema===tema&&!s.usadas.includes(v.id))

@@ -2,7 +2,7 @@
 const acepta=(arr,v)=>arr.some(x=>norm(x)===norm(v))
 function validar(){
  function exigir(ok,m){if(!ok)throw Error(m)}
- exigir(banco.length>=1860&&(banco.length-360)%100===0,'Total de preguntas')
+ exigir(banco.length>=1960&&(banco.length-360)%100===0,'Total de preguntas')
  const excluidos=new Set([temas[8],temas[17]])
  exigir(banco.slice(860).every(c=>!excluidos.has(c.tema)),'Tema excluido desde la ronda 6')
  exigir(banco.slice(860,1060).every(c=>c.tema!==temas[19]&&c.tema!==temas[18]),'Exclusiones de rondas 6 y 7')

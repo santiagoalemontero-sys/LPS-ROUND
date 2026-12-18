@@ -7,14 +7,14 @@ const {Sala}=require('./servidor/sala.cjs')
 const m=require('./servidor/motor.cjs')
 const {categorias,respuesta,adivina}=require('./servidor/respuestas.cjs')
 const perfil=i=>({nombre:'Jugador '+i,figura:i,paleta:i})
-test('la ronda 15 se juega también en las salas y no renumera las anteriores',()=>{
+test('la ronda 16 se juega también en las salas y no renumera las anteriores',()=>{
   const sala=new Sala('BANCO')
   for(let i=0;i<2;i++)sala.unir({},perfil(i))
   sala.iniciar()
-  assert.ok(m.total>=1860)
+  assert.ok(m.total>=1960)
   for(let d=0;d<4;d++){
     const mazo=sala.g.mazos[d]
-    for(let i=365;i<465;i++)assert.ok(mazo.includes(d+'-'+i))
+    for(let i=365;i<490;i++)assert.ok(mazo.includes(d+'-'+i))
   }
 })
 const esperar=async f=>{
@@ -98,6 +98,7 @@ test('cuatro dispositivos, privacidad, turnos y cuatro duelos',{timeout:30000},a
   assert.equal(estados[3].jugadores[2].score,-15)
   await jugar(1,'pasar')
   await duelo(2,3,1)
+  assert(estados.every(s=>s.carta.q===s.carta.tema))
   assert.notEqual(estados[2].identidad,estados[3].identidad)
   assert(!estados[0].identidad&&!estados[1].retrato&&!estados[2].secretos)
   assert.ok((await accion(0,'adivinar',estados[2].identidad)).error)
@@ -112,6 +113,7 @@ test('cuatro dispositivos, privacidad, turnos y cuatro duelos',{timeout:30000},a
   assert.equal(estados[2].intentos,2)
   await jugar(2,'adivinar',identidad)
   assert.equal(estados[2].resultado.ganador,2)
+  assert.equal(estados[2].resultado.pregunta,estados[2].resultado.tema)
   assert.deepEqual(estados[2].resultado.misIntentos,['zzzzzzzz',identidad])
   assert(estados.every(s=>!s.resultado.propuestas))
   assert(!estados[0].resultado.misIntentos)

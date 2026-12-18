@@ -456,6 +456,19 @@ function probar(){
  }
  for(const tema of ['GOTY','Jujutsu Kaisen'])ok(banco.slice(1360,1460).filter(c=>c.tema===tema).length===50,'ronda 11 · '+tema)
  const prioritarios=[1,2,3,6,7,8,11,13,14,15,20]
+ for(const v of variantes){
+  const c=cartaElegida({tipo:v.tipo,variante:v.id,ataque:2})
+  ok(c.q===(v.tipo===quien?v.tema:v.q),'título de duelo '+v.id)
+ }
+ const ronda16=banco.slice(1860,1960)
+ for(let d=0;d<4;d++){
+  const lote=ronda16.filter(c=>c.d===d)
+  ok(lote.length===25&&lote.every((c,j)=>c.id===d+'-'+(465+j)),'ronda 16 e identificadores '+d)
+ }
+ for(const tema of prioritarios){
+  const cantidad=ronda16.filter(c=>c.tema===temas[tema-1]).length
+  ok(cantidad===9||cantidad===10,'distribución ronda 16 '+tema)
+ }
  const ronda15=banco.slice(1760,1860)
  for(let d=0;d<4;d++){
   const lote=ronda15.filter(c=>c.d===d)

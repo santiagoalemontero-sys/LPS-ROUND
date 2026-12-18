@@ -157,7 +157,7 @@ function campo(tipo,boton,ayuda,num=false,max=100){
 }
 function resultado(r){
   if(!r)return ''
-  let h='<article class="ronda"><small>'+esc(r.tema)+'</small><h3>'+esc(r.pregunta)+'</h3>'
+  let h='<article class="ronda"><small>'+esc(r.tema)+'</small>'+(r.secretos?'':'<h3>'+esc(r.pregunta)+'</h3>')
   if(r.ganador!==undefined)h+='<b>'+(r.ganador===null?'Empate':r.ganador<0?(r.tiempo?'Tiempo agotado':'Respuesta incorrecta'):'Ganó '+n(r.ganador))+'</b>'
   if(r.autor!==undefined)h+='<div class="comparacion">'+compararRespuesta(r.enviada,r.correcta,r.variante,r.autor===s.yo?'Tu respuesta':'Respuesta de '+s.jugadores[r.autor].nombre)+'</div>'
   else if(r.correcta!==undefined)h+='<p>Correcta · <b>'+esc(r.correcta)+'</b></p>'
@@ -280,7 +280,7 @@ function dibujar(nuevo){
   const tiempos=s.fase==='sala'||s.fase==='fin'?'':'<div class="tiempos">'+(s.finSala?'Sala <b id="salaTiempo"></b> · ':'Desempate final · ')+n(s.turno)+(s.rival!=null?' vs. '+n(s.rival):' juega')+(s.fin?' · <strong id="tiempoRed"></strong>':'')+'</div>'
   const cabecera=c&&s.fase!=='resultado'?'<div class="paisaje temaRed"><img alt="" src="'+esc(c.fondo)+'"><div><small>'+esc(c.nivel)+(s.modo?'':' · '+esc(c.tipo))+'</small><h3 class="tema">'+esc(c.tema)+'</h3></div></div>'+(s.finalistas?'':'<small class="valor">+'+c.puntos+' pts</small>'):''
   const reloj=s.fin?'<div id="relojPregunta" role="timer"><span>Tiempo restante</span><i></i><b></b></div>':''
-  const pregunta=c&&s.fase!=='resultado'&&s.fase!=='mentiroso'?'<h2>'+esc(c.q)+'</h2>':''
+  const pregunta=c&&!['resultado','mentiroso','privado'].includes(s.fase)?'<h2>'+esc(c.q)+'</h2>':''
   main.innerHTML=tiempos+(s.fase==='sala'?'<div class="gente">'+gente+'</div>':tablero())+'<section class="panel '+(igual?'':'entra ')+(c?'d'+c.d:'')+'">'+cabecera+(s.modo&&!['fin','dadoAtaque'].includes(s.fase)?'<small>'+esc(s.modo)+(s.ataque&&!s.finalistas?' · +'+(s.ataque===2?5:10)+' / −15 pts':'')+(s.ids&&!s.ids.includes(s.yo)&&s.arbitro!==s.yo?' · Espectador':'')+'</small>':'')+(s.ids&&s.fase!=='resultado'?versus(s.ids,s.jugadores,s.activo):'')+reloj+pregunta+panel()+'</section>'+
     (s.resultado?.final?resultado(s.resultado):'')+(s.historial?'<details><summary>Sala '+s.codigo+' · '+s.turnos+' turnos · '+s.cantidad+' preguntas</summary>'+s.historial.map(x=>'<p>'+esc(x)+'</p>').join('')+'</details>':'')
   for(const [tipo,v,foco] of campos){
