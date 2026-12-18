@@ -17,7 +17,9 @@ El servidor decide el turno, las cartas, las ayudas, los tiempos y los puntajes.
 
 Si se corta la conexión, mantené abierta la misma pestaña o recargala. El token privado queda en el almacenamiento de sesión y nunca se agrega al enlace. El anfitrión conserva el puesto durante 30 segundos de desconexión. Los relojes continúan. Después del margen de reconexión se saltean los turnos ausentes y se cierran los duelos sin reloj interrumpidos. Una revancha en la misma sala conserva la prioridad del contenido inédito.
 
-Las salas están en memoria, en una sola instancia. Se eliminan tras diez minutos sin participantes conectados. Un reinicio, una suspensión o un despliegue termina las salas activas. Los guardados offline son independientes y continúan en el navegador de origen.
+Las salas activas viven en una sola instancia. Cada pestaña conserva el token de su jugador y, si está configurada SALAS_SECRET, una copia cifrada y autenticada con AES-256-GCM. Se actualiza en cada cambio y cada 30 segundos mientras hay jugadores conectados. Si el servidor se reinicia, volvé desde la pestaña original dentro de los diez minutos. El primer participante que vuelve con una copia válida recupera la sala. Otra copia nunca reemplaza una sala activa. Se mantienen los plazos del servidor y puede vencer un turno durante el corte. Las partidas anteriores a esta mejora carecen de copia. Los guardados offline siguen en su navegador de origen.
+
+En Render, el Blueprint genera SALAS_SECRET una vez. Para un servicio creado a mano, agregá SALAS_SECRET en Environment con un valor aleatorio privado de al menos 32 caracteres. Mantenelo estable entre despliegues. La ruta /salud muestra recuperacion en true si está habilitada. Sin clave solo se puede reconectar al proceso original. No publiques el secreto ni lo guardes en Git. Las copias dejan de ser válidas al cambiar la clave, cerrar la pestaña o superar diez minutos desde el último respaldo.
 
 ### Ejecutar y desplegar
 

@@ -6,12 +6,16 @@ const {join}=require('node:path')
 const {readFile}=require('node:fs/promises')
 const {Sala,exigir}=require('./sala.cjs')
 
-function crearServidor(){
+const {respaldos,vigencia}=require('./respaldo.cjs')
+
+function crearServidor(secreto=process.env.SALAS_SECRET){
+  const respaldo=respaldos(secreto)
+  const guardada=new WeakMap()
   const app=express()
   const http=createServer(app)
   const salas=new Map()
   app.disable('x-powered-by')
-  app.get('/salud',(_,res)=>res.json({ok:true}))
+  app.get('/salud',(_,res)=>res.json({ok:true,recuperacion:!!respaldo}))
   // Una lectura por imagen incluso cuando toda la sala pide la misma carta.
   const lecturas=new Map()
   app.get(/^\/galeria\/(\d{2}\/[a-zA-Z0-9_-]+\.(?:webp|png))$/,async(req,res,next)=>{
@@ -27,7 +31,7 @@ function crearServidor(){
   })
   app.use(express.static(join(__dirname,'..','dist'),{maxAge:0}))
   const io=new Server(http,{
-    transports:['websocket'],maxHttpBufferSize:4096,
+    transports:['websocket'],maxHttpBufferSize:98304,
     allowRequest(req,cb){
       const origen=req.headers.origin
       cb(null,!origen||origen==='https://'+req.headers.host||origen==='http://'+req.headers.host)
@@ -39,8 +43,15 @@ function crearServidor(){
     do{id=Array.from({length:8},()=>letras[randomInt(letras.length)]).join('')}while(salas.has(id))
     return id
   }
+  function guardar(sala){
+    if(!respaldo||!sala.jugadores.some(j=>j.socket))return
+    const copia=respaldo.guardar(sala)
+    guardada.set(sala,Date.now())
+    for(const j of sala.jugadores)j.socket?.emit('respaldo',{codigo:sala.codigo,copia})
+  }
   function emitir(sala){
     for(const j of sala.jugadores)if(j.socket)j.socket.emit('estado',sala.vista(j))
+    guardar(sala)
   }
   io.on('connection',socket=>{
     let sala,jugador,inicio=Date.now(),operaciones=0
@@ -56,7 +67,7 @@ function crearServidor(){
           ack({ok:true,...extra})
         }catch(e){
           if(e.constructor!==Error)console.error(e)
-          ack({error:e.constructor===Error?e.message:'No se pudo procesar la jugada'})
+          ack({motivo:e.motivo,error:e.constructor===Error?e.message:'No se pudo procesar la jugada'})
           if(jugador?.socket===socket)socket.emit('estado',sala.vista(jugador))
         }
       })
@@ -65,8 +76,15 @@ function crearServidor(){
       exigir(!jugador)
       const crear=d.crear===true
       exigir(!crear||salas.size<300,'Servidor completo')
-      const nueva=crear?new Sala(codigo()):salas.get(d.codigo)
-      exigir(nueva,'Sala inexistente o vencida')
+      const id=typeof d.codigo==='string'?d.codigo.toUpperCase().replace(/[\s-]/g,''):''
+      exigir(crear||/^[A-HJ-NP-Z2-9]{8}$/.test(id),'Revisá el código de ocho caracteres')
+      let nueva=crear?new Sala(codigo()):salas.get(id)
+      // Una copia nunca reemplaza la sala activa ni permite saltarse la autenticación.
+      if(!nueva&&d.token&&respaldo){
+        exigir(salas.size<300,'Servidor completo')
+        nueva=respaldo.recuperar(id,d.token,d.copia)
+      }
+      if(!nueva)throw Object.assign(new Error('La sala no está activa. Si estaban jugando, pedile a otro jugador que vuelva desde su pestaña original. Si no se recupera, creen una sala nueva.'),{motivo:'ausente'})
       if(nueva.reloj())emitir(nueva)
       jugador=nueva.unir(socket,d)
       sala=nueva
@@ -88,8 +106,9 @@ function crearServidor(){
   const timer=setInterval(()=>{
     for(const [id,sala] of salas){
       if(!sala.jugadores.some(p=>p.socket)){
-        if(Date.now()-sala.ultima>600000)salas.delete(id)
+        if(Date.now()-sala.ultima>vigencia)salas.delete(id)
       }else if(sala.reloj())emitir(sala)
+      else if(respaldo&&Date.now()-guardada.get(sala)>=30000)guardar(sala)
     }
   },150)
   http.on('close',()=>clearInterval(timer))

@@ -2,7 +2,51 @@
 const $=s=>document.querySelector(s)
 const main=$('main'), aviso=t=>$('#aviso').textContent=t||''
 const url=new URL(location.href)
-const codigo=(url.searchParams.get('sala')||'').trim().toUpperCase()
+function codigoSala(valor){
+  let texto=valor.trim()
+  if(/^https?:/i.test(texto)){
+    try{texto=new URL(texto).searchParams.get('sala')||''}catch{return ''}
+  }
+  const id=texto.replace(/[\s-]/g,'').toUpperCase()
+  return /^[A-HJ-NP-Z2-9]{8}$/.test(id)?id:''
+}
+let codigo=codigoSala(url.searchParams.get('sala')||'')
+let respaldoLocal
+function recibirRespaldo(datos){
+  respaldoLocal=datos
+  try{
+    const k=nombreSala(datos.codigo)+'-copia'
+    if(datos.copia)sessionStorage.setItem(k,datos.copia)
+    else sessionStorage.removeItem(k)
+  }catch{}
+}
+function falloEntrada(datos,r){
+  activo=false
+  if(r.motivo==='ausente'){
+    const clave=nombreSala(datos.codigo)
+    try{sessionStorage.removeItem(clave);sessionStorage.removeItem(clave+'-copia')}catch{}
+    respaldoLocal=null
+    socket.authLocal=null
+    codigo=''
+    url.searchParams.delete('sala')
+    history.replaceState(null,'',url)
+  }
+  if(!$('#perfil')){
+    const anterior=s?.jugadores[s.yo]
+    s=null
+    entrada()
+    if(anterior){
+      const f=$('#perfil')
+      f.elements.nombre.value=anterior.nombre
+      f.elements.paleta.value=anterior.perfil.paleta
+      f.elements.figura.value=anterior.perfil.figura
+      f.elements.paleta.dispatchEvent(new Event('change'))
+    }
+  }
+  const campo=$('#perfil').elements.codigo
+  campo.focus()
+  campo.select()
+}
 const portadas={}
 const modosRed=['Aproximación','Quién es Quién','Último en Pie','Mentiroso']
 const socket=typeof io==='function'?io({transports:['websocket']}):null
@@ -25,10 +69,14 @@ function entrada(){
     <p>Creá una sala y compartí el enlace con tus amigos.</p>
     <button value="crear" class="primario">Crear sala privada</button>
     <div class="separador">o ingresá con código</div>
-    <input name="codigo" aria-label="Código" maxlength="8" placeholder="Código de sala" autocomplete="off" value="${esc(codigo)}">
+    <input name="codigo" aria-label="Código" maxlength="512" placeholder="Código o enlace" autocomplete="off" value="${esc(codigo)}">
     <button value="unir">Unirme</button>
    </section></form></section>`
   const f=$('#perfil')
+  f.elements.codigo.addEventListener('input',e=>{
+    const id=codigoSala(e.target.value)
+    if(id)e.target.value=id
+  })
   f.elements.paleta.value=Math.floor(Math.random()*paletas.length)
   function actualizar(){
     const figura=+f.elements.figura.value,paleta=+f.elements.paleta.value
@@ -64,13 +112,19 @@ function pedir(evento,datos,hecho){
   socket.timeout(8000).emit(evento,datos,(err,r)=>{
     ocupado=false
     if(err){aviso('No se recibió confirmación. Reconectando…');socket.disconnect().connect();return}
-    if(r.error){aviso(r.error);if(evento==='entrar'){activo=false;entrada()}return}
+    if(r.error){aviso(r.error);if(evento==='entrar')falloEntrada(datos,r);return}
     aviso('')
     hecho?.(r)
   })
 }
 function entrar(datos){
+  if(datos.token){
+    let copia=respaldoLocal?.codigo===datos.codigo?respaldoLocal.copia:null
+    try{copia??=sessionStorage.getItem(nombreSala(datos.codigo)+'-copia')}catch{}
+    datos={...datos,copia}
+  }
   pedir('entrar',datos,r=>{
+    codigo=r.codigo
     activo=true
     url.searchParams.set('sala',r.codigo)
     history.replaceState(null,'',url)
@@ -249,8 +303,8 @@ main.onsubmit=e=>{
   const f=e.target,v=Object.fromEntries(new FormData(f))
   if(f.id==='perfil'){
     const crear=e.submitter?.value==='crear'
-    if(!crear&&!v.codigo.trim())return aviso('Ingresá un código de sala')
-    entrar({crear,codigo:v.codigo.trim().toUpperCase(),nombre:v.nombre.trim(),figura:+v.figura,paleta:+v.paleta})
+    if(!crear&&!codigoSala(v.codigo))return aviso('Pegá el enlace de invitación o el código de ocho caracteres')
+    entrar({crear,codigo:codigoSala(v.codigo),nombre:v.nombre.trim(),figura:+v.figura,paleta:+v.paleta})
   }else jugar(f.dataset.accion,f.dataset.accion==='numero'?Number(v.valor):v.valor.trim())
 }
 main.onclick=async e=>{
@@ -282,6 +336,7 @@ if(!socket){
     if(sesion)entrar(sesion)
     else main.querySelectorAll('button').forEach(b=>b.disabled=false)
   })
+  socket.on('respaldo',recibirRespaldo)
   socket.on('estado',recibir)
   socket.on('disconnect',razon=>{
     pendiente=null;activo=false;ocupado=false
