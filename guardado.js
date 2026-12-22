@@ -86,7 +86,7 @@ function validarEstado(s){
   if(!p.stock.every((n,j)=>entero(n)&&n>=0&&n<=stockInicial[j])||!p.por.every(n=>entero(n)&&n>=0))return false
   for(const [k,v] of Object.entries(jugador('',i)))if(typeof v==='number'&&!entero(p[k]))return false
   if(p.cedido<0)return false
-  if(p.score!==p.por.reduce((a,b)=>a+b,0)-p.cedido)return false
+  if(!entero(p.todos??0)||p.score!==p.por.reduce((a,b)=>a+b,0)-p.cedido+(p.todos??0))return false
  }
  if(!unicos(s.ps.map(p=>norm(p.nombre))))return false
  if(!unicos(s.ps.map((p,i)=>p.perfil?.paleta??i)))return false
@@ -104,14 +104,17 @@ function validarEstado(s){
  const ataques=s.ps.reduce((n,p)=>n+p.ataques,0)
  if(!entero(s.completadas)||s.completadas<360*s.ciclos||s.completadas>banco.length*s.ciclos)return false
  const jugadas=s.completadas+banco.length-cartas.length+ataques-s.log.length
- const previo=['mesa','rival','modalidad','dadoAtaque'].includes(f)
+ if(s.auto!=null&&(!entero(s.auto)||f!=='resultado'||s.ataque!=null))return false
+ if((f==='todos')!==!!s.evento)return false
+ if(s.evento&&!Todos.valida(s))return false
+ const previo=['todos','mesa','rival','modalidad','dadoAtaque'].includes(f)
  if(fin||desempate){
   if(s.id!=null||fin&&s.ataque!=null||![0,1].includes(jugadas))return false
  }else if(jugadas!==(previo||f==='resultado'?0:1)||s.t!==(s.log.length-Number(f==='resultado'))%s.ps.length)return false
  const rival=persona(s.obj)&&s.obj!==s.t
  if(!s.id&&(s.mod!==null||s.ayuda))return false
  if(previo)return !s.id&&s.ataque==null&&!s.du&&
-  (['mesa','rival'].includes(f)||rival&&(f==='modalidad'||modos.includes(s.tipo)))
+  (['todos','mesa','rival'].includes(f)||rival&&(f==='modalidad'||modos.includes(s.tipo)))
  if(f==='fin')return persona(s.rey)&&s.ps.every(p=>p.score<=s.ps[s.rey].score)&&(!s.desempate||seguro(s.desempate))
  if(!fin){
   if(s.ataque!=null){

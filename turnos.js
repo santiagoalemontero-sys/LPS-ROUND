@@ -18,7 +18,7 @@ function limpiarRelojPregunta(){
 }
 const enJuego=()=>g&&g.fase!=='fin'&&!g.du?.final&&!g.finalistas
 function tiempoSala(ahora=Date.now()){
- return g.pausaMs??Math.max(0,Math.min(duracionSala(g.ps.length),g.vence-ahora))
+ return g.pausaMs??Math.max(0,Math.min(duracionSala(g.ps.length),Math.ceil((g.vence-ahora)/(g.evento?2:1))))
 }
 function pausarSala(){
  if(!enJuego())return
@@ -30,7 +30,7 @@ function pausarSala(){
 function reanudarSala(){
  if(!enJuego()||g.pausaMs==null)return
  const ahora=Date.now()
- g.vence=ahora+g.pausaMs
+ g.vence=ahora+g.pausaMs*(g.evento?2:1)
  if(g.pausaPregunta!=null)g.vencePregunta=ahora+g.pausaPregunta
  delete g.pausaPregunta
  delete g.pausaMs
@@ -124,11 +124,12 @@ function limpiarTurno(){
 function pasar(){
  if(g.fase!=='resultado')return
  g.t=(g.t+1)%g.ps.length
- limpiarTurno();g.fase='mesa'
+ delete g.auto;limpiarTurno();g.fase='mesa'
 }
 function finalizar(){
  if(!enJuego())return
  limpiarTurno()
+ delete g.evento;delete g.auto
  delete g.pausaMs
  const ranking=orden()
  const lideres=ranking.filter(p=>p.score===ranking[0].score)

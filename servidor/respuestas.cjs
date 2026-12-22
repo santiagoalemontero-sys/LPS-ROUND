@@ -7,7 +7,7 @@ for (const linea of lineas) {
   const [titulo, ...entradas] = linea.split('|')
   const mapa = new Map()
   for (const entrada of entradas) {
-    const nombres = entrada.split('/')
+    const nombres = entrada==='KAY/O' ? [entrada] : entrada.split('/')
     for (const n of nombres) mapa.set(normal(n), nombres[0])
   }
   categorias.set(titulo,mapa)
@@ -23,8 +23,8 @@ function ampliar(titulo,tema,indices) {
     if(!mapa.has(normal(n))) mapa.set(normal(n),n)
   }
 }
-ampliar('Agentes de VALORANT',1,[0,1,2,3])
-ampliar('Campeones de LoL',2,[0,1,2,3,4])
+
+
 ampliar('Autos de Rocket League',3,[0,1,2,3,4])
 ampliar('Animatrónicos de FNAF',6,[0,1,2,3,4])
 ampliar('Personajes de Undertale',11,[0,1,2,3,4])
@@ -33,6 +33,8 @@ ampliar('Leyendas de Brawlhalla',18,[0,1,2,3,4])
 
 function respuesta(titulo,texto){
   let n=normal(texto)
+  if(!n)return
+  if(categorias.get(titulo).has(n))return categorias.get(titulo).get(n)
   if(titulo==='Juegos de Resident Evil') n=n.replace(/^(residentevil|re)(?=.)/,'')
   if(titulo==='Juegos de FNAF') n=n.replace(/^(fivenightsatfreddys|fnaf)(?=.)/,'')
   const mapa=categorias.get(titulo)
@@ -63,4 +65,6 @@ function adivina(lista,objetivo,texto) {
   if(!candidatos.length)candidatos.push(...lista.filter(x=>m.coincideNombre(texto,x)))
   return candidatos.length===1 && candidatos[0]===objetivo
 }
-module.exports={respuesta,adivina,categorias}
+const totales = new Map([...categorias].map(([q,mapa])=>[q,new Set(mapa.values()).size]))
+function totalRespuestas(q){return totales.get(q)}
+module.exports={totalRespuestas,respuesta,adivina,categorias}

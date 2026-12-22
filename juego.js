@@ -62,8 +62,9 @@ function personalizar(i){
  modal.scrollTop=0
 }
 function actualizarSala(){
- if(!enJuego())return false
- if(vencerSala()||vencerPregunta()){
+ if(!enJuego()||modal.open)return false
+ PantallaTodos.reloj()
+ if(vencerSala()||vencerPregunta()||Todos.reloj(g)){
   pintar()
   return true
  }
@@ -127,7 +128,7 @@ function reglas(){
  <p><b>Mentiroso.</b> El dado sortea el premio automáticamente. Elegí el juego y escribí tu consigna en el centro. Pueden editarla durante el duelo, jugar en voz alta y marcar el resultado. En el desempate final solo se decide quién avanza.</p>
  <p><b>Aproximación.</b> Ingresen números en privado. Gana la menor distancia absoluta. Si empatan se repite con otra pregunta.</p>
  <p><b>Quién es Quién.</b> Cada uno mantiene pulsado su botón para ver su personaje mientras el rival aparta la vista. Soltá para ocultarlo. Cada categoría tiene su propia lista. Hagan las preguntas en voz alta y elijan el resultado.</p>
- <p><b>Último en Pie.</b> Digan respuestas en voz alta sin repetir. El reloj opcional marca 15 segundos por persona. Pulsen Pasar turno para reiniciarlo.</p><p>En ambos juegos marquen el resultado manualmente.</p>
+ <p><b>Último en Pie.</b> Digan respuestas en voz alta sin repetir. Pulsen Pasar turno por cada acierto para sumar una respuesta y reiniciar los 15 segundos. Al completar el total hay empate automático. Si necesitan más tiempo, pulsen Reiniciar reloj.</p><p>También pueden marcar el resultado manualmente.</p>
  <p>El reloj de sala da 15 minutos por jugador. Al vencer el tiempo o finalizar manualmente, si empatan en puntos, quien más preguntas individuales acertó elige modalidad y juego. Si igualan en aciertos se sortea el orden. Con tres o más líderes, el ganador de cada duelo sigue contra el siguiente. Las jugadas pendientes se descartan. Los duelos con ganador cuentan como acierto y error para sus participantes. Se guarda en este navegador. Pausá antes de salir para detener el reloj.</p>`)
 }
 async function pantalla(){
@@ -135,6 +136,7 @@ async function pantalla(){
  catch{ventana('El navegador bloqueó la pantalla completa. Probá con F11.')}
 }
 function cabecera(){
+ if(g?.evento||g?.auto){$('header').innerHTML='<b class="marca">◈ LPS <em>Round</em></b><span>Sala <b id="relojSala">'+formatoSala(tiempoSala())+'</b></span>';return}
  $('header').innerHTML='<b class="marca">◈ LPS <em>Round</em></b>'+(enJuego()?'<span class="reloj-sala">Sala <span id="relojSala" role="timer" aria-label="Tiempo restante de la partida">'+formatoSala(tiempoSala())+'</span></span>':'')+'<nav>'+boton(sonido?'♫ Sonido sí':'♫ Sonido no','cambiarSonido()',false,'',false)+boton('Cómo jugar','reglas()')+boton('⛶ Pantalla completa','pantalla()',false,'',false)+(g?boton('Historial',"ventana('<h2>Historial</h2>'+g.log.join('<hr>'))")+(g.fase==='fin'?'':boton('Ⅱ Pausa',"ventana('<h2>En pausa</h2>')")+boton('Reiniciar',"confirmar('¿Borrar la partida y volver al inicio?',reiniciar)")+(g.du?.final||g.finalistas?'':boton('Finalizar',"confirmar('¿Finalizar ahora con los puntos actuales?',finalizar)"))):'')+'</nav>'
 }
 function continuar(){
@@ -206,7 +208,7 @@ function panel(){
  case 'temas':return selectorDeJuego(c)
  case 'mentiroso':return '<div class="reto"><small>'+esc(g.temaDuelo)+' · Consigna de '+nombre(g.t)+'</small><textarea id="consigna" rows="1" aria-label="Consigna de '+nombre(g.t)+'" placeholder="Escribí tu consigna…"></textarea></div>'+veredicto()
  case 'pregunta':return '<div id="relojPregunta" role="timer" aria-label="Tiempo para responder"><span>Para responder</span><i></i><b></b></div><h2>'+c.q+'</h2>'+(g.ayuda==='pista'?'<p class="pista">💡 '+esc(c.h)+'</p>':'')+poderes()+(g.op?'<form id="opciones"><div class="entradas">'+g.op.map((x,i)=>'<label><input type="radio" name="op" value="'+i+'" required>'+esc(x)+'</label>').join('')+'</div><button class="primario">Confirmar</button></form>':campo('text'))
- case 'resultado':return '<h2 class="'+(g.ok===null?'':g.ok?'bien':'mal')+'">'+g.titulo+'</h2>'+detalleFinal(c)+boton('Siguiente turno →','pasar()',false,'primario')
+ case 'resultado':return '<h2 class="'+(g.ok===null?'':g.ok?'bien':'mal')+'">'+g.titulo+'</h2>'+detalleFinal(c)+(g.auto?'<p>Siguiente turno en '+PantallaTodos.cuenta(g.auto)+'</p>':boton('Siguiente turno →','Todos.siguiente(g)',false,'primario'))
  default:return apuesta(c)+vistaDuelo()+([pie,quien].includes(c?.tipo)&&!g.du.final?veredicto():'')
  }}
 function pintar(){
@@ -226,11 +228,13 @@ function pintar(){
  cabecera()
  if(enJuego())intervaloSala=setInterval(actualizarSala,200)
  if(g)guardar()
+ if(g?.evento){main.innerHTML='<section class="panel">'+PantallaTodos.offline()+'</section>';PantallaTodos.reloj();main.querySelector('form[data-tct] input')?.focus({preventScroll:true});return}
  let c=g&&carta()
  const escena=g&&!['fin','temas','mentiroso'].includes(g.fase)?paisaje(c):''
  const rotulo=c&&!escena&&!['privado','temas','mentiroso'].includes(g.fase)?'<small>'+c.tema+' · '+c.tipo+'</small>':''
  main.innerHTML=!g?inicio():g.fase==='fin'?finalHTML():marcadores()+avance()+'<section class="panel '+(c?'d'+c.d:'')+'">'+escena+rotulo+(c&&!g.finalistas&&!['mentiroso','resultado'].includes(g.fase)&&!(g.tipo===mentiroso&&g.fase==='temas')?'<small class="valor">+'+premio()+' pts</small>':'')+(g.du?.ids&&['mentiroso','privado'].includes(g.fase)?versus(g.du.ids,g.ps,g.du.ids[g.du.k]):'')+panel()+'</section>'
  mostrarTiempoPregunta()
+ PantallaTodos.reloj()
  efectos()
  if(g?.fase==='mentiroso'){
   const campo=$('#consigna')
@@ -281,6 +285,7 @@ main.addEventListener('change',e=>{
   f.querySelector('button').disabled=!f.querySelector('select:last-of-type').value
  }
 })
+PantallaTodos.conectar(main)
 main.onsubmit=e=>{
  e.preventDefault()
  if(modal.open||!main.contains(e.target))return

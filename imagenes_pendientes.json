@@ -1,0 +1,1183 @@
+[
+  {
+    "nombre": "Serylda",
+    "videojuego": "League of Legends",
+    "tema_del_banco": "League of Legends",
+    "entrega": "League of Legends",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "league_of_legends__serylda.webp",
+    "ruta": "galeria/03/league_of_legends__serylda.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-9",
+        "pregunta": "¿Qué hermana de Lissandra y Avarosa da nombre a un objeto de penetración de armadura en LoL?",
+        "respuesta_correcta": "Serylda",
+        "entrega": "League of Legends"
+      }
+    ],
+    "motivo": "No se verificó un retrato canónico individual de Serylda.",
+    "id_revision": 11,
+    "id_revision_4": 1,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Encontré diseños de fans identificados como Serylda, pero no un retrato canónico individual verificable."
+  },
+  {
+    "nombre": "Asistencia de gol",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "rocket_league__asistencia_de_gol.webp",
+    "ruta": "galeria/04/rocket_league__asistencia_de_gol.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-13",
+        "pregunta": "¿Qué acción se registra como asistencia en Rocket League?",
+        "respuesta_correcta": "Dar el último pase de gol",
+        "entrega": "Rocket League"
+      }
+    ],
+    "motivo": "No se verificó una captura con la notificación de asistencia.",
+    "id_revision": 15,
+    "id_revision_4": 2,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Las capturas muestran el gol pero no la notificación de asistencia."
+  },
+  {
+    "nombre": "Avery Quinn",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "subnautica__avery_quinn.webp",
+    "ruta": "galeria/05/subnautica__avery_quinn.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-170",
+        "pregunta": "¿Quién capitanea la Sunbeam en el primer Subnautica?",
+        "respuesta_correcta": "Avery Quinn",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "Avery Quinn se identifica principalmente por voz; sin retrato confirmado.",
+    "id_revision": 36,
+    "id_revision_4": 3,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No encontré un retrato identificable de este personaje; se oye en una comunicación."
+  },
+  {
+    "nombre": "Capitán Hollister",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "subnautica__capitan_hollister.webp",
+    "ruta": "galeria/05/subnautica__capitan_hollister.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-17",
+        "pregunta": "¿Quién era el capitán del Aurora?",
+        "respuesta_correcta": "Hollister",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "No hay retrato confirmado del capitán; el registro de texto no representa al personaje.",
+    "id_revision": 37,
+    "id_revision_4": 4,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No encontré un retrato identificable del capitán."
+  },
+  {
+    "nombre": "Paul Torgal",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "subnautica__paul_torgal.webp",
+    "ruta": "galeria/05/subnautica__paul_torgal.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-18",
+        "pregunta": "¿A qué familia pertenecían Paul y Bart, supervivientes de la Degasi?",
+        "respuesta_correcta": "Torgal",
+        "entrega": "Subnautica"
+      },
+      {
+        "id": "0-196",
+        "pregunta": "¿Qué relación familiar tenían Paul y Bart Torgal en Subnautica?",
+        "respuesta_correcta": "Padre e hijo",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "No hay retrato confirmado de Paul Torgal; el registro de texto no representa al personaje.",
+    "id_revision": 40,
+    "id_revision_4": 5,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No localicé un retrato identificable; las grabaciones de PDA no son un retrato."
+  },
+  {
+    "nombre": "P30",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil 5",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "resident_evil_5__p30.webp",
+    "ruta": "galeria/06/resident_evil_5__p30.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-196",
+        "pregunta": "¿Qué nombre en clave tiene la sustancia que controla a Jill mediante el dispositivo de su pecho en Resident Evil 5?",
+        "respuesta_correcta": "P30",
+        "entrega": "Resident Evil 5"
+      }
+    ],
+    "motivo": "El dispositivo de Jill es una referencia relacionada, no una imagen verificable de la sustancia P30.",
+    "id_revision": 48,
+    "id_revision_4": 6,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Las referencias muestran el dispositivo o réplicas, sin identificar visualmente la sustancia P30.",
+    "referencia_contextual": {
+      "ruta": "referencias_contextuales/galeria/06/resident_evil_5__p30.webp",
+      "ancho": 500,
+      "alto": 282,
+      "fuente": {
+        "source": "https://residentevil.fandom.com/wiki/P30",
+        "url": "https://static.wikia.nocookie.net/residentevil/images/a/af/P30_autoinjector_jill_valentine.jpg/revision/latest?cb=20100822172951",
+        "url_obtained": "https://static.wikia.nocookie.net/residentevil/images/a/af/P30_autoinjector_jill_valentine.jpg/revision/latest/scale-to-width-down/500",
+        "title": "P30",
+        "file": "P30_autoinjector_jill_valentine.jpg",
+        "method": "pageimage",
+        "domain": "residentevil.fandom.com"
+      }
+    }
+  },
+  {
+    "nombre": "Dulvey",
+    "videojuego": "Resident Evil",
+    "tema_del_banco": "Resident Evil",
+    "entrega": "Resident Evil 7: Biohazard",
+    "categoria": "Lugar",
+    "nombre_archivo_esperado": "resident_evil_7_biohazard__dulvey.webp",
+    "ruta": "galeria/06/resident_evil_7_biohazard__dulvey.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-146",
+        "pregunta": "¿Cómo se llama el pueblo ficticio de Luisiana donde se desarrolla Resident Evil 7?",
+        "respuesta_correcta": "Dulvey",
+        "entrega": "Resident Evil 7: Biohazard"
+      }
+    ],
+    "motivo": "No se encontró una vista identificada específicamente como Dulvey.",
+    "id_revision": 49,
+    "id_revision_4": 7,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No pude verificar una vista del pueblo de Dulvey distinta de la zona de la residencia Baker."
+  },
+  {
+    "nombre": "Custom Night - New & Shiny",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "Five Nights at Freddy’s 2",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "five_nights_at_freddy_s_2__custom_night_new_shiny.webp",
+    "ruta": "galeria/07/five_nights_at_freddy_s_2__custom_night_new_shiny.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-271",
+        "pregunta": "FNaF 2 · En la Custom Night, ¿cuántos personajes tienen un valor de IA positivo en New & Shiny?",
+        "respuesta_correcta": "5",
+        "entrega": "Five Nights at Freddy’s 2"
+      }
+    ],
+    "motivo": "La captura verificada pertenece a otro ajuste de Custom Night; no confirma New & Shiny.",
+    "id_revision": 55,
+    "id_revision_4": 8,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Las capturas de Golden Freddy o diseños modificados no corresponden al menú original New & Shiny.",
+    "referencia_contextual": {
+      "ruta": "referencias_contextuales/galeria/07/five_nights_at_freddy_s_2__custom_night_new_shiny.webp",
+      "ancho": 1024,
+      "alto": 768,
+      "fuente": {
+        "source": "https://steamcommunity.com/sharedfiles/filedetails/?id=721862809&l=german",
+        "url": "https://images.steamusercontent.com/ugc/499154497085780375/0E2C448F5C352036BA4768CC524A7CA44F43B6B8/?ima=fit&imcolor=%23000000&imh=768&impolicy=Letterbox&imw=1024&letterbox=true",
+        "url_obtained": "https://images.steamusercontent.com/ugc/499154497085780375/0E2C448F5C352036BA4768CC524A7CA44F43B6B8/?ima=fit&imcolor=%23000000&imh=768&impolicy=Letterbox&imw=1024&letterbox=true",
+        "title": "Steam-Community :: Screenshot :: FNaF2 Custom Night (https://steamcommunity.com/sharedfiles/filedetails/?id=721862809&l=german)",
+        "method": "web_image_search",
+        "domain": "websearch"
+      }
+    }
+  },
+  {
+    "nombre": "Bad Trip",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac: Rebirth",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "the_binding_of_isaac_rebirth__bad_trip.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_rebirth__bad_trip.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-198",
+        "pregunta": "Si Isaac tiene solo medio corazón rojo y nada más de salud, ¿cómo actúa la píldora Bad Trip en Rebirth?",
+        "respuesta_correcta": "Full Health",
+        "entrega": "The Binding of Isaac: Rebirth"
+      }
+    ],
+    "motivo": "No se encontró una captura que demuestre específicamente el efecto Bad Trip.",
+    "id_revision": 60,
+    "id_revision_4": 9,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Los colores de las píldoras varían por partida; no encontré una captura inequívoca del efecto Bad Trip."
+  },
+  {
+    "nombre": "Pretty Fly",
+    "videojuego": "The Binding of Isaac",
+    "tema_del_banco": "The Binding of Isaac",
+    "entrega": "The Binding of Isaac: Rebirth",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "the_binding_of_isaac_rebirth__pretty_fly.webp",
+    "ruta": "galeria/08/the_binding_of_isaac_rebirth__pretty_fly.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-198",
+        "pregunta": "¿Qué efecto produce la píldora Pretty Fly en Isaac: Rebirth?",
+        "respuesta_correcta": "Añade una mosca orbital",
+        "entrega": "The Binding of Isaac: Rebirth"
+      },
+      {
+        "id": "2-199",
+        "pregunta": "¿Cuántas moscas orbitales puede acumular como máximo Isaac usando solo píldoras Pretty Fly en Rebirth?",
+        "respuesta_correcta": "3",
+        "entrega": "The Binding of Isaac: Rebirth"
+      }
+    ],
+    "motivo": "No se verificó una captura del efecto Pretty Fly, no basta un icono de píldora.",
+    "id_revision": 64,
+    "id_revision_4": 10,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "La página de Pretty Fly documenta el efecto, pero no presenta un sprite inequívocamente identificado como la mosca de la píldora."
+  },
+  {
+    "nombre": "Stevie",
+    "videojuego": "Grand Theft Auto",
+    "tema_del_banco": "Grand Theft Auto",
+    "entrega": "Grand Theft Auto IV",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "grand_theft_auto_iv__stevie.webp",
+    "ruta": "galeria/09/grand_theft_auto_iv__stevie.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-98",
+        "pregunta": "En GTA IV, ¿quién le envía a Niko mensajes de texto con fotos de vehículos para entregar en un garaje de Bohan?",
+        "respuesta_correcta": "Stevie",
+        "entrega": "Grand Theft Auto IV"
+      }
+    ],
+    "motivo": "No se verificó un retrato individual de Stevie inequívocamente.",
+    "id_revision": 68,
+    "id_revision_4": 12,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No localicé un retrato verificable de Stevie.",
+    "referencia_contextual": {
+      "ruta": "referencias_contextuales/galeria/09/grand_theft_auto_iv__stevie.webp",
+      "ancho": 640,
+      "alto": 512,
+      "fuente": {
+        "source": "https://gta.fandom.com/wiki/Stevie",
+        "url": "https://static.wikia.nocookie.net/gtawiki/images/7/74/Stevie-GTAIV-IllTakeHerDriving.jpg/revision/latest?cb=20140311192522",
+        "title": "Stevie",
+        "file": "File:Stevie-GTAIV-IllTakeHerDriving.jpg",
+        "method": "named_file",
+        "domain": "gta.fandom.com"
+      }
+    }
+  },
+  {
+    "nombre": "Water sausages",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "undertale__water_sausages.webp",
+    "ruta": "galeria/12/undertale__water_sausages.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-178",
+        "pregunta": "¿Cómo llama el texto en inglés de Undertale a las plantas alargadas del pasillo de la casa de Toriel después de conocer su nombre?",
+        "respuesta_correcta": "Water sausages",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "No se verificó una captura de las plantas concretas en la casa de Toriel.",
+    "id_revision": 88,
+    "id_revision_4": 13,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No pude verificar que la planta mostrada sea la del pasillo de la casa de Toriel."
+  },
+  {
+    "nombre": "Ataque azul claro",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "undertale__ataque_azul_claro.webp",
+    "ruta": "galeria/12/undertale__ataque_azul_claro.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-45",
+        "pregunta": "¿Cómo se evitan los ataques azules claros en Undertale?",
+        "respuesta_correcta": "Quedándose quieto",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "No se verificó una captura con el ataque de color azul claro correcto.",
+    "id_revision": 90,
+    "id_revision_4": 14,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Las capturas localizadas correspondían a recreaciones de fans o no mostraban un ataque azul claro verificable."
+  },
+  {
+    "nombre": "Mew Mew Kissy Cutie",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Captura",
+    "nombre_archivo_esperado": "undertale__mew_mew_kissy_cutie.webp",
+    "ruta": "galeria/12/undertale__mew_mew_kissy_cutie.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-126",
+        "pregunta": "En Undertale, ¿cómo se llama el programa de anime que entusiasma a Alphys durante el concurso de Mettaton?",
+        "respuesta_correcta": "Mew Mew Kissy Cutie",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "No se verificó la escena exacta del concurso de Mettaton con la referencia a Mew Mew Kissy Cutie.",
+    "id_revision": 92,
+    "id_revision_4": 15,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Las referencias encontradas corresponden a Mew Mew Kissy Cutie 2, no a la escena del concurso indicada.",
+    "referencia_contextual": {
+      "ruta": "referencias_contextuales/galeria/12/undertale__mew_mew_kissy_cutie.webp",
+      "ancho": 500,
+      "alto": 610,
+      "fuente": {
+        "source": "https://nochocolate.tumblr.com/post/150411790328/namfomott-undyne-also-mentions-magical-princesses",
+        "url": "https://64.media.tumblr.com/3d1b6eef6de79e57aecc68db8dc2cc31/tumblr_inline_odf5wzZUCJ1tnlh39_500.png",
+        "url_obtained": "https://64.media.tumblr.com/3d1b6eef6de79e57aecc68db8dc2cc31/tumblr_inline_odf5wzZUCJ1tnlh39_500.png",
+        "title": "nothing useful. (https://nochocolate.tumblr.com/post/150411790328/namfomott-undyne-also-mentions-magical-princesses)",
+        "file": "tumblr_inline_odf5wzZUCJ1tnlh39_500.png",
+        "method": "web_image_search",
+        "domain": "websearch"
+      }
+    }
+  },
+  {
+    "nombre": "Pelota de goma",
+    "videojuego": "Naruto",
+    "tema_del_banco": "Naruto",
+    "entrega": "Naruto",
+    "categoria": "Objeto",
+    "nombre_archivo_esperado": "naruto__pelota_de_goma.webp",
+    "ruta": "galeria/14/naruto__pelota_de_goma.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-207",
+        "pregunta": "¿Qué objeto debe reventar Naruto en la segunda etapa del entrenamiento del Rasengan?",
+        "respuesta_correcta": "Una pelota de goma",
+        "entrega": "Naruto"
+      }
+    ],
+    "motivo": "No se confirmó visualmente la pelota de goma de la segunda etapa (distinta del globo de agua).",
+    "id_revision": 102,
+    "id_revision_4": 16,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "La imagen localizada en Plex pertenece a un episodio posterior y no permite certificar la pelota de goma de la segunda etapa."
+  },
+  {
+    "nombre": "DJVI",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash__djvi.webp",
+    "ruta": "galeria/16/geometry_dash__djvi.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-184",
+        "pregunta": "¿Quién compuso Back On Track en Geometry Dash?",
+        "respuesta_correcta": "DJVI",
+        "entrega": "Geometry Dash"
+      },
+      {
+        "id": "2-711",
+        "pregunta": "Geometry Dash · ¿Quién compuso Dry Out?",
+        "respuesta_correcta": "DJVI",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "No se verificó una fotografía del DJVI correcto.",
+    "id_revision": 107,
+    "id_revision_4": 17,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Solo se localizaron logotipos y portadas musicales, no retrato comprobable."
+  },
+  {
+    "nombre": "Step",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash__step.webp",
+    "ruta": "galeria/16/geometry_dash__step.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-184",
+        "pregunta": "¿Quién aparece como artista de la pista Polargeist de Geometry Dash?",
+        "respuesta_correcta": "Step",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "No se verificó un retrato de Step.",
+    "id_revision": 114,
+    "id_revision_4": 18,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No se encontró fotografía atribuible con seguridad al músico."
+  },
+  {
+    "nombre": "Waterflame",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash__waterflame.webp",
+    "ruta": "galeria/16/geometry_dash__waterflame.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-114",
+        "pregunta": "¿Quién compuso la música de Electroman Adventures en Geometry Dash?",
+        "respuesta_correcta": "Waterflame",
+        "entrega": "Geometry Dash"
+      },
+      {
+        "id": "2-689",
+        "pregunta": "Geometry Dash · ¿Quién compuso la pista de Jumper?",
+        "respuesta_correcta": "Waterflame",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "No se verificó un retrato de Waterflame.",
+    "id_revision": 115,
+    "id_revision_4": 19,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No pude obtener una fotografía comprobable del músico."
+  },
+  {
+    "nombre": "Waterflame",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash World",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash_world__waterflame.webp",
+    "ruta": "galeria/16/geometry_dash_world__waterflame.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-206",
+        "pregunta": "¿Quién compuso Space Pirates para Geometry Dash World?",
+        "respuesta_correcta": "Waterflame",
+        "entrega": "Geometry Dash World"
+      }
+    ],
+    "motivo": "No se verificó un retrato de Waterflame.",
+    "id_revision": 117,
+    "id_revision_4": 20,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No pude obtener una fotografía comprobable del músico."
+  },
+  {
+    "nombre": "Dave Johnston",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike (original)",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "counter_strike_original__dave_johnston.webp",
+    "ruta": "galeria/17/counter_strike_original__dave_johnston.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-131",
+        "pregunta": "¿Qué diseñador creó el Dust II original para Counter-Strike?",
+        "respuesta_correcta": "Dave Johnston",
+        "entrega": "Counter-Strike (original)"
+      }
+    ],
+    "motivo": "No se verificó un retrato de Dave Johnston.",
+    "id_revision": 119,
+    "id_revision_4": 21,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "La página personal de Dave Johnston presenta un avatar ilustrado, no un retrato fotográfico verificable."
+  },
+  {
+    "nombre": "Jaison Green (DigiChaos)",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike (original)",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "counter_strike_original__jaison_green_digichaos.webp",
+    "ruta": "galeria/17/counter_strike_original__jaison_green_digichaos.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-186",
+        "pregunta": "¿Qué alias utilizó Jaison Green al trabajar en las texturas del mapa Italy de Counter-Strike clásico?",
+        "respuesta_correcta": "DigiChaos",
+        "entrega": "Counter-Strike (original)"
+      }
+    ],
+    "motivo": "No se verificó un retrato de Jaison Green.",
+    "id_revision": 121,
+    "id_revision_4": 23,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No localicé un retrato verificable del creador."
+  },
+  {
+    "nombre": "Bossfight",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Historia y creadores",
+    "entrega": "Geometry Dash SubZero",
+    "categoria": "Persona real",
+    "nombre_archivo_esperado": "geometry_dash_subzero__bossfight.webp",
+    "ruta": "galeria/20/geometry_dash_subzero__bossfight.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-159",
+        "pregunta": "¿Qué artista compuso Nock Em para Geometry Dash SubZero?",
+        "respuesta_correcta": "Bossfight",
+        "entrega": "Geometry Dash SubZero"
+      }
+    ],
+    "motivo": "Se halló una portada musical publicada por su sello, pero no un retrato confirmado de Bossfight.",
+    "id_revision": 147,
+    "id_revision_4": 24,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No localicé una fotografía verificable del productor Bossfight.",
+    "referencia_contextual": {
+      "ruta": "referencias_contextuales/galeria/20/geometry_dash_subzero__bossfight.webp",
+      "ancho": 1000,
+      "alto": 1000,
+      "fuente": {
+        "source": "https://www.monstercat.com/release/MCS846",
+        "url": "https://www.monstercat.com/release/MCS846/cover",
+        "url_obtained": "https://www.monstercat.com/release/MCS846/cover",
+        "title": "Overdose - Monstercat (https://www.monstercat.com/release/MCS846)",
+        "file": "cover",
+        "method": "web_image_search",
+        "domain": "websearch"
+      }
+    }
+  },
+  {
+    "nombre": "Nintendo EPD",
+    "videojuego": "Nintendo EPD",
+    "tema_del_banco": "GOTY",
+    "entrega": "Estudios de videojuegos",
+    "categoria": "Logo",
+    "nombre_archivo_esperado": "estudios_de_videojuegos__nintendo_epd.webp",
+    "ruta": "galeria/21/estudios_de_videojuegos__nintendo_epd.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-343",
+        "pregunta": "GOTY · ¿Qué equipo desarrolló The Legend of Zelda: Breath of the Wild, ganador del GOTY en 2017?",
+        "respuesta_correcta": "Nintendo EPD",
+        "entrega": "Estudios de videojuegos"
+      }
+    ],
+    "motivo": "No se confirmó un logotipo independiente de Nintendo EPD.",
+    "id_revision": 172,
+    "id_revision_4": 25,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "No se verificó un logotipo propio de Nintendo EPD; el logotipo general de Nintendo no lo reemplaza."
+  },
+  {
+    "nombre": "Remontada en el marcador",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Elemento de juego",
+    "nombre_archivo_esperado": "rocket_league__remontada_en_el_marcador.webp",
+    "ruta": "galeria/04/rocket_league__remontada_en_el_marcador.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-515",
+        "pregunta": "Rocket League · ¿Cómo se llama ganar después de ir perdiendo en el marcador?",
+        "respuesta_correcta": "Remontada",
+        "entrega": "Rocket League"
+      }
+    ],
+    "motivo": "No se verificó una captura que muestre una remontada inequívocamente.",
+    "id_revision": 225,
+    "id_revision_4": 34,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Remontada en el marcador para Rocket League."
+  },
+  {
+    "nombre": "Pase",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Elemento de juego",
+    "nombre_archivo_esperado": "rocket_league__pase.webp",
+    "ruta": "galeria/04/rocket_league__pase.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-625",
+        "pregunta": "Rocket League · ¿Cómo se llama enviar la pelota a un compañero para que continúe la jugada?",
+        "respuesta_correcta": "Pase",
+        "entrega": "Rocket League"
+      }
+    ],
+    "motivo": "No se verificó visualmente el pase concreto; una captura genérica no es suficiente.",
+    "id_revision": 271,
+    "id_revision_4": 80,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Pase para Rocket League."
+  },
+  {
+    "nombre": "Jeremy Fitzgerald",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "FNAF 2",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "fnaf_2__jeremy_fitzgerald.webp",
+    "ruta": "galeria/07/fnaf_2__jeremy_fitzgerald.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-628",
+        "pregunta": "Five Nights at Freddy’s · FNAF 2 · ¿Quién es el guardia de las primeras seis noches?",
+        "respuesta_correcta": "Jeremy Fitzgerald",
+        "entrega": "FNAF 2"
+      }
+    ],
+    "motivo": "No se verificó un retrato de Jeremy Fitzgerald ni un documento que lo identifique claramente.",
+    "id_revision": 272,
+    "id_revision_4": 81,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Jeremy Fitzgerald para FNAF 2."
+  },
+  {
+    "nombre": "Fritz Smith",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "FNAF 2",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "fnaf_2__fritz_smith.webp",
+    "ruta": "galeria/07/fnaf_2__fritz_smith.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-650",
+        "pregunta": "Five Nights at Freddy’s · FNAF 2 · ¿Quién recibe el aviso de despido al terminar la noche personalizada?",
+        "respuesta_correcta": "Fritz Smith",
+        "entrega": "FNAF 2"
+      }
+    ],
+    "motivo": "No se encontró el aviso de despido de Fritz Smith; la pantalla de selección no lo identifica.",
+    "id_revision": 283,
+    "id_revision_4": 92,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Fritz Smith para FNAF 2."
+  },
+  {
+    "nombre": "Madd Dogg",
+    "videojuego": "Grand Theft Auto",
+    "tema_del_banco": "Grand Theft Auto",
+    "entrega": "San Andreas",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "san_andreas__madd_dogg.webp",
+    "ruta": "galeria/09/san_andreas__madd_dogg.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "0-718",
+        "pregunta": "Grand Theft Auto · San Andreas · ¿Quién recupera su mansión con ayuda de CJ?",
+        "respuesta_correcta": "Madd Dogg",
+        "entrega": "San Andreas"
+      }
+    ],
+    "motivo": "Solo se consiguió una ilustración de fan, no una captura o render canónico confirmado.",
+    "id_revision": 321,
+    "id_revision_4": 130,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Madd Dogg para San Andreas."
+  },
+  {
+    "nombre": "Dinero inicial",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike 2",
+    "categoria": "Equipamiento",
+    "nombre_archivo_esperado": "counter_strike_2__dinero_inicial.webp",
+    "ruta": "galeria/17/counter_strike_2__dinero_inicial.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-686",
+        "pregunta": "Counter-Strike · ¿Con cuántos dólares empieza cada jugador la primera ronda reglamentaria de competitivo en CS2?",
+        "respuesta_correcta": "800",
+        "entrega": "Counter-Strike 2"
+      }
+    ],
+    "motivo": "No se verificó una captura del saldo inicial concreto en competitivo.",
+    "id_revision": 449,
+    "id_revision_4": 258,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Dinero inicial para Counter-Strike 2."
+  },
+  {
+    "nombre": "Saldo máximo",
+    "videojuego": "Counter-Strike",
+    "tema_del_banco": "Counter-Strike",
+    "entrega": "Counter-Strike 2",
+    "categoria": "Equipamiento",
+    "nombre_archivo_esperado": "counter_strike_2__saldo_maximo.webp",
+    "ruta": "galeria/17/counter_strike_2__saldo_maximo.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "1-708",
+        "pregunta": "Counter-Strike · ¿Cuál es el saldo máximo en dólares del competitivo reglamentario de CS2?",
+        "respuesta_correcta": "16000",
+        "entrega": "Counter-Strike 2"
+      }
+    ],
+    "motivo": "No se verificó una captura del saldo máximo concreto en competitivo.",
+    "id_revision": 465,
+    "id_revision_4": 274,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Saldo máximo para Counter-Strike 2."
+  },
+  {
+    "nombre": "Tornado",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Elemento de juego",
+    "nombre_archivo_esperado": "rocket_league__tornado.webp",
+    "ruta": "galeria/04/rocket_league__tornado.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-589",
+        "pregunta": "Rocket League · ¿Qué poder de Rumble levanta autos cercanos en un remolino?",
+        "respuesta_correcta": "Tornado",
+        "entrega": "Rocket League"
+      }
+    ],
+    "motivo": "Solo se encontró una colección de iconos no oficial, no se confirmó el poder Tornado aislado.",
+    "id_revision": 562,
+    "id_revision_4": 371,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Tornado para Rocket League."
+  },
+  {
+    "nombre": "Imán",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Elemento de juego",
+    "nombre_archivo_esperado": "rocket_league__iman.webp",
+    "ruta": "galeria/04/rocket_league__iman.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-611",
+        "pregunta": "Rocket League · ¿Qué poder de Rumble atrae la pelota al auto mediante un campo magnético?",
+        "respuesta_correcta": "Imán",
+        "entrega": "Rocket League"
+      }
+    ],
+    "motivo": "Solo se encontró una colección de iconos no oficial, no se confirmó el poder Magnet aislado.",
+    "id_revision": 576,
+    "id_revision_4": 385,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Imán para Rocket League."
+  },
+  {
+    "nombre": "Garfio",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Elemento de juego",
+    "nombre_archivo_esperado": "rocket_league__garfio.webp",
+    "ruta": "galeria/04/rocket_league__garfio.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-633",
+        "pregunta": "Rocket League · ¿Qué poder de Rumble arrastra tu propio auto hacia el balón mediante un cable?",
+        "respuesta_correcta": "Garfio",
+        "entrega": "Rocket League"
+      }
+    ],
+    "motivo": "Solo se encontró una colección de iconos no oficial, no se confirmó el poder Grappling Hook aislado.",
+    "id_revision": 592,
+    "id_revision_4": 401,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Garfio para Rocket League."
+  },
+  {
+    "nombre": "Swapper",
+    "videojuego": "Rocket League",
+    "tema_del_banco": "Rocket League",
+    "entrega": "Rocket League",
+    "categoria": "Elemento de juego",
+    "nombre_archivo_esperado": "rocket_league__swapper.webp",
+    "ruta": "galeria/04/rocket_league__swapper.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-677",
+        "pregunta": "Rocket League · ¿Qué poder de Rumble en inglés intercambia las posiciones de dos jugadores?",
+        "respuesta_correcta": "Swapper",
+        "entrega": "Rocket League"
+      }
+    ],
+    "motivo": "Solo se encontró una colección de iconos no oficial, no se confirmó el poder Swapper aislado.",
+    "id_revision": 623,
+    "id_revision_4": 432,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Swapper para Rocket League."
+  },
+  {
+    "nombre": "DJ-Nate",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Artista",
+    "nombre_archivo_esperado": "geometry_dash__dj_nate.webp",
+    "ruta": "galeria/16/geometry_dash__dj_nate.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "2-733",
+        "pregunta": "Geometry Dash · ¿Quién compuso Electrodynamix?",
+        "respuesta_correcta": "DJ-Nate",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "Se encontró la portada publicada por DJ-Nate, pero no un retrato confirmado.",
+    "id_revision": 665,
+    "id_revision_4": 474,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de DJ-Nate para Geometry Dash.",
+    "referencia_contextual": {
+      "ruta": "referencias_contextuales/galeria/16/geometry_dash__dj_nate.webp",
+      "ancho": 700,
+      "alto": 700,
+      "fuente": {
+        "source": "https://dj-nate.bandcamp.com/track/geometry-bounce",
+        "url": "https://f4.bcbits.com/img/a1086721396_5.jpg",
+        "url_obtained": "https://f4.bcbits.com/img/a1086721396_5.jpg",
+        "title": "Geometry Bounce | dj-Nate (https://dj-nate.bandcamp.com/track/geometry-bounce)",
+        "file": "a1086721396_5.jpg",
+        "method": "web_image_search",
+        "domain": "websearch"
+      }
+    }
+  },
+  {
+    "nombre": "Cinnamon Bunny",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Comida",
+    "nombre_archivo_esperado": "undertale__cinnamon_bunny.webp",
+    "ruta": "galeria/12/undertale__cinnamon_bunny.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-579",
+        "pregunta": "Undertale · ¿Cuántos PS recupera el humano al consumir Cinnamon Bunny si le faltan suficientes PS?",
+        "respuesta_correcta": "22",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "No se confirmó un sprite oficial del Cinnamon Bunny; disponible como nombre de inventario/tienda.",
+    "id_revision": 744,
+    "id_revision_4": 553,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Cinnamon Bunny para Undertale."
+  },
+  {
+    "nombre": "Crab Apple",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Comida",
+    "nombre_archivo_esperado": "undertale__crab_apple.webp",
+    "ruta": "galeria/12/undertale__crab_apple.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-623",
+        "pregunta": "Undertale · ¿Cuántos PS recupera el humano al consumir Crab Apple si le faltan suficientes PS?",
+        "respuesta_correcta": "18",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "No se confirmó un sprite oficial del Crab Apple.",
+    "id_revision": 779,
+    "id_revision_4": 588,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Crab Apple para Undertale."
+  },
+  {
+    "nombre": "Llave de demonio",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Recurso",
+    "nombre_archivo_esperado": "geometry_dash__llave_de_demonio.webp",
+    "ruta": "galeria/16/geometry_dash__llave_de_demonio.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-627",
+        "pregunta": "Geometry Dash · ¿Cuántos orbes de maná obtenidos en niveles se necesitan para conseguir una llave de demonio en 2.1?",
+        "respuesta_correcta": "500",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "Se encontraron reproducciones de las llaves, no una captura o sprite oficial verificado.",
+    "id_revision": 783,
+    "id_revision_4": 592,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Llave de demonio para Geometry Dash."
+  },
+  {
+    "nombre": "Tape Girl",
+    "videojuego": "Five Nights at Freddy’s",
+    "tema_del_banco": "Five Nights at Freddy’s",
+    "entrega": "Help Wanted",
+    "categoria": "Personaje",
+    "nombre_archivo_esperado": "help_wanted__tape_girl.webp",
+    "ruta": "galeria/07/help_wanted__tape_girl.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-640",
+        "pregunta": "Five Nights at Freddy’s · Help Wanted · ¿Quién grabó los mensajes ocultos que advierten del conejo digital?",
+        "respuesta_correcta": "Tape Girl",
+        "entrega": "Help Wanted"
+      }
+    ],
+    "motivo": "Se encontró la grabadora asociada a los mensajes; no un retrato confirmado de Tape Girl.",
+    "id_revision": 794,
+    "id_revision_4": 603,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Tape Girl para Help Wanted.",
+    "referencia_contextual": {
+      "ruta": "referencias_contextuales/galeria/07/help_wanted__tape_girl.webp",
+      "ancho": 354,
+      "alto": 551,
+      "fuente": {
+        "source": "https://freddy-fazbears-pizza.fandom.com/wiki/Tape_Girl",
+        "url": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/d/d7/CassettePlayerVR.png/revision/latest?cb=20190620000816",
+        "url_obtained": "https://static.wikia.nocookie.net/freddy-fazbears-pizza/images/d/d7/CassettePlayerVR.png/revision/latest?cb=20190620000816",
+        "title": "Tape Girl",
+        "file": "CassettePlayerVR.png",
+        "method": "pageimage",
+        "domain": "freddy-fazbears-pizza.fandom.com"
+      }
+    }
+  },
+  {
+    "nombre": "Camarote del capitán",
+    "videojuego": "Subnautica",
+    "tema_del_banco": "Subnautica",
+    "entrega": "Subnautica",
+    "categoria": "Recurso",
+    "nombre_archivo_esperado": "subnautica__camarote_del_capitan.webp",
+    "ruta": "galeria/05/subnautica__camarote_del_capitan.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-660",
+        "pregunta": "Subnautica · ¿Cuál es el código del camarote del capitán del Aurora?",
+        "respuesta_correcta": "2679",
+        "entrega": "Subnautica"
+      }
+    ],
+    "motivo": "La imagen encontrada es del exterior de Aurora, no de su camarote.",
+    "id_revision": 813,
+    "id_revision_4": 622,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Camarote del capitán para Subnautica."
+  },
+  {
+    "nombre": "Junk Food",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Comida",
+    "nombre_archivo_esperado": "undertale__junk_food.webp",
+    "ruta": "galeria/12/undertale__junk_food.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-667",
+        "pregunta": "Undertale · ¿Cuántos PS recupera el humano al consumir Junk Food si le faltan suficientes PS?",
+        "respuesta_correcta": "17",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "No se confirmó un sprite oficial de Junk Food.",
+    "id_revision": 819,
+    "id_revision_4": 628,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Junk Food para Undertale."
+  },
+  {
+    "nombre": "Octocube",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Código",
+    "nombre_archivo_esperado": "geometry_dash__octocube.webp",
+    "ruta": "galeria/16/geometry_dash__octocube.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-671",
+        "pregunta": "Geometry Dash · ¿Cuál es el código de Vault of Secrets que une octo y cubo en inglés?",
+        "respuesta_correcta": "Octocube",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "No se confirmó una captura que muestre el código Octocube introducido o su recompensa inequívocamente.",
+    "id_revision": 823,
+    "id_revision_4": 632,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Octocube para Geometry Dash."
+  },
+  {
+    "nombre": "Brain Power",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Código",
+    "nombre_archivo_esperado": "geometry_dash__brain_power.webp",
+    "ruta": "galeria/16/geometry_dash__brain_power.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-693",
+        "pregunta": "Geometry Dash · ¿Cuál es el código de Vault of Secrets que significa poder cerebral en inglés?",
+        "respuesta_correcta": "Brain Power",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "No se confirmó una captura específica del código Brain Power, solo de la bóveda.",
+    "id_revision": 841,
+    "id_revision_4": 650,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Brain Power para Geometry Dash.",
+    "referencia_contextual": {
+      "ruta": "referencias_contextuales/galeria/16/geometry_dash__brain_power.webp",
+      "ancho": 1200,
+      "alto": 675,
+      "fuente": {
+        "source": "https://geometrydash.wiki.gg/wiki/Vault_of_Secrets",
+        "url": "https://geometrydash.wiki.gg/images/VaultOfSecrets.png?98d33f",
+        "title": "Vault of Secrets",
+        "file": "File:VaultOfSecrets.png",
+        "method": "named_file",
+        "domain": "geometrydash.wiki.gg"
+      }
+    }
+  },
+  {
+    "nombre": "Steak in the Shape of Mettaton",
+    "videojuego": "Undertale",
+    "tema_del_banco": "Undertale",
+    "entrega": "Undertale",
+    "categoria": "Comida",
+    "nombre_archivo_esperado": "undertale__steak_in_the_shape_of_mettaton.webp",
+    "ruta": "galeria/12/undertale__steak_in_the_shape_of_mettaton.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-711",
+        "pregunta": "Undertale · ¿Cuántos PS recupera el humano al consumir Steak in the Shape of Mettaton si le faltan suficientes PS?",
+        "respuesta_correcta": "60",
+        "entrega": "Undertale"
+      }
+    ],
+    "motivo": "No se confirmó un sprite oficial del filete con forma de Mettaton.",
+    "id_revision": 854,
+    "id_revision_4": 663,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Steak in the Shape of Mettaton para Undertale."
+  },
+  {
+    "nombre": "Cod3breaker",
+    "videojuego": "Geometry Dash",
+    "tema_del_banco": "Geometry Dash",
+    "entrega": "Geometry Dash",
+    "categoria": "Código",
+    "nombre_archivo_esperado": "geometry_dash__cod3breaker.webp",
+    "ruta": "galeria/16/geometry_dash__cod3breaker.webp",
+    "estado": "archivo_faltante",
+    "preguntas_asociadas": [
+      {
+        "id": "3-737",
+        "pregunta": "Geometry Dash · ¿Cuál es el código de Vault of Secrets que inicia el acertijo de diferencias numéricas?",
+        "respuesta_correcta": "Cod3breaker",
+        "entrega": "Geometry Dash"
+      }
+    ],
+    "motivo": "No se confirmó una captura específica del acertijo Cod3breaker, solo de la bóveda.",
+    "id_revision": 875,
+    "id_revision_4": 684,
+    "estado_original": "archivo_faltante",
+    "motivo_original": "Falta una imagen específica de Cod3breaker para Geometry Dash.",
+    "referencia_contextual": {
+      "ruta": "referencias_contextuales/galeria/16/geometry_dash__cod3breaker.webp",
+      "ancho": 1200,
+      "alto": 675,
+      "fuente": {
+        "source": "https://geometrydash.wiki.gg/wiki/Vault_of_Secrets",
+        "url": "https://geometrydash.wiki.gg/images/VaultOfSecrets.png?98d33f",
+        "title": "Vault of Secrets",
+        "file": "File:VaultOfSecrets.png",
+        "method": "named_file",
+        "domain": "geometrydash.wiki.gg"
+      }
+    }
+  }
+]

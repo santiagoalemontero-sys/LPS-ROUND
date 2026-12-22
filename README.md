@@ -12,7 +12,15 @@ El servidor decide el turno, las cartas, las ayudas, los tiempos y los puntajes.
 
 - **Quién es Quién.** Cada participante ve su identidad y tiene tres intentos para adivinar la del rival. Las identidades se revelan al finalizar.
 - **Aproximación.** Ambos responden en 20 segundos. El empate y la falta de respuestas generan otra pregunta del mismo tema. Si solo responde uno, gana.
-- **Último en Pie.** Cada turno dura 25 segundos. El servidor consulta el repertorio bilingüe de `servidor/categorias.txt`. Cada línea comienza con la consigna exacta. Separá conceptos con `|` y equivalencias con `/`. Una respuesta fuera del repertorio puede rechazarse aunque sea válida. El reloj sigue corriendo si hay un error o una repetición.
+- **Último en Pie.** Cada turno dura 25 segundos. Se muestran las respuestas usadas, el total registrado y las restantes. Si falta una respuesta, usá «Proponer al rival». Solo el rival puede aceptarla. El reloj sigue mientras decide. Los aportes valen para ese duelo. Al agotar la lista se declara empate.
+- Las 110 listas de `servidor/categorias.txt` separan conceptos con `|` y equivalencias con `/`, salvo el nombre KAY/O. Ejecutá `node scripts/totales.cjs` tras editar las listas para actualizar los totales del modo oral. Las categorías abiertas pueden tener omisiones.
+
+#### Referencias del repertorio
+
+- [Agentes de Riot](https://playvalorant.com/en-us/agents/), [habilidades de VALORANT](https://valorant-api.com/v1/agents?isPlayableCharacter=true) y [mapas](https://valorant-api.com/v1/maps).
+- Data Dragon 16.24.1 para [campeones](https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/champion.json) y [objetos](https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/item.json).
+- [Minecraft Java 1.21.11](https://github.com/PrismarineJS/minecraft-data/tree/master/data/pc/1.21.11), [leyendas de Brawlhalla](https://www.brawlhalla.com/legends) y [objetos y cartas de Isaac](https://tboi.com/).
+- [Índice de PCSX2](https://github.com/PCSX2/pcsx2/blob/master/bin/resources/GameIndex.yaml), [vehículos de GTA V](https://github.com/DurtyFree/gta-v-data-dumps/blob/master/vehicles.json) y [Demonlist](https://pointercrate.com/demonlist/). Son selecciones de estos repertorios, sin actualización automática.
 - **Mentiroso.** Requiere dos rivales y un árbitro conectado. El atacante elige el tema y puede publicar la consigna. Solo el árbitro decide el ganador. Si se desconecta, otra persona disponible lo reemplaza. Sin reemplazo durante 30 segundos el duelo termina sin puntos.
 
 Si se corta la conexión, mantené abierta la misma pestaña o recargala. El token privado queda en el almacenamiento de sesión y nunca se agrega al enlace. El anfitrión conserva el puesto durante 30 segundos de desconexión. Los relojes continúan. Después del margen de reconexión se saltean los turnos ausentes y se cierran los duelos sin reloj interrumpidos. Una revancha en la misma sala conserva la prioridad del contenido inédito.
@@ -35,22 +43,34 @@ Cada jugador aporta 15 minutos. Con 2, 3, 4, 5 o 6 jugadores, el reloj comienza 
 
 Al llegar a cero se descarta la jugada pendiente. Si hay empate en el primer puesto, tanto por tiempo como por cierre manual, el líder con más preguntas individuales acertadas elige la modalidad y el juego. Las victorias en duelos quedan fuera de ese recuento. Si también empatan en aciertos, se sortea el orden entre ellos. Con tres o más líderes se juega por eliminación, en orden decreciente de aciertos. El ganador de cada duelo continúa frente al siguiente. Los empates orales obligan a elegir de nuevo. Mentiroso sigue disponible aunque se agoten las demás modalidades. Los desempates finales no alteran el puntaje ni las estadísticas.
 
+## Todos contra todos
+
+Cada pregunta del dado y cada ataque resuelto cuentan como un turno, incluso si el duelo termina empatado. El resultado del dado avanza solo a los cinco segundos. Los ataques conservan el avance manual.
+
+| Jugadores | 2 | 3 | 4 | 5 | 6 |
+|---|---:|---:|---:|---:|---:|
+| Turnos por evento | 20 | 24 | 32 | 30 | 30 |
+
+La ruleta elige entre Bomb Party, 10 Pistas e Impostor (desde cuatro jugadores). El universo sorteado se mantiene durante tres partidas. Bomb Party usa un diccionario sin universo. El reloj de sala corre a media velocidad durante el evento y la partida termina si llega a cero. Los relojes propios de los desafíos avanzan en tiempo real. Después de cada partida todos deben confirmar, incluidos los eliminados. Tras la tercera se retoma el dado.
+
+[Ver reglas, cobertura y pruebas](INFORME-TODOS.md)
+
 ## Dado normal
 
 Tenés 20 segundos para confirmar cada respuesta desde que aparece la pregunta. La pausa detiene ambos relojes. Los comodines y las recargas no reinician el plazo. Si se acaba, se registra un error con cero puntos y se muestra la respuesta correcta. El límite no afecta a los ataques ni a los desempates.
 
 Al cerrar una pregunta se comparan la respuesta enviada y la correcta. Las respuestas escritas admiten alias como Alphis para Alphys y una errata en nombres del repertorio de al menos seis letras cuando la coincidencia es única. Se mantienen exactas las opciones y las cifras. En Quién es Quién, al final cada participante ve sus propios intentos junto a la identidad rival.
 
-El banco tiene 3000 preguntas, 750 por dificultad. El dado sortea entre los niveles que tienen contenido inédito. Primero aparecen los temas nunca jugados y después las demás preguntas nuevas. Una vez agotadas, continúa la rotación sin límite de turnos. Las ampliaciones se incorporan a las partidas en curso.
+El banco tiene 3200 preguntas, 800 por dificultad. La ronda 19 agrega 100 preguntas repartidas entre los once temas prioritarios. El dado sortea entre los niveles que tienen contenido inédito. Primero aparecen los temas nunca jugados y después las demás preguntas nuevas. Una vez agotadas, continúa la rotación sin límite de turnos. Las ampliaciones se incorporan a las partidas en curso.
 
 El navegador conserva el historial entre partidas mientras el almacenamiento local esté habilitado y no se borren los datos. En cada modalidad de duelo se ofrecen primero juegos que nadie eligió antes y luego los que tienen variantes sin estrenar. Al elegir un juego se priorizan sus variantes inéditas. Mentiroso recuerda los juegos elegidos y permite repetirlos.
 
 | Dificultad | Premio base | Pista | 50/50 | Opción múltiple | Escritas |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Fácil | 1 | 1 | 1 | 546 | 204 |
-| Normal | 3 | 2 | 2 | 515 | 235 |
-| Difícil | 5 | 4 | 3 | 451 | 299 |
-| Imposible | 10 | 8 | 7 | 364 | 386 |
+| Fácil | 1 | 561 | 239 | 546 | 204 |
+| Normal | 3 | 528 | 272 | 515 | 235 |
+| Difícil | 5 | 465 | 335 | 451 | 299 |
+| Imposible | 10 | 379 | 421 | 364 | 386 |
 
 Después de leer la pregunta podés gastar un multiplicador y una ayuda. Tenés siete dobles, siete triples y diez ayudas. En opción múltiple podés elegir entre una pista y descartar dos respuestas incorrectas con el 50/50. En las escritas solo hay pista. Ambas ayudas bloquean el uso de cualquiera de las dos en tu próxima pregunta individual. Los turnos ajenos y los duelos no afectan ese bloqueo.
 
@@ -72,7 +92,7 @@ Quien gana suma 5 o 10 puntos según el dado y quien pierde resta 15. En caso de
 
 - En Mentiroso se tira automáticamente el dado de ataque. Elegí el juego y escribí la consigna en el centro, encima de los tres botones de resultado. Es opcional, editable y se guarda con el duelo en curso. No hay reloj de respuesta ni límite de usos. En el desempate final se omite la tirada porque no se disputan puntos.
 - En Aproximación gana el número más cercano. Se usan selectores de cifras en los ataques.
-- En Último en Pie se juega en voz alta. El reloj opcional se reinicia al pasar el turno.
+- En Último en Pie se juega en voz alta. Pasar turno cuenta un acierto y reinicia el reloj. Al alcanzar el total registrado se empata.
 - En Quién es Quién se muestra solo el juego o anime, sin pistas sobre el grupo de personajes. En el modo local mantené pulsado para revelar tu identidad. En algunas temáticas se adivinan autos, mapas o niveles. Si querés usar retratos propios, cargalos antes de empezar con el nombre que figura en `especiales.js` o `variantes.js`, por ejemplo `Lamar Davis.png`. Los archivos quedan en la pestaña hasta recargar. Sin archivo se usa una insignia con el nombre.
 
 El navegador guarda la partida y una copia de respaldo. Las partidas anteriores con dados conservan sus resultados y reciben las preguntas nuevas. El registro de variantes comienza con esta actualización e incluye el duelo abierto si lo hubiera. Si había un ataque pendiente, se devuelve el anticipo al continuar. Los recursos del ZIP se usan sin conexión desde `galeria/`. Las carpetas numeradas y `catalogo.js` mantienen separados los juegos. Las preguntas usan fondos difuminados que no dependen de la respuesta. Los retratos y objetos se revelan al acertar, fallar o vencer el tiempo. «En la pregunta» identifica al sujeto del enunciado cuando la respuesta es otro dato. Los retratos importados manualmente tienen prioridad en Quién es Quién. Los fondos anteriores de `fotos/` y `arte/` sirven de respaldo.

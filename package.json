@@ -3,7 +3,7 @@
   "type": "commonjs",
   "engines": {"node": ">=22 <25"},
   "scripts": {
-    "test": "node pruebas.js && node --test pruebas-online.cjs",
+    "test": "node pruebas.js && node --test pruebas-online.cjs pruebas-todos.cjs",
     "build": "node scripts/publicar.cjs",
     "start": "node servidor/index.cjs"
   },

@@ -50,6 +50,14 @@ function elegirNumero(){
  cifras.map((titulo,i)=>'<select aria-label="'+titulo+'" autocomplete="off">'+(i===4?'<option value="" selected disabled>–</option>':'')+opciones+'</select>').join('')+
  '<p><button class="primario" disabled>Confirmar</button></p></form>'
 }
+function pasarRespuestaOral(){
+ if(g.fase!=='serie')return
+ const u=g.du
+ u.usados.push(u.usados.length)
+ if(u.usados.length>=totalesPie[carta().q])return decidir(null)
+ u.k=1-u.k
+ g.ms=15000
+}
 function vistaDuelo(){
  const u=g.du,c=carta(),k=u.k,id=u.ids[k],vs=versus(u.ids,g.ps,id)
  const turno='<h2>'+nombre(id)+'</h2>'
@@ -57,7 +65,7 @@ function vistaDuelo(){
  case 'igual':return vs+'<h2>Empate</h2>'+u.prev+boton('Desempatar',"g.fase='numero'")
  case 'numero':return vs+'<small>'+(u.final?'Desempate por la victoria':num)+'</small>'+turno+'<small>'+temaNumerico(u.q)+'</small><h3>'+u.q+'</h3>'+(c?.d>=2?elegirNumero():'<p>Entero positivo o cero. Los demás deben mirar hacia otro lado.</p>'+campo('number'))
  case 'listos':return vs+'<h2>'+c.q+'</h2><p>Empieza '+nombre(id)+'. Jueguen en voz alta, sin repetir.</p>'+boton('Iniciar reloj de 15 s',"g.ms=15000;g.fase='serie'")
- case 'serie':return vs+'<h2>'+c.q+'</h2>'+turno+'<progress max="15000" value="'+g.ms+'"></progress> <b id="tiempo">'+Math.ceil(g.ms/1000)+' s</b><p>'+boton('Pasar turno','g.du.k=1-g.du.k;g.ms=15000')+boton('Reiniciar reloj','g.ms=15000')+'</p>'
+ case 'serie':return vs+'<h2>'+c.q+'</h2>'+turno+'<progress max="15000" value="'+g.ms+'"></progress> <b id="tiempo">'+Math.ceil(g.ms/1000)+' s</b><p>'+boton('Pasar turno','pasarRespuestaOral()')+boton('Reiniciar reloj','g.ms=15000')+'</p><p>'+u.usados.length+' de '+totalesPie[c.q]+' respuestas registradas · Restantes: '+(totalesPie[c.q]-u.usados.length)+'</p>'
  case 'privado':return identidades(c,u)
  }
 }

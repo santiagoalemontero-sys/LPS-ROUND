@@ -12,7 +12,7 @@ for (const [, archivo] of leer('index.html').matchAll(/<script src="([\w.-]+\.js
 module.exports = vm.runInContext(`({
   usar(partida) { g = partida },
   crear(nombres) { nueva(nombres); return g },
-  carta, tirar, pasar, finalizar, resolver, resolverFinal, rondaFinal, consumir, disponible, premio,
+  Todos, carta, tirar, pasar, finalizar, resolver, resolverFinal, rondaFinal, consumir, disponible, premio,
   prepararAtaque, seleccionarRival, cancelarAtaque, elegirModo, tirarAtaque, elegirTema,
   juegosDe, mezcla, nivelesDisponibles, puntos, niveles, modos, variantes, temas, norm, acepta, evaluarRespuesta, coincideNombre, perfilValido,
   total: banco.length, fondos: galeriaLPS.fondos,

@@ -238,6 +238,12 @@ function probar(){
   ventana('Pausa');const quedan=g.ms;reloj();ok(g.ms===quedan,'pausa');cerrar()
   continuar();pintar();ok(modal.open&&g.ms===quedan,'recarga en pausa');cerrar()
   g.ms=0;reloj();ok(g.fase==='serie','sin fallo automático')
+  const limitePie=totalesPie[carta().q]
+  for(let i=0;i<limitePie;i++){
+   ok(g.fase==='serie'&&g.du.usados.length===i,'contador oral')
+   pasarRespuestaOral()
+  }
+  ok(g.fase==='resultado'&&g.ps.every(p=>p.score===0),'empate oral al agotar la lista')
   reset();atacar(1);dibujar()
  const [a,b]=document.querySelectorAll('.mantener')
  ok(a&&b&&!$('.panel select')&&$('.centro').textContent.includes(carta().tema),'dos tarjetas y tema')

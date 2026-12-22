@@ -18,7 +18,7 @@ test('la ronda 17 se juega también en las salas y no renumera las anteriores',(
   }
 })
 const esperar=async f=>{
-  for(let i=0;i<300;i++){
+  for(let i=0;i<800;i++){
     if(f())return
     await new Promise(r=>setTimeout(r,10))
   }
@@ -73,7 +73,7 @@ test('cuatro dispositivos, privacidad, turnos y cuatro duelos',{timeout:30000},a
   await jugar(0,'responder',c.respuestas[0])
   await esperar(()=>estados.every(s=>s.jugadores[0].score===c.p*2))
   assert(estados.every(s=>s.resultado.enviada===c.respuestas[0]&&s.resultado.correcta===c.respuestas[0]))
-  await jugar(0,'pasar')
+  await esperar(()=>estados.every(s=>s.fase==='mesa'&&s.turno===1))
   async function duelo(i,j,modo){
     await jugar(i,'ataque')
     await jugar(i,'rival',j)
@@ -155,7 +155,8 @@ test('desempates, reloj, aislamiento y límites de intentos',()=>{
   sala.reloj(g.vencePregunta)
   assert.equal(g.fase,'resultado')
   assert.equal(g.ps[0].score,0)
-  jugar(0,'pasar')
+  assert.throws(()=>jugar(0,'pasar'))
+  sala.reloj(g.auto)
   jugar(1,'ataque');jugar(1,'rival',0)
   assert.throws(()=>jugar(1,'modo',3))
   jugar(1,'modo',1);jugar(1,'dado');jugar(1,'tema',0)
@@ -240,6 +241,54 @@ test('recuperar una sala tras reinicio requiere la clave estable, la sesión y u
   assert.equal(s.jugadores[1].conectado,false)
   assert.equal(s.finSala,sala.g.vence)
   assert((await siguiente)[0].copia)
-  assert((await c.timeout(3000).emitWithAck('accion',{tipo:'pasar',seq:s.seq,epoca:s.epoca})).ok)
+  assert(!(await c.timeout(3000).emitWithAck('accion',{tipo:'pasar',seq:s.seq,epoca:s.epoca})).ok)
+  await esperar(()=>app.salas.get(sala.codigo).g.t===1)
   assert.equal(app.salas.get(sala.codigo).g.t,1)
+})
+test('Último en pie reconoce cada nombre contado y agrupa alias',()=>{
+  const {totalRespuestas}=require('./servidor/respuestas.cjs')
+  const offline=require('node:vm').runInNewContext(require('node:fs').readFileSync(__dirname+'/totales.js','utf8')+'\ntotalesPie')
+  const agentes='Agentes de VALORANT'
+  assert.equal(totalRespuestas(agentes),30)
+  assert.equal(totalRespuestas('Campeones de LoL'),173)
+  for(const x of ['Miks','Hush','KAY/O'])assert.equal(respuesta(agentes,x),x)
+  assert.equal(respuesta(agentes,'Mush'),undefined)
+  assert.equal(respuesta(agentes,'kayo'),'KAY/O')
+  for(const [q,mapa] of categorias){
+    const nombres=new Set(mapa.values())
+    assert.equal(offline[q],nombres.size,'Regenerá totales.js para '+q)
+    assert.equal(totalRespuestas(q),nombres.size)
+    for(const n of nombres){
+      assert(n.length<=100&&n.trim(),q+' '+n)
+      assert.equal(respuesta(q,n),n,q+' '+n)
+    }
+  }
+})
+test('el rival puede aceptar una omisión y agotar la lista empata sin cambiar puntos',()=>{
+  const sala=new Sala('EMPATE')
+  const js=[0,1].map(i=>sala.unir({},perfil(i)))
+  sala.iniciar()
+  const jugar=(i,tipo,valor)=>sala.accion(js[i],{tipo,valor,seq:js[i].seq,epoca:sala.epoca})
+  jugar(0,'ataque')
+  jugar(0,'rival',1)
+  jugar(0,'modo',2)
+  jugar(0,'dado')
+  jugar(0,'tema',0)
+  const q=m.carta().q, nombres=[...new Set(categorias.get(q).values())]
+  assert.equal(sala.vista(js[0]).totalRespuestas,nombres.length)
+  const puntos=sala.g.ps.map(p=>p.score)
+  jugar(0,'proponer','Respuesta externa')
+  const id=sala.g.du.propuesta.id
+  assert.throws(()=>jugar(0,'aceptarExtra',id))
+  jugar(1,'aceptarExtra',id)
+  assert.equal(sala.vista(js[1]).totalRespuestas,nombres.length+1)
+  assert.throws(()=>jugar(1,'proponer','respuesta externa'))
+  for(const [i,n] of nombres.entries()){
+    assert.equal(sala.g.fase,'serie')
+    jugar((i+1)%2,'palabra',n)
+  }
+  assert.equal(sala.g.fase,'resultado')
+  assert.equal(sala.resultado.ganador,null)
+  assert(sala.resultado.agotadas)
+  assert.deepEqual(sala.g.ps.map(p=>p.score),puntos)
 })

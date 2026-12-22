@@ -2,7 +2,7 @@
  if(!['pregunta','numero','tablero','serie','privado','listos','mentiroso'].includes(g.fase))return
  limpiarRelojPregunta()
  const c=carta(),p=actual(),w=g.ps[win],r=g.du?.ids[1]
- if(g.fase==='pregunta')p.descansaAyuda=!!g.ayuda
+ if(g.fase==='pregunta'){p.descansaAyuda=!!g.ayuda;g.auto=Date.now()+5000}
  const empate=win===null&&[pie,quien,mentiroso].includes(c.tipo)
  if(empate){
   for(const id of g.du.ids)g.ps[id].empates=(g.ps[id].empates||0)+1

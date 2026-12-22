@@ -6,7 +6,7 @@ const assert = require('node:assert/strict')
 process.chdir(path.resolve(__dirname, '..'))
 
 const leer = archivo => fs.readFileSync(archivo, 'utf8')
-const archivos = new Set(['index.html','online.html'])
+const archivos = new Set(['index.html','online.html','diccionario-LICENSE.txt'])
 for (const [, ruta] of (leer('index.html')+leer('online.html')).matchAll(/(?:src|href)="([^"]+)"/g)) {
   if (ruta === '/socket.io/socket.io.js' || ruta === 'index.html') continue
   assert(/^[\w.-]+\.(js|css)$/.test(ruta), 'Referencia inesperada en index.html: ' + ruta)
