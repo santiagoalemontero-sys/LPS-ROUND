@@ -984,7 +984,7 @@ bancoTodos[2]={
    "alias": [
     "Wither Skeleton"
    ],
-   "imagen": null,
+   "imagen": "galeria/15/todos_u2-47.webp",
    "pistas": [
     "Es una criatura del juego.",
     "Su nombre tiene 3 partes separadas por espacios.",

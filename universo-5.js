@@ -185,7 +185,7 @@ bancoTodos[5]={
    "categoria": "Personaje",
    "nombre": "Hermes",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/01/god_of_war_iii__hermes.webp",
    "pistas": [
     "Su historia se relaciona con Kratos.",
     "Se escribe sin espacios.",
@@ -434,7 +434,7 @@ bancoTodos[5]={
     "Lakhesis",
     "Lachesis"
    ],
-   "imagen": null,
+   "imagen": "galeria/01/todos_u5-21.webp",
    "pistas": [
     "Tiene vínculos con el protagonista.",
     "Se escribe sin espacios.",
@@ -495,7 +495,7 @@ bancoTodos[5]={
    "categoria": "Personaje",
    "nombre": "Pandora",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/01/todos_u5-24.webp",
    "pistas": [
     "Tiene vínculos con el protagonista.",
     "Se escribe sin espacios.",
@@ -816,7 +816,7 @@ bancoTodos[5]={
    "categoria": "Personaje",
    "nombre": "Freyr",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/01/todos_u5-40.webp",
    "pistas": [
     "Su camino se cruza con el del espartano.",
     "Se escribe sin espacios.",
@@ -938,7 +938,7 @@ bancoTodos[5]={
    "alias": [
     "Durlín"
    ],
-   "imagen": null,
+   "imagen": "galeria/01/todos_u5-46.webp",
    "pistas": [
     "Su camino se cruza con el del espartano.",
     "Se escribe sin espacios.",
@@ -959,7 +959,7 @@ bancoTodos[5]={
    "alias": [
     "Surt"
    ],
-   "imagen": null,
+   "imagen": "galeria/01/todos_u5-47.webp",
    "pistas": [
     "Su camino se cruza con el del espartano.",
     "Se escribe sin espacios.",
@@ -980,7 +980,7 @@ bancoTodos[5]={
    "alias": [
     "Gna"
    ],
-   "imagen": null,
+   "imagen": "galeria/01/god_of_war_ragnarok__gna.webp",
    "pistas": [
     "Su camino se cruza con el del espartano.",
     "Se escribe sin espacios.",
@@ -999,7 +999,7 @@ bancoTodos[5]={
    "categoria": "Personaje",
    "nombre": "Birgir",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/01/todos_u5-49.webp",
    "pistas": [
     "Su camino se cruza con el del espartano.",
     "Se escribe sin espacios.",
@@ -1020,7 +1020,7 @@ bancoTodos[5]={
    "alias": [
     "Hildisvini"
    ],
-   "imagen": null,
+   "imagen": "galeria/01/god_of_war_ragnarok__hildisvini.webp",
    "pistas": [
     "Su camino se cruza con el del espartano.",
     "Se escribe sin espacios.",

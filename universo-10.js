@@ -291,7 +291,7 @@ bancoTodos[10]={
     "Kurenai",
     "Yuhi Kurenai"
    ],
-   "imagen": null,
+   "imagen": "galeria/14/todos_u10-13.webp",
    "pistas": [
     "Pertenece al mundo ninja.",
     "Su nombre tiene 2 partes separadas por espacios.",

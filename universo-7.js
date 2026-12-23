@@ -866,7 +866,7 @@ bancoTodos[7]={
    "categoria": "Personaje",
    "nombre": "Glamrock Chica",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/07/todos_u7-44.webp",
    "pistas": [
     "Forma parte de la saga.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -887,7 +887,7 @@ bancoTodos[7]={
    "alias": [
     "Sol"
    ],
-   "imagen": null,
+   "imagen": "galeria/07/todos_u7-45.webp",
    "pistas": [
     "Forma parte de la saga.",
     "Se escribe sin espacios.",
@@ -946,7 +946,7 @@ bancoTodos[7]={
    "categoria": "Personaje",
    "nombre": "Vanessa",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/07/todos_u7-48.webp",
    "pistas": [
     "Forma parte de la saga.",
     "Se escribe sin espacios.",
@@ -965,7 +965,7 @@ bancoTodos[7]={
    "categoria": "Personaje",
    "nombre": "Vanny",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/07/todos_u7-49.webp",
    "pistas": [
     "Forma parte de la saga.",
     "Se escribe sin espacios.",
@@ -984,7 +984,7 @@ bancoTodos[7]={
    "categoria": "Personaje",
    "nombre": "DJ Music Man",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/07/todos_u7-50.webp",
    "pistas": [
     "Forma parte de la saga.",
     "Su nombre tiene 3 partes separadas por espacios.",

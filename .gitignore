@@ -50,3 +50,6 @@ secrets*
 *token.json
 *.sqlite*
 *.db
+
+# Complemento local sin licencia de redistribución acreditada
+/galeria/*/todos_u*-*.webp

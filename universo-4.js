@@ -6,7 +6,7 @@ bancoTodos[4]={
    "categoria": "Mapa",
    "nombre": "Dust",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-0.webp",
    "pistas": [
     "Forma parte de la saga táctica.",
     "Se escribe sin espacios.",
@@ -112,7 +112,7 @@ bancoTodos[4]={
    "alias": [
     "de_train"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-5.webp",
    "pistas": [
     "Forma parte de la saga táctica.",
     "Se escribe sin espacios.",
@@ -197,7 +197,7 @@ bancoTodos[4]={
     "Cbble",
     "de_cbble"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-9.webp",
    "pistas": [
     "Forma parte de la saga táctica.",
     "Se escribe sin espacios.",
@@ -260,7 +260,7 @@ bancoTodos[4]={
    "alias": [
     "de_aztec"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-12.webp",
    "pistas": [
     "Forma parte de la saga táctica.",
     "Se escribe sin espacios.",
@@ -281,7 +281,7 @@ bancoTodos[4]={
    "alias": [
     "de_canals"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-13.webp",
    "pistas": [
     "Forma parte de la saga táctica.",
     "Se escribe sin espacios.",
@@ -302,7 +302,7 @@ bancoTodos[4]={
    "alias": [
     "de_tuscan"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-14.webp",
    "pistas": [
     "Forma parte de la saga táctica.",
     "Se escribe sin espacios.",
@@ -365,7 +365,7 @@ bancoTodos[4]={
    "alias": [
     "cs_assault"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-17.webp",
    "pistas": [
     "Forma parte de la saga táctica.",
     "Se escribe sin espacios.",
@@ -386,7 +386,7 @@ bancoTodos[4]={
    "alias": [
     "cs_militia"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-18.webp",
    "pistas": [
     "Forma parte de la saga táctica.",
     "Se escribe sin espacios.",
@@ -407,7 +407,7 @@ bancoTodos[4]={
    "alias": [
     "cs_agency"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-19.webp",
    "pistas": [
     "Forma parte de la saga táctica.",
     "Se escribe sin espacios.",
@@ -428,7 +428,7 @@ bancoTodos[4]={
    "alias": [
     "Oleksandr Kostyliev"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-20.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -449,7 +449,7 @@ bancoTodos[4]={
    "alias": [
     "Mathieu Herbaut"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-21.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -470,7 +470,7 @@ bancoTodos[4]={
    "alias": [
     "Nikola Kovač"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-22.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -491,7 +491,7 @@ bancoTodos[4]={
    "alias": [
     "Ilya Osipov"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-23.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -512,7 +512,7 @@ bancoTodos[4]={
    "alias": [
     "Danil Kryshkovets"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-24.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -533,7 +533,7 @@ bancoTodos[4]={
    "alias": [
     "Nicolai Reedtz"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-25.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -554,7 +554,7 @@ bancoTodos[4]={
    "alias": [
     "Dmitry Sokolov"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-26.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -575,7 +575,7 @@ bancoTodos[4]={
    "alias": [
     "Gabriel Toledo"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-27.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -596,7 +596,7 @@ bancoTodos[4]={
    "alias": [
     "Marcelo David"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-28.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -617,7 +617,7 @@ bancoTodos[4]={
    "alias": [
     "Kenny Schrub"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-29.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -659,7 +659,7 @@ bancoTodos[4]={
    "alias": [
     "Jacky Yip"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-31.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -680,7 +680,7 @@ bancoTodos[4]={
    "alias": [
     "Tyler Latham"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-32.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -701,7 +701,7 @@ bancoTodos[4]={
    "alias": [
     "Timothy Ta"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-33.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -722,7 +722,7 @@ bancoTodos[4]={
    "alias": [
     "Will Wierzba"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-34.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -743,7 +743,7 @@ bancoTodos[4]={
    "alias": [
     "Finn Andersen"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-35.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -764,7 +764,7 @@ bancoTodos[4]={
    "alias": [
     "Håvard Nygaard"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-36.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -785,7 +785,7 @@ bancoTodos[4]={
    "alias": [
     "Helvijs Saukants"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-37.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -806,7 +806,7 @@ bancoTodos[4]={
    "alias": [
     "Robin Kool"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-38.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -827,7 +827,7 @@ bancoTodos[4]={
    "alias": [
     "Russel Van Dulken"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-39.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -848,7 +848,7 @@ bancoTodos[4]={
    "alias": [
     "Olof Kajbjer"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-40.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -869,7 +869,7 @@ bancoTodos[4]={
    "alias": [
     "Christopher Alesund"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-41.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -890,7 +890,7 @@ bancoTodos[4]={
    "alias": [
     "Patrik Lindberg"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-42.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -911,7 +911,7 @@ bancoTodos[4]={
    "alias": [
     "Jesper Wecksell"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-43.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -932,7 +932,7 @@ bancoTodos[4]={
    "alias": [
     "Robin Rönnquist"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-44.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -953,7 +953,7 @@ bancoTodos[4]={
    "alias": [
     "Lukas Rossander"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-45.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -974,7 +974,7 @@ bancoTodos[4]={
    "alias": [
     "Peter Rasmussen"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-46.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -995,7 +995,7 @@ bancoTodos[4]={
    "alias": [
     "Emil Reif"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-47.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -1016,7 +1016,7 @@ bancoTodos[4]={
    "alias": [
     "Andreas Højsleth"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-48.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -1037,7 +1037,7 @@ bancoTodos[4]={
    "alias": [
     "Janusz Pogorzelski"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-49.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",
@@ -1058,7 +1058,7 @@ bancoTodos[4]={
    "alias": [
     "Jarosław Jarząbkowski"
    ],
-   "imagen": null,
+   "imagen": "galeria/17/todos_u4-50.webp",
    "pistas": [
     "Es una persona real del circuito competitivo.",
     "Se escribe sin espacios.",

@@ -14,7 +14,7 @@
 .dosTodos{display:grid;grid-template-columns:1fr 2fr;align-items:center}
 .dosTodos ol{width:100%}
 .silueta{width:min(150px,90%);aspect-ratio:.85;margin:auto;background:radial-gradient(circle at 50% 30%,black 27%,transparent 28%),radial-gradient(ellipse 52% 42% at 50% 95%,black 96%,transparent 98%);filter:drop-shadow(0 0 12px #9977ff)}
-.retratoTodos{max-width:94%;max-height:220px;object-fit:contain;border-radius:14px}
+.tct img.retratoTodos{display:block;width:auto;height:auto;max-width:min(94%,480px);max-height:min(32vh,280px);margin:12px auto;object-fit:contain;object-position:center;border-radius:0}.tct .reservaTodos{width:72px;margin:12px auto;opacity:.65}
 .bombaTodos{font-size:2.4rem;animation:latidoTodos .6s infinite alternate}
 .boom,.expulsion,#errorTodos{color:#ff8799;font-size:1.25rem;font-weight:bold}
 .boom,.expulsion,.victoriaTodos{animation:entradaTodos .44s both}

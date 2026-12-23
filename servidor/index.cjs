@@ -1,7 +1,7 @@
 const express=require('express')
 const {Server}=require('socket.io')
 const {createServer}=require('node:http')
-const {randomInt}=require('node:crypto')
+const {randomInt,randomUUID}=require('node:crypto')
 const {join}=require('node:path')
 const {readFile}=require('node:fs/promises')
 const {Sala,exigir}=require('./sala.cjs')
@@ -49,8 +49,37 @@ function crearServidor(secreto=process.env.SALAS_SECRET){
     guardada.set(sala,Date.now())
     for(const j of sala.jugadores)j.socket?.emit('respaldo',{codigo:sala.codigo,copia})
   }
+  // Una credencial opaca por conexión. Revocar al ocultar el rol o cambiar de fase.
+  const retratos=new Map()
+  function revocar(socket){
+    retratos.delete(socket.data.retrato)
+    delete socket.data.retrato
+  }
+  function enviarEstado(sala,j){
+    const vista=sala.vista(j),socket=j.socket,e=vista.evento
+    const antes=retratos.get(socket.data.retrato)
+    if(antes&&(antes.ruta!==e?.imagen||antes.rev!==e.rev))revocar(socket)
+    if(e?.imagen){
+      if(!socket.data.retrato){
+        socket.data.retrato=randomUUID()
+        retratos.set(socket.data.retrato,{sala,j,socket,ruta:e.imagen,rev:e.rev})
+      }
+      e.imagen='/retrato/'+socket.data.retrato
+    }
+    socket.emit('estado',vista)
+  }
+  app.get('/retrato/:clave',(req,res)=>{
+    res.set('Cache-Control','private, no-store')
+    const registro=retratos.get(req.params.clave)
+    if(!registro)return res.sendStatus(403)
+    const {sala,j,socket,ruta,rev}=registro
+    if(j.socket!==socket)return res.sendStatus(403)
+    const e=sala.vista(j).evento
+    if(e?.imagen!==ruta||e.rev!==rev)return res.sendStatus(403)
+    res.sendFile(ruta,{root:join(__dirname,'..','dist'),cacheControl:false})
+  })
   function emitir(sala){
-    for(const j of sala.jugadores)if(j.socket)j.socket.emit('estado',sala.vista(j))
+    for(const j of sala.jugadores)if(j.socket)enviarEstado(sala,j)
     guardar(sala)
   }
   io.on('connection',socket=>{
@@ -68,7 +97,7 @@ function crearServidor(secreto=process.env.SALAS_SECRET){
         }catch(e){
           if(e.constructor!==Error)console.error(e)
           ack({motivo:e.motivo,error:e.constructor===Error?e.message:'No se pudo procesar la jugada'})
-          if(jugador?.socket===socket)socket.emit('estado',sala.vista(jugador))
+          if(jugador?.socket===socket)enviarEstado(sala,jugador)
         }
       })
     }
@@ -99,6 +128,7 @@ function crearServidor(secreto=process.env.SALAS_SECRET){
     })
     socket.on('reloj',ack=>{if(typeof ack==='function')ack(Date.now())})
     socket.on('disconnect',()=>{
+      revocar(socket)
       if(jugador?.socket!==socket)return
       sala.salir(jugador);emitir(sala)
     })

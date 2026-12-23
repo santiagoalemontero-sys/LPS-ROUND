@@ -39,7 +39,8 @@ for (const ruta of archivos) {
   const destino = path.join('dist', ruta)
   assert(fs.statSync(ruta).size > 0, 'Archivo vacío: ' + ruta)
   fs.mkdirSync(path.dirname(destino), { recursive: true })
-  fs.copyFileSync(ruta, destino)
+  if(/^universo-\d+\.js$/.test(ruta))fs.writeFileSync(destino,require('./recursos.cjs').leerBanco(ruta))
+  else fs.copyFileSync(ruta, destino)
 }
 console.log(archivos.size + ' archivos en dist, ' + referencias.size + ' imágenes del catálogo verificadas.')
 

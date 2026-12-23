@@ -93,7 +93,7 @@ bancoTodos[6]={
    "alias": [
     "Rebecca"
    ],
-   "imagen": null,
+   "imagen": "galeria/06/todos_u6-4.webp",
    "pistas": [
     "Forma parte de la saga de terror.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -304,7 +304,7 @@ bancoTodos[6]={
     "Mr X",
     "Tyrant T-00"
    ],
-   "imagen": null,
+   "imagen": "galeria/06/todos_u6-14.webp",
    "pistas": [
     "Forma parte de la saga de terror.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -471,7 +471,7 @@ bancoTodos[6]={
    "alias": [
     "Saddler"
    ],
-   "imagen": null,
+   "imagen": "galeria/06/todos_u6-22.webp",
    "pistas": [
     "Forma parte de la saga.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -492,7 +492,7 @@ bancoTodos[6]={
    "alias": [
     "Krauser"
    ],
-   "imagen": null,
+   "imagen": "galeria/06/todos_u6-23.webp",
    "pistas": [
     "Forma parte de la saga.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -718,7 +718,7 @@ bancoTodos[6]={
    "categoria": "Personaje",
    "nombre": "Eveline",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/06/todos_u6-34.webp",
    "pistas": [
     "Forma parte de la saga.",
     "Se escribe sin espacios.",
@@ -825,7 +825,7 @@ bancoTodos[6]={
    "alias": [
     "Donna"
    ],
-   "imagen": null,
+   "imagen": "galeria/06/todos_u6-39.webp",
    "pistas": [
     "Forma parte de la saga.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -1013,7 +1013,7 @@ bancoTodos[6]={
    "alias": [
     "Billy"
    ],
-   "imagen": null,
+   "imagen": "galeria/06/todos_u6-48.webp",
    "pistas": [
     "Forma parte del elenco de la saga.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -1034,7 +1034,7 @@ bancoTodos[6]={
    "alias": [
     "Jake"
    ],
-   "imagen": null,
+   "imagen": "galeria/06/todos_u6-49.webp",
    "pistas": [
     "Forma parte del elenco de la saga.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -1055,7 +1055,7 @@ bancoTodos[6]={
    "alias": [
     "Piers"
    ],
-   "imagen": null,
+   "imagen": "galeria/06/todos_u6-50.webp",
    "pistas": [
     "Forma parte del elenco de la saga.",
     "Su nombre tiene 2 partes separadas por espacios.",

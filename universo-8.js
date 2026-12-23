@@ -30,7 +30,7 @@ bancoTodos[8]={
    "alias": [
     "Utahraptor"
    ],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-1.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -72,7 +72,7 @@ bancoTodos[8]={
    "alias": [
     "Stego"
    ],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-3.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -156,7 +156,7 @@ bancoTodos[8]={
    "alias": [
     "Carno"
    ],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-7.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -198,7 +198,7 @@ bancoTodos[8]={
    "alias": [
     "Allo"
    ],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-9.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -219,7 +219,7 @@ bancoTodos[8]={
    "alias": [
     "Parasaurolophus"
    ],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-10.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -260,7 +260,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Diplodocus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-12.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -279,7 +279,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Iguanodon",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-13.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -300,7 +300,7 @@ bancoTodos[8]={
    "alias": [
     "Pachycephalosaurus"
    ],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-14.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -319,7 +319,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Baryonyx",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-15.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -359,7 +359,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Amargasaurus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-17.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -380,7 +380,7 @@ bancoTodos[8]={
    "alias": [
     "Carcha"
    ],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-18.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -401,7 +401,7 @@ bancoTodos[8]={
    "alias": [
     "Compsognathus"
    ],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-19.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -420,7 +420,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Deinonychus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-20.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -442,7 +442,7 @@ bancoTodos[8]={
     "Dilo",
     "Dilophosaurus"
    ],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-21.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -461,7 +461,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Gallimimus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-22.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -480,7 +480,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Kentrosaurus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-23.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -499,7 +499,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Megalosaurus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-24.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -518,7 +518,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Microraptor",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-25.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -556,7 +556,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Pachyrhinosaurus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-27.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -575,7 +575,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Pegomastax",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-28.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -596,7 +596,7 @@ bancoTodos[8]={
    "alias": [
     "Titanosaurio"
    ],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-29.webp",
    "pistas": [
     "Pertenece a la fauna de supervivencia.",
     "Se escribe sin espacios.",
@@ -615,7 +615,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Tek Rex",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-30.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -634,7 +634,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "X-Rex",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-31.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Se escribe sin espacios.",
@@ -653,7 +653,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Tek Raptor",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-32.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -691,7 +691,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "X-Triceratops",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-34.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Se escribe sin espacios.",
@@ -710,7 +710,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Corrupted Triceratops",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-35.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -729,7 +729,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Tek Stegosaurus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-36.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -748,7 +748,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Aberrant Stegosaurus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-37.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -767,7 +767,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "R-Brontosaurus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-38.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Se escribe sin espacios.",
@@ -786,7 +786,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "R-Giganotosaurus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-39.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Se escribe sin espacios.",
@@ -824,7 +824,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "X-Spino",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-41.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Se escribe sin espacios.",
@@ -843,7 +843,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "R-Carnotaurus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-42.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Se escribe sin espacios.",
@@ -881,7 +881,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "X-Ankylosaurus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-44.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Se escribe sin espacios.",
@@ -900,7 +900,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "X-Allosaurus",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-45.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Se escribe sin espacios.",
@@ -919,7 +919,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Tek Parasaur",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-46.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -938,7 +938,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Aberrant Parasaur",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-47.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -976,7 +976,7 @@ bancoTodos[8]={
    "categoria": "Dinosaurio",
    "nombre": "Aberrant Iguanodon",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/11/todos_u8-49.webp",
    "pistas": [
     "Aparece en el juego de supervivencia.",
     "Su nombre tiene 2 partes separadas por espacios.",

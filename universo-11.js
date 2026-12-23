@@ -124,7 +124,7 @@ bancoTodos[11]={
     "Maki",
     "Zenin Maki"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-5.webp",
    "pistas": [
     "Participa en un relato de fenómenos sobrenaturales.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -277,7 +277,7 @@ bancoTodos[11]={
     "Kusakabe",
     "Kusakabe Atsuya"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-12.webp",
    "pistas": [
     "Participa en un relato de fenómenos sobrenaturales.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -299,7 +299,7 @@ bancoTodos[11]={
     "Hakari",
     "Hakari Kinji"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-13.webp",
    "pistas": [
     "Participa en un relato de fenómenos sobrenaturales.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -321,7 +321,7 @@ bancoTodos[11]={
     "Kirara",
     "Hoshi Kirara"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-14.webp",
    "pistas": [
     "Participa en un relato de fenómenos sobrenaturales.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -343,7 +343,7 @@ bancoTodos[11]={
     "Ijichi",
     "Ijichi Kiyotaka"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-15.webp",
    "pistas": [
     "Participa en un relato de fenómenos sobrenaturales.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -365,7 +365,7 @@ bancoTodos[11]={
     "Akari",
     "Nitta Akari"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-16.webp",
    "pistas": [
     "Participa en un relato de fenómenos sobrenaturales.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -387,7 +387,7 @@ bancoTodos[11]={
     "Ino",
     "Ino Takuma"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-17.webp",
    "pistas": [
     "Participa en un relato de fenómenos sobrenaturales.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -431,7 +431,7 @@ bancoTodos[11]={
     "Yuki",
     "Tsukumo Yuki"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-19.webp",
    "pistas": [
     "Participa en un relato de fenómenos sobrenaturales.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -499,7 +499,7 @@ bancoTodos[11]={
     "Nishimiya",
     "Nishimiya Momo"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-22.webp",
    "pistas": [
     "Se relaciona con la enseñanza de hechicería.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -521,7 +521,7 @@ bancoTodos[11]={
     "Miwa",
     "Miwa Kasumi"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-23.webp",
    "pistas": [
     "Se relaciona con la enseñanza de hechicería.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -588,7 +588,7 @@ bancoTodos[11]={
     "Arata",
     "Nitta Arata"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-26.webp",
    "pistas": [
     "Se relaciona con la enseñanza de hechicería.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -610,7 +610,7 @@ bancoTodos[11]={
     "Utahime",
     "Iori Utahime"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-27.webp",
    "pistas": [
     "Se relaciona con la enseñanza de hechicería.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -632,7 +632,7 @@ bancoTodos[11]={
     "Gakuganji",
     "Gakuganji Yoshinobu"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-28.webp",
    "pistas": [
     "Se relaciona con la enseñanza de hechicería.",
     "Su nombre tiene 2 partes separadas por espacios.",
@@ -712,7 +712,7 @@ bancoTodos[11]={
    "categoria": "Personaje",
    "nombre": "Hanami",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-32.webp",
    "pistas": [
     "Forma parte del elenco sobrenatural.",
     "Se escribe sin espacios.",
@@ -793,7 +793,7 @@ bancoTodos[11]={
    "categoria": "Personaje",
    "nombre": "Kurourushi",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-36.webp",
    "pistas": [
     "Forma parte del elenco sobrenatural.",
     "Se escribe sin espacios.",
@@ -814,7 +814,7 @@ bancoTodos[11]={
    "alias": [
     "Chousou"
    ],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-37.webp",
    "pistas": [
     "Forma parte del elenco sobrenatural.",
     "Se escribe sin espacios.",
@@ -833,7 +833,7 @@ bancoTodos[11]={
    "categoria": "Personaje",
    "nombre": "Eso",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-38.webp",
    "pistas": [
     "Forma parte del elenco sobrenatural.",
     "Se escribe sin espacios.",
@@ -852,7 +852,7 @@ bancoTodos[11]={
    "categoria": "Personaje",
    "nombre": "Kechizu",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-39.webp",
    "pistas": [
     "Forma parte del elenco sobrenatural.",
     "Se escribe sin espacios.",
@@ -871,7 +871,7 @@ bancoTodos[11]={
    "categoria": "Personaje",
    "nombre": "Kenjaku",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/22/todos_u11-40.webp",
    "pistas": [
     "Forma parte del elenco sobrenatural.",
     "Se escribe sin espacios.",

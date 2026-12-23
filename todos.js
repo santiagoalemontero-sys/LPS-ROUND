@@ -15,7 +15,7 @@ const Todos=(()=>{
  function preparar(){
   if(palabras)return
   palabras=new Set(lexicoTodos.split(' '))
-  grupos=gruposTodos
+  grupos='ca co cu ce ci ma me mi mo mu pa pe pi po pu la le li lo lu ta te ti to tu sa se si so su ra re ri ro ru na ne ni no nu ba be bi bo bu da de di do du fa fe fi fo fu ga ge gi go gu va ve vi vo al an ar as en er es el in ir is on or os un ad ac am at ol om op'.split(' ')
  }
  function fase(e,p,ahora,duracion=0){
   e.rev++;e.paso=p;e.inicio=ahora;e.fin=duracion?ahora+duracion:null
@@ -52,7 +52,7 @@ const Todos=(()=>{
  }
  function ronda(s,t){
   const e=s.evento,ids=s.ps.map((_,i)=>i)
-  Object.assign(e,{orden:mezcla(ids),vidas:ids.map(()=>e.modo===1?3:1),saldo:ids.map(()=>0),listos:[],texto:[],votos:{},pasan:[],aviso:null,ganan:[],candidatos:[],usadas:[],letras:[],n:1})
+  Object.assign(e,{orden:mezcla(ids),vidas:ids.map(()=>e.modo===1?3:1),saldo:ids.map(()=>0),listos:[],texto:[],votos:{},pasan:[],aviso:null,ganan:[],candidatos:[],usadas:[],letras:[],uso:0,n:1})
   e.turno=e.orden[0]
   if(e.modo===1){preparar();fase(e,'cuenta',t,10000);return}
   variar(s,e)
@@ -61,12 +61,17 @@ const Todos=(()=>{
  }
  function bomba(e,t,nueva){
   preparar()
-  if(!e.bolsa?.length)e.bolsa=mezcla(grupos)
-  do{
-   if(!e.bolsa.length)e.bolsa=mezcla(grupos)
-   e.letras=e.bolsa.pop()
-  }while(e.usadas.length>=60&&![...palabras].some(p=>p.includes(e.letras)&&!e.usadas.includes(p)))
-  fase(e,'bomba',t,nueva?10000+1000*Math.floor(Math.random()*11):Math.max(5000,e.fin-t))
+  // Un turno empieza tanto al pasar la bomba como después de una explosión.
+  if(!e.uso||e.uso===3){
+   if(!e.uso&&e.bolsa?.some(x=>!grupos.includes(x)))e.bolsa=[]
+   do{
+    if(!e.bolsa?.length)e.bolsa=mezcla(grupos)
+    e.letras=e.bolsa.pop()
+   }while(e.letras===e.anterior)
+   e.anterior=e.letras
+   e.uso=1
+  }else e.uso++
+  fase(e,'bomba',t,nueva?10000+1000*Math.floor(Math.random()*11):Math.max(7000,e.fin-t))
  }
  function puntos(s,i,d){
   const p=s.ps[i];p.score+=d;p.todos=(p.todos||0)+d;s.evento.saldo[i]+=d
@@ -132,7 +137,7 @@ const Todos=(()=>{
    e.listos.push(i)
    if(e.listos.length!==s.ps.length)return
    if(e.paso==='roles'){e.listos=[];fase(e,'palabra',t)}
-   else if(e.ronda<3){e.ronda++;ronda(s,t)}
+   else if(e.ronda<(e.modo===1?2:3)){e.ronda++;ronda(s,t)}
    else{
     s.vence=t+Math.ceil((s.vence-t)/2);s.turnosTodos=0;delete s.evento;s.fase='mesa'
    }
@@ -180,19 +185,22 @@ const Todos=(()=>{
  function vista(s,i){
   const e=s.evento
   const r={juegos,modos,opciones:disponibles(s.ps.length)}
-  for(const k of ['modo','ronda','paso','inicio','fin','rev','orden','vidas','turno','listos','texto','pasan','aviso','n','letras','saldo','ganan'])r[k]=e[k]
+  for(const k of ['modo','ronda','paso','inicio','fin','rev','orden','vidas','turno','listos','texto','pasan','aviso','n','uso','letras','saldo','ganan'])r[k]=e[k]
   if(!['portada','modos'].includes(e.paso))r.juego=e.juego
-  if(e.paso==='roles'&&!e.listos.includes(i)){
+  const participante=Number.isInteger(i)&&i>=0&&i<s.ps.length
+  if(e.paso==='roles'&&participante&&!e.listos.includes(i)){
    if(e.infiltrado===i)r.impostor=true
-   else r.entidad=ficha(e).nombre
+   else {r.entidad=ficha(e).nombre;r.imagen=ficha(e).imagen}
   }
   if(e.paso==='votar'){
    r.candidatos=e.candidatos;r.votado=Object.hasOwn(e.votos,i);r.cantidad=Object.keys(e.votos).length
   }
   if(e.paso==='pistas')r.pistas=ficha(e).pistas.slice(0,e.n)
   if(e.paso==='balance'&&e.modo!==1){
-   r.entidad=ficha(e).nombre;r.imagen=ficha(e).imagen
    if(e.modo===0)r.infiltrado=e.infiltrado
+   if(e.modo===2||(participante&&i!==e.infiltrado)){
+    r.entidad=ficha(e).nombre;r.imagen=ficha(e).imagen
+   }
   }
   return r
  }
@@ -212,7 +220,7 @@ const Todos=(()=>{
   if(!Array.isArray(e.saldo)||e.saldo.length!==n||!e.saldo.every(Number.isSafeInteger)||!Array.isArray(e.texto)||e.texto.some(x=>!id(x.i)||typeof x.v!=='string'))return false
   if(e.modo!==1&&(!ficha(e)||!Number.isInteger(e.n)||e.n<1||e.n>10))return false
   if(e.modo===0&&(!id(e.infiltrado)||!e.votos||!Object.values(e.votos).every(id)))return false
-  return e.modo!==1||Array.isArray(e.usadas)&&(!e.bolsa||Array.isArray(e.bolsa))&&(e.paso!=='bomba'||gruposTodos.includes(e.letras))
+  return e.modo!==1||Array.isArray(e.usadas)&&(!e.bolsa||Array.isArray(e.bolsa))&&(e.paso!=='bomba'||((e.uso==null&&gruposTodos.includes(e.letras))||([1,2,3].includes(e.uso)&&(preparar(),grupos.includes(e.letras)))))
  }
  return {valida,cuota,siguiente,accion,reloj,vista,disponibles,canon,preparar,combinaciones(){preparar();return grupos.length}}
 })()

@@ -4,7 +4,7 @@ const {io}=require('socket.io-client'),{crearServidor}=require('./servidor/index
 const m=require('./servidor/motor.cjs'),T=m.Todos
 const ctx=vm.createContext({console})
 for(const [,f] of fs.readFileSync('index.html','utf8').matchAll(/<script src="([\w.-]+\.js)"/g)){
- if(!['juego.js','identidades.js','imagenes.js','ambiente.js'].includes(f))vm.runInContext(fs.readFileSync(f,'utf8'),ctx)
+ if(!['juego.js','identidades.js','imagenes.js','ambiente.js'].includes(f))vm.runInContext(require('./scripts/recursos.cjs').leerBanco(f),ctx)
 }
 const {datos,palabras,cargar,local}=vm.runInContext('({datos:bancoTodos,palabras:lexicoTodos.split(" "),cargar:leerEstado,local:Todos})',ctx)
 const perfil=i=>({nombre:'Persona '+i,figura:i,paleta:i})
@@ -104,7 +104,8 @@ test('Vistas privadas, voto único, desempate repetido y ambas victorias',()=>{
   for(let i of e.orden){
    const v=a.vista(a.jugadores[i]).evento
    assert.equal(v.entidad,i===malo?undefined:entidad(e).nombre)
-   assert(!('indice' in v||'imagen'in v||'infiltrado'in v))
+   assert(!('indice' in v||'infiltrado'in v))
+   assert.equal(v.imagen,i===malo?undefined:entidad(e).imagen)
   }
   pasarTodos(a)
   const palabras=()=>{
@@ -126,28 +127,34 @@ test('Vistas privadas, voto único, desempate repetido y ambas victorias',()=>{
   const pierde=gana?malo:y
   for(let i of [malo,y,z])act(a,i,'votar',i===pierde?z:pierde)
   assert.equal(e.paso,'balance')
+  for(const i of [malo,null]){
+   const fin=T.vista(a.g,i)
+   assert(!('imagen' in fin||'entidad' in fin))
+  }
   assert.equal(e.saldo[x],gana?0:-5);assert.equal(e.saldo[malo],gana?-5:15)
   assert.equal(e.saldo[z],gana?5:-5);check(a)
  }
 })
 test('Bomb Party comparte el reloj y cobra una sola vez por explosión',()=>{
  const a=evento(3,1),e=a.g.evento
- for(let r=1;r<=3;r++){
+ for(let r=1;r<=2;r++){
   assert.equal(e.paso,'cuenta');assert.equal(e.fin-e.inicio,10000)
   assert.equal(e.juego,null);assert(!e.usadas.length);a.reloj(e.fin)
   assert(e.fin-e.inicio>=10000&&e.fin-e.inicio<=20000)
   let t=e.fin,i=e.turno
-  e.letras='tra'
+  assert.equal(e.letras.length,2);assert.equal(e.uso,1);assert.equal(e.ronda,r)
+  e.letras=e.anterior='ra'
   assert.throws(()=>act(a,i,'bomba','t r a'))
   assert.throws(()=>act(a,i,'bomba','trazzzzzzz'))
   assert.equal(e.fin,t);act(a,i,'bomba','TRABAJO')
-  assert.equal(e.fin,t);e.letras='tra'
+  assert.equal(e.fin,t);assert.equal(e.letras,'ra');assert.equal(e.uso,2)
   assert.throws(()=>act(a,e.turno,'bomba','trabajo'))
   act(a,e.turno,'bomba','entrada',t-100)
-  assert.equal(e.fin,t+4900);check(a)
+  assert.equal(e.fin,t+6900);assert.equal(e.letras,"ra");assert.equal(e.uso,3);check(a)
   while(e.paso==='bomba'){
-   const k=e.turno,t=e.fin,l=e.vidas[k]
+   const k=e.turno,t=e.fin,l=e.vidas[k],prev=e.letras,u=e.uso
    a.reloj(t);a.reloj(t);assert.equal(e.vidas[k],l-1)
+   if(e.paso==="bomba"){assert.equal(e.uso,u%3+1);assert.equal(e.letras===prev,u<3)}
   }
   assert.equal(e.saldo[e.ganan[0]],3)
   for(const i of e.orden)if(!e.vidas[i])assert.equal(e.saldo[i],-3)
@@ -167,7 +174,7 @@ test('Pistas, penalizaciones, pases, décima pista y primera respuesta válida',
  assert.equal(e.saldo[1],9);assert.equal(e.saldo[2],0)
  act(a,1,'listo');act(a,2,'listo');assert.equal(e.paso,'balance');act(a,0,'listo')
  for(let k=1;k<=10;k++){assert.equal(view().pistas.length,k);for(let i of e.orden)act(a,i,'paso')}
- assert.equal(e.paso,'balance');assert(view().entidad);pasarTodos(a)
+ assert.equal(e.paso,'balance');assert(view().entidad);assert.equal(view().imagen,entidad(e).imagen);pasarTodos(a)
  for(let i of e.orden)act(a,i,'acierto','fallo')
  assert.equal(e.paso,'balance');assert(e.saldo.every(x=>x===-3));pasarTodos(a);check(a)
 })
@@ -213,6 +220,13 @@ test('Cuatro clientes Socket.IO, privacidad, reconexión y aciertos simultáneos
  assert(estados[j].evento.impostor)
  assert(!JSON.stringify(estados[j].evento).includes(entidad(e).nombre))
  assert(estados.every((v,i)=>i===j||v.evento.entidad===entidad(e).nombre))
+ assert(!('imagen' in estados[j].evento))
+ const ruta=estados[(j+1)%4].evento.imagen
+ assert.match(ruta,/^\/retrato\/[a-f0-9-]{36}$/)
+ const foto=await fetch(url+ruta)
+ assert.equal(foto.status,200)
+ assert.match(foto.headers.get('cache-control'),/no-store/)
+ assert.deepEqual(Buffer.from(await foto.arrayBuffer()),fs.readFileSync(entidad(e).imagen))
  clientes[j].disconnect();await espera(()=>!a.jugadores[j].socket)
  await entrar(j);assert(estados[j].evento.impostor)
  assert.equal(new Set(estados.map(v=>v.finSala)).size,1)
@@ -225,10 +239,44 @@ test('Cuatro clientes Socket.IO, privacidad, reconexión y aciertos simultáneos
   assert.equal(v.evento.pistas.length,1)
   for(const k of ['indice','serie','imagen','entidad','infiltrado','votos'])assert(!(k in v.evento))
  }
+ assert.equal((await fetch(url+ruta)).status,403)
  const scores=s.ps.map(p=>p.score)
  const results=await Promise.all([0,1].map(i=>send(i,'acierto',entidad(e).nombre)))
  assert.equal(results.filter(r=>r.ok).length,1)
  await espera(()=>estados.every(v=>v.evento?.paso==='balance'))
  assert.equal(s.ps.reduce((r,p,i)=>r+p.score-scores[i],0),10)
+ assert(estados.every(v=>v.evento.imagen&&v.evento.entidad===entidad(e).nombre))
  assert(estados.every(v=>v.evento.ganan[0]===e.ganan[0]))
+})
+test('Retratos y privacidad en las 663 fichas compartidas',()=>{
+ const pendientes=JSON.parse(fs.readFileSync('todos-imagenes-pendientes.json','utf8'))
+ const faltan=new Set(pendientes.map(r=>r.id))
+ for(const r of require('./registro-imagenes-todos.json')){
+  if(r.resultado==='incorporada'&&!fs.existsSync(r.rutaSugerida))faltan.add(r.id)
+ }
+ const rutas=new Set(fs.readdirSync('galeria',{recursive:true}).map(r=>'galeria/'+r.replaceAll('\\','/')))
+ const s={ps:[{},{},{},{}],evento:{listos:[],infiltrado:1}}
+ const e=s.evento
+ for(const [j,b] of datos.entries())for(const [k,f] of b.fichas.entries()){
+  assert.equal(faltan.has(f.id),!f.imagen,f.id)
+  if(f.imagen)assert(rutas.has(f.imagen),f.id)
+  else faltan.delete(f.id)
+  Object.assign(e,{modo:0,juego:j,indice:k,paso:'roles'})
+  for(const fase of ['roles','balance']){
+   e.paso=fase
+   const privado=T.vista(s,1),inocente=T.vista(s,0)
+   assert(!('imagen' in privado||'entidad' in privado||'indice' in privado))
+   assert.equal(inocente.imagen,f.imagen)
+   assert.equal(inocente.entidad,f.nombre)
+  }
+  Object.assign(e,{modo:2,paso:'pistas',n:1})
+  for(;e.n<=10;e.n++){
+   const v=T.vista(s,1)
+   assert(!('imagen' in v||'entidad' in v||'indice' in v))
+   assert.equal(v.pistas.length,e.n)
+  }
+  e.paso='balance'
+  assert.equal(T.vista(s,1).imagen,f.imagen)
+ }
+ assert.equal(faltan.size,0)
 })

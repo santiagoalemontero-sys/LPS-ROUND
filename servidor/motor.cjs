@@ -3,7 +3,7 @@ const path = require('node:path')
 const vm = require('node:vm')
 
 // Un solo banco en memoria. Cada operación de sala es síncrona y selecciona su partida.
-const leer = f => fs.readFileSync(path.join(__dirname, '..', f), 'utf8')
+const {leerBanco:leer}=require('../scripts/recursos.cjs')
 const contexto = vm.createContext({})
 for (const [, archivo] of leer('index.html').matchAll(/<script src="([\w.-]+\.js)"/g)) {
   if (['juego.js', 'identidades.js', 'ambiente.js', 'imagenes.js', 'estadisticas.js'].includes(archivo)) continue

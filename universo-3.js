@@ -849,7 +849,7 @@ bancoTodos[3]={
     "Maggy",
     "Magdalena"
    ],
-   "imagen": null,
+   "imagen": "galeria/08/todos_u3-42.webp",
    "pistas": [
     "Es parte del elenco del juego.",
     "Se escribe sin espacios.",
@@ -870,7 +870,7 @@ bancoTodos[3]={
    "alias": [
     "Caín"
    ],
-   "imagen": null,
+   "imagen": "galeria/08/todos_u3-43.webp",
    "pistas": [
     "Es parte del elenco del juego.",
     "Se escribe sin espacios.",
@@ -889,7 +889,7 @@ bancoTodos[3]={
    "categoria": "Personaje",
    "nombre": "Judas",
    "alias": [],
-   "imagen": null,
+   "imagen": "galeria/08/todos_u3-44.webp",
    "pistas": [
     "Es parte del elenco del juego.",
     "Se escribe sin espacios.",
@@ -986,7 +986,7 @@ bancoTodos[3]={
    "alias": [
     "Eva"
    ],
-   "imagen": null,
+   "imagen": "galeria/08/todos_u3-49.webp",
    "pistas": [
     "Es parte del elenco del juego.",
     "Se escribe sin espacios.",
@@ -1007,7 +1007,7 @@ bancoTodos[3]={
    "alias": [
     "Sansón"
    ],
-   "imagen": null,
+   "imagen": "galeria/08/todos_u3-50.webp",
    "pistas": [
     "Es parte del elenco del juego.",
     "Se escribe sin espacios.",
