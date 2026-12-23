@@ -214,7 +214,7 @@ class Sala {
       }else if(fase==='pregunta'&&tipo==='responder'){
         exigir(texto(v,250)&&(!g.op||g.op.includes(v)))
         this.individual(v,ahora)
-      }else if(fase==='resultado'&&tipo==='pasar'&&!g.auto){m.Todos.siguiente(g,ahora);this.resultado=null}
+      }else if(fase==='resultado'&&tipo==='pasar'){m.Todos.siguiente(g,ahora);this.resultado=null}
       else exigir(false)
       if(fase!==g.fase)this.epoca++
     }

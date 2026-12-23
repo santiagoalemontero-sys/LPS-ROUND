@@ -208,7 +208,7 @@ function panel(){
  case 'temas':return selectorDeJuego(c)
  case 'mentiroso':return '<div class="reto"><small>'+esc(g.temaDuelo)+' · Consigna de '+nombre(g.t)+'</small><textarea id="consigna" rows="1" aria-label="Consigna de '+nombre(g.t)+'" placeholder="Escribí tu consigna…"></textarea></div>'+veredicto()
  case 'pregunta':return '<div id="relojPregunta" role="timer" aria-label="Tiempo para responder"><span>Para responder</span><i></i><b></b></div><h2>'+c.q+'</h2>'+(g.ayuda==='pista'?'<p class="pista">💡 '+esc(c.h)+'</p>':'')+poderes()+(g.op?'<form id="opciones"><div class="entradas">'+g.op.map((x,i)=>'<label><input type="radio" name="op" value="'+i+'" required>'+esc(x)+'</label>').join('')+'</div><button class="primario">Confirmar</button></form>':campo('text'))
- case 'resultado':return '<h2 class="'+(g.ok===null?'':g.ok?'bien':'mal')+'">'+g.titulo+'</h2>'+detalleFinal(c)+(g.auto?'<p>Siguiente turno en '+PantallaTodos.cuenta(g.auto)+'</p>':boton('Siguiente turno →','Todos.siguiente(g)',false,'primario'))
+ case 'resultado':return '<h2 class="'+(g.ok===null?'':g.ok?'bien':'mal')+'">'+g.titulo+'</h2>'+detalleFinal(c)+(g.auto?'<p>Siguiente turno en '+PantallaTodos.cuenta(g.auto)+'</p>':'')+boton('Siguiente Turno','Todos.siguiente(g)',false,'primario')
  default:return apuesta(c)+vistaDuelo()+([pie,quien].includes(c?.tipo)&&!g.du.final?veredicto():'')
  }}
 function pintar(){

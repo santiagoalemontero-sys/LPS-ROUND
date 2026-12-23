@@ -244,7 +244,7 @@ function panel(){
     }
     case 'mentiroso':return '<p class="arbitro">Árbitro · '+(s.arbitro<0?'Buscando reemplazo…':n(s.arbitro))+'</p><h2>'+esc(s.consigna||'Consigna libre')+'</h2>'+(propio?campo('consigna','Publicar','Escribí la consigna',false,180):'')+(s.arbitro===s.yo?s.ids.map(i=>btn('fallo','Ganó '+s.jugadores[i].nombre,i)).join(''):'')+charla()
     case 'todos':return PantallaTodos.vista(s.evento,s.jugadores,s.yo,Date.now()+delta)
-    case 'resultado':return resultado(s.resultado)+'<p>'+esc(s.historial[0])+'</p>'+(s.auto?'Siguiente turno en '+PantallaTodos.cuenta(s.auto):propio?btn('pasar','Siguiente turno','','primario'):espera)
+    case 'resultado':return resultado(s.resultado)+'<p>'+esc(s.historial[0])+'</p>'+(s.auto?'<p>Siguiente turno en '+PantallaTodos.cuenta(s.auto)+'</p>':'')+(propio?btn('pasar','Siguiente Turno','','primario'):s.auto?'':espera)
     case 'fin':return '<h2>🏆 '+n(s.rey)+'</h2>'+s.estadisticas.slice().sort((a,b)=>b.score-a.score).map(p=>'<p>'+n(p.i)+' · '+p.score+' pts · '+(p.bien-p.gana)+' aciertos · '+p.gana+' duelos ganados</p>').join('')+iniciar
   }
 }

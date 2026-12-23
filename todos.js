@@ -129,6 +129,14 @@ const Todos=(()=>{
   }else e.aviso={m:'Nuevo empate · nadie queda eliminado'}
   e.turno=activos(e)[0];fase(e,'palabra',t)
  }
+ function avanzarBalance(s,t=Date.now()){
+  const e=s.evento
+  exigir(s.fase==='todos'&&e?.paso==='balance'&&t<s.vence)
+  if(e.ronda<(e.modo===1?2:3)){e.ronda++;ronda(s,t)}
+  else{
+   s.vence=t+Math.ceil((s.vence-t)/2);s.turnosTodos=0;delete s.evento;s.fase='mesa'
+  }
+ }
  function accion(s,i,tipo,v,t=Date.now()){
   const e=s.evento
   exigir(e&&s.fase==='todos'&&e.orden?.includes(i)&&(!e.fin||t<e.fin)&&t<s.vence)
@@ -137,10 +145,7 @@ const Todos=(()=>{
    e.listos.push(i)
    if(e.listos.length!==s.ps.length)return
    if(e.paso==='roles'){e.listos=[];fase(e,'palabra',t)}
-   else if(e.ronda<(e.modo===1?2:3)){e.ronda++;ronda(s,t)}
-   else{
-    s.vence=t+Math.ceil((s.vence-t)/2);s.turnosTodos=0;delete s.evento;s.fase='mesa'
-   }
+   else avanzarBalance(s,t)
    return
   }
   exigir(e.vidas[i]>0)
@@ -222,5 +227,5 @@ const Todos=(()=>{
   if(e.modo===0&&(!id(e.infiltrado)||!e.votos||!Object.values(e.votos).every(id)))return false
   return e.modo!==1||Array.isArray(e.usadas)&&(!e.bolsa||Array.isArray(e.bolsa))&&(e.paso!=='bomba'||((e.uso==null&&gruposTodos.includes(e.letras))||([1,2,3].includes(e.uso)&&(preparar(),grupos.includes(e.letras)))))
  }
- return {valida,cuota,siguiente,accion,reloj,vista,disponibles,canon,preparar,combinaciones(){preparar();return grupos.length}}
+ return {avanzarBalance,valida,cuota,siguiente,accion,reloj,vista,disponibles,canon,preparar,combinaciones(){preparar();return grupos.length}}
 })()

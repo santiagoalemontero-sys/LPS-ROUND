@@ -29,7 +29,9 @@ const PantallaTodos=(()=>{
    if(e.infiltrado!=null)h+='<p>Impostor · '+n(e.infiltrado)+'</p>'
    if(e.entidad)h+='<h3>'+esc(e.entidad)+'</h3>'+retrato()
    h+='<ol>'+e.orden.slice().sort((i,j)=>ps[j].score-ps[i].score).map(i=>'<li>'+n(i)+' · '+(e.saldo[i]>0?'+':'')+e.saldo[i]+' pts · Total '+ps[i].score+'</li>').join('')+'</ol>'
-   h+='<p>'+e.listos.length+' de '+ps.length+' listos</p>'+e.orden.map(i=>'<div>'+n(i)+(e.listos.includes(i)?' ✓':(casa||i===yo)?btn('listo',e.ronda>=(e.modo===1?2:3)?'VOLVER AL DADO':'SIGUIENTE PARTIDA',i):' · esperando')+'</div>').join('')
+   const continuar=e.ronda>=(e.modo===1?2:3)?'VOLVER AL DADO':'SIGUIENTE PARTIDA'
+   if(casa)return bloque(h+btn('continuar',continuar,''))
+   h+='<p>'+e.listos.length+' de '+ps.length+' listos</p>'+e.orden.map(i=>'<div>'+n(i)+(e.listos.includes(i)?' ✓':i===yo?btn('listo',continuar,i):' · esperando')+'</div>').join('')
    return bloque(h)
   }
   if(p==='roles'||p==='votar'){
@@ -70,6 +72,7 @@ const PantallaTodos=(()=>{
    try{
     if(a==='abrir')privado=true
     else if(a==='elegir')local=+i
+    else if(a==='continuar'){Todos.avanzarBalance(g);local=null;privado=false}
     else{Todos.accion(g,+i,a,v);local=null;privado=false}
     pintar()
    }catch(err){root.querySelector('#errorTodos').textContent=err.message;root.querySelector('form[data-tct] input')?.select()}

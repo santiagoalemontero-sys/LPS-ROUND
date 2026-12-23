@@ -75,8 +75,9 @@ test('Frecuencias, límite de cinco segundos y separación de turnos',()=>{
      const t=Date.now()
      jugar(a,i,'responder',m.carta().respuestas[0],t)
      assert.equal(s.auto,t+5000)
-     assert.throws(()=>jugar(a,i,'pasar'))
+     assert.throws(()=>jugar(a,(i+1)%n,'pasar'))
      a.reloj(t+4999);assert.equal(s.fase,'resultado')
+     if(ronda===1){jugar(a,i,'pasar',null,t+4999);assert(!s.auto)}
      a.reloj(t+5000)
     }
     assert.equal(s.fase,k<cuota?'mesa':'todos')
@@ -279,4 +280,18 @@ test('Retratos y privacidad en las 663 fichas compartidas',()=>{
   assert.equal(T.vista(s,1).imagen,f.imagen)
  }
  assert.equal(faltan.size,0)
+})
+
+test('Local permite continuar una vez por balance, incluso con confirmaciones antiguas',()=>{
+ for(const modo of [0,1,2]){
+  const a=evento(4,modo),s=a.g,e=s.evento,total=modo===1?2:3
+  for(let r=1;r<=total;r++){
+   e.paso='balance';e.fin=null;e.listos=[0]
+   const t=e.inicio+1
+   T.avanzarBalance(s,t)
+   assert.throws(()=>T.avanzarBalance(s,t))
+   if(r<total)assert.equal(e.ronda,r+1)
+  }
+  assert.equal(s.fase,'mesa');assert(!s.evento)
+ }
 })
