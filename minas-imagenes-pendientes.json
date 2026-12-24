@@ -1,0 +1,926 @@
+[
+  {
+    "id": "u2-47",
+    "nombre": "Esqueleto del Wither",
+    "juego": "Minecraft",
+    "rutaSugerida": "galeria/15/todos_u2-47.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u3-42",
+    "nombre": "Magdalene",
+    "juego": "The Binding of Isaac",
+    "rutaSugerida": "galeria/08/todos_u3-42.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u3-43",
+    "nombre": "Cain",
+    "juego": "The Binding of Isaac",
+    "rutaSugerida": "galeria/08/todos_u3-43.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u3-44",
+    "nombre": "Judas",
+    "juego": "The Binding of Isaac",
+    "rutaSugerida": "galeria/08/todos_u3-44.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u3-49",
+    "nombre": "Eve",
+    "juego": "The Binding of Isaac",
+    "rutaSugerida": "galeria/08/todos_u3-49.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u3-50",
+    "nombre": "Samson",
+    "juego": "The Binding of Isaac",
+    "rutaSugerida": "galeria/08/todos_u3-50.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-0",
+    "nombre": "Dust",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-0.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-5",
+    "nombre": "Train",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-5.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-9",
+    "nombre": "Cobblestone",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-9.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-12",
+    "nombre": "Aztec",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-12.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-13",
+    "nombre": "Canals",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-13.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-14",
+    "nombre": "Tuscan",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-14.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-17",
+    "nombre": "Assault",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-17.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-18",
+    "nombre": "Militia",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-18.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-19",
+    "nombre": "Agency",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-19.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-20",
+    "nombre": "s1mple",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-20.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-21",
+    "nombre": "ZywOo",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-21.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-22",
+    "nombre": "NiKo",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-22.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-23",
+    "nombre": "m0NESY",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-23.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-24",
+    "nombre": "donk",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-24.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-25",
+    "nombre": "device",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-25.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-26",
+    "nombre": "sh1ro",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-26.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-27",
+    "nombre": "FalleN",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-27.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-28",
+    "nombre": "coldzera",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-28.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-29",
+    "nombre": "kennyS",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-29.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-31",
+    "nombre": "Stewie2K",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-31.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-32",
+    "nombre": "Skadoodle",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-32.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-33",
+    "nombre": "autimatic",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-33.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-34",
+    "nombre": "RUSH",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-34.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-35",
+    "nombre": "karrigan",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-35.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-36",
+    "nombre": "rain",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-36.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-37",
+    "nombre": "broky",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-37.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-38",
+    "nombre": "ropz",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-38.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-39",
+    "nombre": "Twistzz",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-39.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-40",
+    "nombre": "olofmeister",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-40.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-41",
+    "nombre": "GeT_RiGhT",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-41.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-42",
+    "nombre": "f0rest",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-42.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-43",
+    "nombre": "JW",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-43.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-44",
+    "nombre": "flusha",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-44.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-45",
+    "nombre": "gla1ve",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-45.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-46",
+    "nombre": "dupreeh",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-46.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-47",
+    "nombre": "Magisk",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-47.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-48",
+    "nombre": "Xyp9x",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-48.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-49",
+    "nombre": "Snax",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-49.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u4-50",
+    "nombre": "pashaBiceps",
+    "juego": "Counter-Strike",
+    "rutaSugerida": "galeria/17/todos_u4-50.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u5-10",
+    "nombre": "Artemisa",
+    "juego": "God of War",
+    "rutaSugerida": "galeria/01/todos_u5-10.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "u5-15",
+    "nombre": "Lysandra",
+    "juego": "God of War",
+    "rutaSugerida": "galeria/01/todos_u5-15.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "u5-21",
+    "nombre": "Láquesis",
+    "juego": "God of War",
+    "rutaSugerida": "galeria/01/todos_u5-21.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u5-22",
+    "nombre": "Átropos",
+    "juego": "God of War",
+    "rutaSugerida": "galeria/01/todos_u5-22.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "u5-24",
+    "nombre": "Pandora",
+    "juego": "God of War",
+    "rutaSugerida": "galeria/01/todos_u5-24.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u5-40",
+    "nombre": "Freyr",
+    "juego": "God of War",
+    "rutaSugerida": "galeria/01/todos_u5-40.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u5-46",
+    "nombre": "Durlin",
+    "juego": "God of War",
+    "rutaSugerida": "galeria/01/todos_u5-46.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u5-47",
+    "nombre": "Surtr",
+    "juego": "God of War",
+    "rutaSugerida": "galeria/01/todos_u5-47.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u5-49",
+    "nombre": "Birgir",
+    "juego": "God of War",
+    "rutaSugerida": "galeria/01/todos_u5-49.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u6-4",
+    "nombre": "Rebecca Chambers",
+    "juego": "Resident Evil",
+    "rutaSugerida": "galeria/06/todos_u6-4.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u6-14",
+    "nombre": "Mr. X",
+    "juego": "Resident Evil",
+    "rutaSugerida": "galeria/06/todos_u6-14.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u6-22",
+    "nombre": "Osmund Saddler",
+    "juego": "Resident Evil",
+    "rutaSugerida": "galeria/06/todos_u6-22.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u6-23",
+    "nombre": "Jack Krauser",
+    "juego": "Resident Evil",
+    "rutaSugerida": "galeria/06/todos_u6-23.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u6-34",
+    "nombre": "Eveline",
+    "juego": "Resident Evil",
+    "rutaSugerida": "galeria/06/todos_u6-34.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u6-39",
+    "nombre": "Donna Beneviento",
+    "juego": "Resident Evil",
+    "rutaSugerida": "galeria/06/todos_u6-39.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u6-48",
+    "nombre": "Billy Coen",
+    "juego": "Resident Evil",
+    "rutaSugerida": "galeria/06/todos_u6-48.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u6-49",
+    "nombre": "Jake Muller",
+    "juego": "Resident Evil",
+    "rutaSugerida": "galeria/06/todos_u6-49.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u6-50",
+    "nombre": "Piers Nivans",
+    "juego": "Resident Evil",
+    "rutaSugerida": "galeria/06/todos_u6-50.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u7-15",
+    "nombre": "Jeremy Fitzgerald",
+    "juego": "Five Nights at Freddy’s",
+    "rutaSugerida": "galeria/07/todos_u7-15.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "u7-16",
+    "nombre": "Fritz Smith",
+    "juego": "Five Nights at Freddy’s",
+    "rutaSugerida": "galeria/07/todos_u7-16.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "u7-44",
+    "nombre": "Glamrock Chica",
+    "juego": "Five Nights at Freddy’s",
+    "rutaSugerida": "galeria/07/todos_u7-44.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u7-45",
+    "nombre": "Sun",
+    "juego": "Five Nights at Freddy’s",
+    "rutaSugerida": "galeria/07/todos_u7-45.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u7-48",
+    "nombre": "Vanessa",
+    "juego": "Five Nights at Freddy’s",
+    "rutaSugerida": "galeria/07/todos_u7-48.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u7-49",
+    "nombre": "Vanny",
+    "juego": "Five Nights at Freddy’s",
+    "rutaSugerida": "galeria/07/todos_u7-49.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u7-50",
+    "nombre": "DJ Music Man",
+    "juego": "Five Nights at Freddy’s",
+    "rutaSugerida": "galeria/07/todos_u7-50.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-1",
+    "nombre": "Raptor",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-1.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-3",
+    "nombre": "Stegosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-3.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-7",
+    "nombre": "Carnotaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-7.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-9",
+    "nombre": "Allosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-9.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-10",
+    "nombre": "Parasaur",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-10.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-12",
+    "nombre": "Diplodocus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-12.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-13",
+    "nombre": "Iguanodon",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-13.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-14",
+    "nombre": "Pachy",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-14.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-15",
+    "nombre": "Baryonyx",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-15.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-17",
+    "nombre": "Amargasaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-17.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-18",
+    "nombre": "Carcharodontosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-18.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-19",
+    "nombre": "Compy",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-19.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-20",
+    "nombre": "Deinonychus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-20.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-21",
+    "nombre": "Dilophosaur",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-21.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-22",
+    "nombre": "Gallimimus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-22.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-23",
+    "nombre": "Kentrosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-23.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-24",
+    "nombre": "Megalosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-24.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-25",
+    "nombre": "Microraptor",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-25.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-27",
+    "nombre": "Pachyrhinosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-27.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-28",
+    "nombre": "Pegomastax",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-28.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-29",
+    "nombre": "Titanosaur",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-29.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-30",
+    "nombre": "Tek Rex",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-30.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-31",
+    "nombre": "X-Rex",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-31.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-32",
+    "nombre": "Tek Raptor",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-32.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-33",
+    "nombre": "Aberrant Raptor",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-33.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "u8-34",
+    "nombre": "X-Triceratops",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-34.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-35",
+    "nombre": "Corrupted Triceratops",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-35.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-36",
+    "nombre": "Tek Stegosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-36.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-37",
+    "nombre": "Aberrant Stegosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-37.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-38",
+    "nombre": "R-Brontosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-38.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-39",
+    "nombre": "R-Giganotosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-39.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-40",
+    "nombre": "Aberrant Spino",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-40.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "u8-41",
+    "nombre": "X-Spino",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-41.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-42",
+    "nombre": "R-Carnotaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-42.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-43",
+    "nombre": "Aberrant Ankylosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-43.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "u8-44",
+    "nombre": "X-Ankylosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-44.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-45",
+    "nombre": "X-Allosaurus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-45.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-46",
+    "nombre": "Tek Parasaur",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-46.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-47",
+    "nombre": "Aberrant Parasaur",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-47.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-48",
+    "nombre": "Aberrant Diplodocus",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-48.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "u8-49",
+    "nombre": "Aberrant Iguanodon",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-49.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u8-50",
+    "nombre": "Aberrant Baryonyx",
+    "juego": "ARK",
+    "rutaSugerida": "galeria/11/todos_u8-50.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "u10-13",
+    "nombre": "Kurenai Yuhi",
+    "juego": "Naruto",
+    "rutaSugerida": "galeria/14/todos_u10-13.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-5",
+    "nombre": "Maki Zenin",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-5.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-12",
+    "nombre": "Atsuya Kusakabe",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-12.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-13",
+    "nombre": "Kinji Hakari",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-13.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-14",
+    "nombre": "Kirara Hoshi",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-14.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-15",
+    "nombre": "Kiyotaka Ijichi",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-15.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-16",
+    "nombre": "Akari Nitta",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-16.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-17",
+    "nombre": "Takuma Ino",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-17.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-19",
+    "nombre": "Yuki Tsukumo",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-19.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-22",
+    "nombre": "Momo Nishimiya",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-22.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-23",
+    "nombre": "Kasumi Miwa",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-23.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-26",
+    "nombre": "Arata Nitta",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-26.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-27",
+    "nombre": "Utahime Iori",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-27.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-28",
+    "nombre": "Yoshinobu Gakuganji",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-28.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-32",
+    "nombre": "Hanami",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-32.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-36",
+    "nombre": "Kurourushi",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-36.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-37",
+    "nombre": "Choso",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-37.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-38",
+    "nombre": "Eso",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-38.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-39",
+    "nombre": "Kechizu",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-39.webp",
+    "estado": "solo local"
+  },
+  {
+    "id": "u11-40",
+    "nombre": "Kenjaku",
+    "juego": "Jujutsu Kaisen",
+    "rutaSugerida": "galeria/22/todos_u11-40.webp",
+    "estado": "solo local"
+  }
+]

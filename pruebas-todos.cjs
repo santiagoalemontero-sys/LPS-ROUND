@@ -40,6 +40,7 @@ test('Banco de los trece universos y diccionario',()=>{
  assert.equal(datos.length,13)
  for(const b of datos){
   assert.equal(b.fichas.length,51)
+  assert.equal(new Set(b.fichas.map(f=>f.pistas[0])).size,b.fichas.length,b.juego)
   const claves=new Map()
   for(const f of b.fichas){
    assert(!all.has(f.id));all.add(f.id)
@@ -138,7 +139,7 @@ test('Vistas privadas, voto único, desempate repetido y ambas victorias',()=>{
 })
 test('Bomb Party comparte el reloj y cobra una sola vez por explosión',()=>{
  const a=evento(3,1),e=a.g.evento
- for(let r=1;r<=2;r++){
+ for(let r=1;r<=1;r++){
   assert.equal(e.paso,'cuenta');assert.equal(e.fin-e.inicio,10000)
   assert.equal(e.juego,null);assert(!e.usadas.length);a.reloj(e.fin)
   assert(e.fin-e.inicio>=10000&&e.fin-e.inicio<=20000)
@@ -284,7 +285,7 @@ test('Retratos y privacidad en las 663 fichas compartidas',()=>{
 
 test('Local permite continuar una vez por balance, incluso con confirmaciones antiguas',()=>{
  for(const modo of [0,1,2]){
-  const a=evento(4,modo),s=a.g,e=s.evento,total=modo===1?2:3
+  const a=evento(4,modo),s=a.g,e=s.evento,total=modo===1?1:3
   for(let r=1;r<=total;r++){
    e.paso='balance';e.fin=null;e.listos=[0]
    const t=e.inicio+1
@@ -324,4 +325,59 @@ test('Español, inglés y erratas acotadas sin confundir códigos ni nombres',()
  e.indice=47
  act(a,0,'acierto','Wither Skelton')
  assert.equal(e.paso,'balance')
+})
+
+const retos=vm.runInContext('consignasMinas',ctx)
+test('Cada universo admite 50 retos distintos sin entidades duplicadas',()=>{
+ assert.equal(retos.length,13)
+ for(const [g,b] of retos.entries()){
+  assert.equal(new Set(b.map(r=>r.mal.join())).size,50)
+  assert.equal(new Set(b.map(r=>r.texto)).size,50)
+  for(const r of b){
+   assert(r.mal.length>=6&&r.bien.length>=19)
+   const ids=[...r.mal,...r.bien]
+   assert.equal(new Set(ids.map(i=>datos[g].fichas[i].nombre)).size,ids.length)
+  }
+ }
+})
+for(let n=2;n<=6;n++)test('Buscaminas con '+n+' participantes',()=>{
+ for(let g=0;g<13;g++){
+  const a=evento(n,3,g),s=a.g,e=s.evento
+  let previo
+  for(let ronda=1;ronda<=2;ronda++){
+   check(a)
+   assert.equal(e.ronda,ronda)
+   assert.notEqual(e.reto,previo)
+   previo=e.reto
+   assert(e.vidas.every(Boolean))
+   assert.equal(e.faltan,[0,0,14,13,16,15,19][n])
+   const mina=p=>retos[g][e.reto].mal.includes(e.tablero[p])
+   const pos=b=>e.tablero.findIndex((_,i)=>!e.abiertas[i]&&mina(i)===b)
+   const i=e.turno
+   assert.throws(()=>act(a,(i+1)%n,'casilla',pos(false)))
+   const p=pos(false)
+   act(a,i,'casilla',p)
+   assert.throws(()=>act(a,e.turno,'casilla',p))
+   assert(e.saldo.every(v=>v===0))
+   if(ronda===2){
+    const fin=e.fin,j=e.turno
+    a.reloj(fin);a.reloj(fin)
+    assert.equal(e.saldo[j],-3)
+    assert.throws(()=>act(a,j,'casilla',pos(true),fin))
+    while(e.vidas.filter(Boolean).length>(g%2)){
+     act(a,e.turno,'casilla',pos(true))
+     check(a)
+    }
+   }
+   while(e.paso==='minas'){
+    assert.equal(e.fin-e.inicio,20000)
+    act(a,e.turno,'casilla',pos(false))
+   }
+   check(a)
+   assert.equal(e.ganan.length,ronda===1?n:g%2)
+   e.saldo.forEach((v,i)=>assert.equal(v,e.vidas[i]?5:-3))
+   pasarTodos(a)
+  }
+  assert.notEqual(s.fase,'todos')
+ }
 })

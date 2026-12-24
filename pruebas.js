@@ -275,8 +275,11 @@ function probar(){
  reset();dibujar()
  const primera=JSON.stringify(g)
  tirar();dibujar()
+ // El historial del navegador conserva la pregunta vista incluso al recuperar el turno anterior.
+ const esperada=JSON.parse(primera)
+ if(browser)esperada.historia.preguntas=[...new Set([...esperada.historia.preguntas,g.id])]
  localStorage.setItem(clave,'{')
- ok(JSON.stringify(recuperar())===primera,'copia anterior')
+ ok(JSON.stringify(recuperar())===JSON.stringify(esperada),'copia anterior')
  g=recuperar();guardar()
  localStorage.setItem(clave,primera+' ')
  ok(!guardar()&&localStorage.getItem(clave)===primera+' ','conflicto entre pestañas')

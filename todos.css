@@ -124,3 +124,50 @@
 .equipoT:has(>:nth-child(2):last-child),.equipoT:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:620px){.tct .cabT{padding:6px 3px;gap:6px}.tct .cabT h2{font-size:clamp(21px,7vw,29px)}.tct .equipoT{grid-template-columns:repeat(2,minmax(0,1fr))}.tct .equipoT>.firmaT{padding:6px;font-size:14px}.tct .equipoT .insigniaT{width:30px}.tct .turnoT{padding-inline:12px}.relevoT{padding:0 0 14px}.tct .firmaT{min-width:0}.filaTodos>span .firmaT{padding:0}.tct .respuestaT button{min-height:42px}}
 @media(prefers-reduced-motion:reduce){.tct .cabT:after,.relevoT .turnoT .insigniaT{animation:none}}
+
+.modoT3{--luz:#acff96;--tono:#198663}
+.faseT-portada,.faseT-modos{--luz:#b9a2ff;--tono:#6842df}
+.tct.faseT-minas{padding:10px}
+.tct.faseT-minas .cabT{padding:3px;margin:6px auto}
+.faseT-minas .selloT{width:52px}
+.tct.faseT-minas .cabT h2{font-size:clamp(18px,3vw,30px)}
+.zonaM{display:grid;grid-template-columns:minmax(0,1fr) minmax(185px,25%);gap:14px;align-items:start}
+.zonaM aside{display:grid;justify-items:center;align-content:start}
+.zonaM .turnoT{margin:0 auto;padding:6px}
+.zonaM .turnoT .firmaT{font-size:20px}
+.zonaM .turnoT .insigniaT{width:36px}
+.zonaM .bombaTodos{width:82px;font-size:24px;margin:10px auto}
+.zonaM .filaTodos{margin:0;display:grid;width:100%;grid-template-columns:minmax(0,1fr)}
+.zonaM .filaTodos>span{justify-content:flex-start;padding:4px 8px}
+.tct .misionM{padding:8px 4px 12px}
+.tct .misionM h3{margin:0 auto 5px;font-size:clamp(16px,2vw,22px);line-height:1.14}
+.tct .campoMinas{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:6px;max-width:760px;width:100%;margin:auto}
+.tct .baldosa{position:relative;margin:0;padding:4px;max-width:100%;width:100%;min-width:0;border:1px solid #62739d;border-radius:12px;background:linear-gradient(#192540,#111a33);font:600 clamp(12px,1.15vw,15px)/1.08 Outfit,sans-serif;color:#eef5ff;overflow-wrap:anywhere;display:grid;justify-items:center;align-content:center;gap:3px;white-space:normal;box-shadow:inset 0 -3px #0003}
+.tct .baldosa:disabled{opacity:1;filter:none;cursor:default}
+.tct .baldosa:enabled:hover{border-color:var(--luz);box-shadow:inset 0 0 18px #73ffff36}
+.arteMina{display:grid;place-items:center;width:100%;height:clamp(46px,7.8vh,96px);color:#a9bded;font:700 25px Space,sans-serif}
+.arteMina>*{grid-area:1/1}
+.tct .arteMina img{width:100%;height:100%;max-height:clamp(46px,7.8vh,96px);object-fit:contain;margin:0}
+.arteMina:has(img) i{display:none}
+.tct .baldosa.segura{border-color:#7affbc;background:#0b6547}
+.tct .baldosa.mina{border-color:#ff6a80;background:#94213e}
+.tct .baldosa strong{position:absolute;right:3px;top:3px;font-size:16px;background:#080d25d9;padding:2px 5px;border-radius:6px}
+.segura.reciente{animation:aciertoM .5s}
+.mina.reciente:after{content:"✸";position:absolute;inset:0;display:grid;place-items:center;color:#ffda64;text-shadow:0 0 12px #ff3000;font-size:44px;animation:estallaM .8s both;pointer-events:none}
+@keyframes aciertoM{45%{transform:scale(.92);box-shadow:0 0 23px #74ffab}}
+@keyframes estallaM{0%{transform:scale(.2)}50%{transform:scale(1.8) rotate(35deg)}100%{transform:scale(2.2);opacity:0}}
+@media(max-width:720px){
+ .zonaM{display:flex;flex-direction:column-reverse;gap:6px}
+ .zonaM aside{display:grid;grid-template-columns:1fr auto;align-items:center;width:100%;gap:4px}
+ .zonaM .turnoT{gap:4px;margin:0 auto;padding:3px 6px}
+ .zonaM .turnoT .firmaT{font-size:16px}.zonaM .turnoT .insigniaT{width:26px}
+ .zonaM .bombaTodos{width:54px;font-size:15px;margin:0}
+ .zonaM .filaTodos{display:flex;grid-column:1/-1;gap:3px}
+ .zonaM .filaTodos>span{font-size:11px;padding:3px}
+ .zonaM .filaTodos .insigniaT{width:18px}
+ .tct .campoMinas{gap:3px}.tct .baldosa{font-size:clamp(10px,2.85vw,13px);padding:3px 1px;border-radius:8px}
+ .tct .arteMina,.tct .arteMina img{height:clamp(32px,10vw,56px);max-height:56px}
+ .tct .misionM small{font-size:10px;letter-spacing:0}
+ .tct.faseT-minas{padding:5px}
+}
+@media(prefers-reduced-motion:reduce){.mina.reciente:after{display:none}}
