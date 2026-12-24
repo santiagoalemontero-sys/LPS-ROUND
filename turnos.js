@@ -61,11 +61,13 @@ function nueva(nombres){
  g.historia=historiaLocal(g.vistas,[])
  return true
 }
-function candidatas(){
+function candidatas(recientes){
  const vistas=new Set(g.vistas),anteriores=new Set(g.historia.preguntas)
  const temasVistos=new Set(g.historia.preguntas.map(id=>buscarCarta(id).tema))
  const todas=g.mazos.flat()
- const nuevas=todas.filter(id=>!anteriores.has(id))
+ const ineditas=todas.filter(id=>!anteriores.has(id))
+ const globales=recientes?.size?ineditas.filter(id=>!recientes.has(id)):ineditas
+ const nuevas=globales.length?globales:ineditas
  const temasNuevos=nuevas.filter(id=>!temasVistos.has(buscarCarta(id).tema))
  const pendientes=todas.filter(id=>!vistas.has(id))
  return temasNuevos.length?temasNuevos:nuevas.length?nuevas:pendientes.length?pendientes:todas
@@ -74,10 +76,10 @@ function nivelesDisponibles(ids=candidatas()){
  if(!g.mazos.some(m=>m.length))return niveles.map((_,i)=>i)
  return [...new Set(ids.map(id=>buscarCarta(id).d))]
 }
-function tirar(){
+function tirar(recientes){
  if(g.fase!=='mesa')return
  if(!g.mazos.some(m=>m.length)){g.mazos=barajarBanco();g.ciclos++;g.completadas+=banco.length}
- const ids=candidatas(),libres=new Set(ids)
+ const ids=candidatas(recientes),libres=new Set(ids)
  const d=mezcla(nivelesDisponibles(ids))[0],mazo=g.mazos[d]
  let i=mazo.findLastIndex(id=>libres.has(id)&&buscarCarta(id).tema!==g.ultimoTema)
  if(i<0)i=mazo.findLastIndex(id=>libres.has(id))

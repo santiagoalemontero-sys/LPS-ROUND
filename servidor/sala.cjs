@@ -33,6 +33,10 @@ class Sala {
       j={nombre:nombre.trim(),perfil:{figura,paleta},token:randomBytes(32).toString('hex'),seq:0}
       js.push(j)
     }
+    if(!this.g&&Array.isArray(d.previas)){
+      const validas=d.previas.slice(0,m.total).filter(m.preguntaValida)
+      this.previas=[...new Set([...(this.previas||[]),...validas])]
+    }
     const anterior=j.socket
     j.socket=socket
     j.ausente=null
@@ -60,6 +64,10 @@ class Sala {
     const historia=this.g?.historia
     this.g=m.crear(this.jugadores.map(j=>j.nombre))
     if(historia)this.g.historia=historia
+    if(this.previas){
+      this.g.historia.preguntas=[...new Set([...this.g.historia.preguntas,...this.previas])]
+      delete this.previas
+    }
     this.g.ps.forEach((p,i)=>p.perfil=this.jugadores[i].perfil)
     this.resultado=null
     this.mensajes=[]
@@ -192,7 +200,11 @@ class Sala {
     }else{
       exigir(i===g.t)
       if(fase==='mesa'&&tipo==='tirar'){
-        m.tirar()
+        m.tirar(this.recientes)
+        if(this.recientes){
+          if(this.recientes.size>=m.total)this.recientes.clear()
+          this.recientes.add(g.id)
+        }
         // Ocho pasos de 75 ms y 420 ms para mostrar la cara antes de los 20 s.
         g.vencePregunta=ahora+21020;this.resultado=null
       }else if(fase==='mesa'&&tipo==='ataque')m.prepararAtaque()
@@ -275,7 +287,7 @@ class Sala {
       if(k>=0)s.resultado.misIntentos=propuestas[k]
     }
     if(g.fase==='todos'){s.evento=m.Todos.vista(g,i);return s}
-    if(g.auto)s.auto=g.auto
+    if(g.auto){s.auto=g.auto;s.refPregunta=g.id}
     if(g.fase==='fin'){s.estadisticas=g.ps;return s}
     if(g.fase==='modalidad')s.modos=this.modos()
     if(['mesa','dadoAtaque'].includes(g.fase)){

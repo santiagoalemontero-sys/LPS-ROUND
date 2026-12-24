@@ -9,6 +9,14 @@ const Todos=(()=>{
  const bancos=Object.values(bancoTodos)
  const juegos=bancos.map(b=>b.juego)
  const ficha=e=>bancos[e.juego].fichas[e.indice]
+ function aciertaFicha(e,valor){
+  const f=ficha(e),nombres=x=>[x.nombre,...x.alias,...equivalentesLPS(juegos[e.juego],x.nombre)]
+  const aceptadas=nombres(f)
+  if(aceptadas.some(x=>clave(x)===clave(valor)))return true
+  const otras=bancos[e.juego].fichas.filter(x=>x.nombre!==f.nombre).flatMap(nombres)
+  if(otras.some(x=>clave(x)===clave(valor)))return false
+  return coincideEscrita(valor,aceptadas,otras)
+ }
  const activos=e=>e.orden.filter(i=>e.vidas[i]>0)
  const disponibles=n=>n>=4?[0,1,2]:[1,2]
  let palabras,grupos
@@ -158,7 +166,7 @@ const Todos=(()=>{
    exigir(tipo==='paso'||tipo==='acierto')
    if(tipo==='paso'){
     exigir(!e.pasan.includes(i));e.pasan.push(i)
-   }else if([ficha(e).nombre,...ficha(e).alias].some(n=>clave(n)===clave(v))){
+   }else if(aciertaFicha(e,v)){
     puntos(s,i,11-e.n);cerrar(e,t,[i]);return
    }else{
     e.texto.push({i,v});e.vidas[i]=0;puntos(s,i,-3)

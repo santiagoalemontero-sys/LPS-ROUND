@@ -181,7 +181,7 @@ function lanzar(ataque=false){
 }
 function rivales(fn){return g.ps.filter(p=>p.i!==g.t).map(p=>boton(avatar(p.i)+nombre(p.i),fn+p.i+')')).join('')}
 function campo(t){
- return '<form id="respuesta"><input id="dato" required maxlength="90" autocomplete="off" '+(t==='number'?'type="password" inputmode="numeric" pattern="[0-9]{1,15}"':'')+' placeholder="Tu respuesta" aria-label="Respuesta"><button class="primario">Confirmar</button></form>'
+ return '<form id="respuesta"><input id="dato" required maxlength="90" autocomplete="off" '+(t==='number'?'type="password" inputmode="numeric" pattern="[0-9]{1,15}"':'')+' placeholder="'+(t==='number'?'Tu respuesta':'Español o inglés')+'" aria-label="Respuesta"><button class="primario">Confirmar</button></form>'
 }
 function apuesta(c){
  if(g.finalistas)return '<p>Desempate · El ganador avanza sin alterar los puntos.</p>'

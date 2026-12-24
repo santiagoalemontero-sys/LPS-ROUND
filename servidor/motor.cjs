@@ -15,7 +15,7 @@ module.exports = vm.runInContext(`({
   Todos, carta, tirar, pasar, finalizar, resolver, resolverFinal, rondaFinal, consumir, disponible, premio,
   prepararAtaque, seleccionarRival, cancelarAtaque, elegirModo, tirarAtaque, elegirTema,
   juegosDe, mezcla, nivelesDisponibles, puntos, niveles, modos, variantes, temas, norm, acepta, evaluarRespuesta, coincideNombre, perfilValido,
-  total: banco.length, fondos: galeriaLPS.fondos,
+  preguntaValida:id=>typeof id==="string"&&porId.has(id),total: banco.length, fondos: galeriaLPS.fondos,
   foto(tema, nombre) {
     const tabla = galeriaLPS.imagenes[temas.indexOf(tema)]
     const clave = norm(nombre).replace(/[^a-z0-9]/g,'')

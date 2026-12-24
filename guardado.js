@@ -205,6 +205,9 @@ function leerEstado(texto){
     s.mazos=s.mazos.map(mezcla)
    }
    s.porNivel=banco.length/4
+   if(Array.isArray(s.historia?.preguntas)&&typeof window!=='undefined'){
+    s.historia.preguntas=[...new Set([...s.historia.preguntas,...historiaLocal([],[]).preguntas])]
+   }
    if(!s.historia){
     const quedan=new Set(s.mazos.flat())
     const jugadas=banco.filter(c=>!quedan.has(c.id)||s.ciclos>0&&Number(c.id.split('-')[1])<antes).map(c=>c.id)

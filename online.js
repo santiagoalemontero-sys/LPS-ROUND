@@ -117,7 +117,22 @@ function pedir(evento,datos,hecho){
     hecho?.(r)
   })
 }
+// El banco local comparte sólo identificadores con las salas. Nunca se envían respuestas.
+const historialRed='lps-round-dados-v1-historia'
+function previasRed(id){
+ try{
+  const h=JSON.parse(localStorage.getItem(historialRed)||'{}')
+  const previas=Array.isArray(h.preguntas)?h.preguntas.filter(x=>typeof x==='string'&&/^[0-3]-[0-9]{1,5}$/.test(x)):[]
+  if(id&&!previas.includes(id)){
+   if(!h.preguntas)h.brawlhalla={preguntasAnteriores:[],variantesAnteriores:[],manualAnterior:false}
+   h.preguntas=[...previas,id]
+   localStorage.setItem(historialRed,JSON.stringify(h))
+  }
+  return previas
+ }catch{return []}
+}
 function entrar(datos){
+  if(!datos.token)datos={...datos,previas:previasRed()}
   if(datos.token){
     let copia=respaldoLocal?.codigo===datos.codigo?respaldoLocal.copia:null
     try{copia??=sessionStorage.getItem(nombreSala(datos.codigo)+'-copia')}catch{}
@@ -198,6 +213,7 @@ function tablero(){
 const descripciones=['Dos números secretos · 20 s','Identidades privadas · 3 intentos','Por turnos · 25 s sin repetir','Consigna libre · Decide un árbitro']
 let pendiente
 function recibir(nuevo){
+  if(nuevo.refPregunta)previasRed(nuevo.refPregunta)
   if(!s)delta=nuevo.ahora-Date.now()
   const b=$('.dado')
   const d=nuevo.fase==='pregunta'?nuevo.carta.d:nuevo.fase==='temas'?nuevo.ataque:null
@@ -228,7 +244,7 @@ function panel(){
     case 'dadoAtaque':return '<h2>'+esc(s.modo)+'</h2>'+dadoRed(true)+'<p>Si ganás, sumás 5 o 10 puntos. Solo perdés 15 si te gana tu rival. Empatar vale cero.</p>'+(propio?volver:espera)
     case 'temas':return '<h2>Elegí el juego</h2><div class="grid mazos">'+s.temas.map((t,i)=>'<button data-tipo="tema" data-valor="'+i+'" '+(propio?'':'disabled')+'><img loading="lazy" alt="" src="'+esc(portadas[s.fondos[i]]||s.fondos[i])+'">'+esc(t)+'</button>').join('')+'</div>'
     case 'pregunta':return (s.pista?'<p class="pista">💡 '+esc(s.pista)+'</p>':'')+
-      (s.opciones?grupo(s.opciones.map(x=>propio?btn('opcion',x,x):'<article>'+esc(x)+'</article>')):propio?campo('responder','Confirmar','Tu respuesta',false,250):espera)+
+      (s.opciones?grupo(s.opciones.map(x=>propio?btn('opcion',x,x):'<article>'+esc(x)+'</article>')):propio?campo('responder','Confirmar','Español o inglés',false,250):espera)+
       (propio?'<div class="poderes">'+['Pista','Doble','Triple','50/50'].map((x,i)=>s.poderes[i%3]&&(i!==3||s.opciones)?btn('poder',x+' · '+s.stock[i%3],i):'').join('')+'</div>':'')
     case 'numero':return (participa?(s.enviado?'<p class="guardada">✓ Respuesta guardada. Esperando al rival.</p>':campo('numero','Confirmar','Entero de 0 a 99999',true,5)):'<p>Respuestas ocultas hasta el cierre.</p>')+(s.anterior?'<h3>Empate · Ronda anterior</h3>'+resultado(s.anterior):'')
     case 'privado':return (participa?'<small>Solo vos ves tu identidad</small><h2>'+esc(s.identidad)+'</h2>'+(s.retrato?'<img class="fotoRed" alt="" src="galeria/'+esc(s.retrato)+'">':'')+'<p class="vidas">Intentos restantes · '+s.intentos+' <span aria-hidden="true">'+'◆'.repeat(s.intentos)+'◇'.repeat(3-s.intentos)+'</span></p>'+(s.intentos?campo('adivinar','Adivinar','Personaje del rival'):'<p>Sin intentos. Esperando a tu rival.</p>'):'<p>Identidades privadas</p>')+charla()

@@ -35,7 +35,7 @@ function validar(){
 validar()
 
 // Los alias conocidos tienen prioridad. La tolerancia de una letra solo se
-// aplica a nombres del repertorio, nunca a cifras, ediciones ni opciones.
+// aplica a palabras suficientemente largas, nunca a cifras ni opciones.
 const formaNombre=s=>norm(s).replace(/[’' ._‐‑–-]/g,'')
 const variantesNombre=[
  ['Alphys','Alphis','Alfys','Alfis'],['Undyne','Undine'],['Papyrus','Papirus'],
@@ -57,16 +57,22 @@ function unaErrata(a,b){
  return a.slice(i+1)===b.slice(i+1)||
   (a[i]===b[i+1]&&b[i]===a[i+1]&&a.slice(i+2)===b.slice(i+2))
 }
+// Tolerancia para escritura libre. Las opciones, cantidades y códigos son exactos.
+const vocabularioEscrito=new Set([...identidadesBanco,...banco.filter(c=>!c.opciones).flatMap(c=>c.respuestas.map(canonNombre))])
+function coincideEscrita(valor,objetivos,otros=[]){
+ const a=canonNombre(valor),aceptadas=new Set(objetivos.map(canonNombre))
+ if(!a)return false
+ if(aceptadas.has(a)&&/^[a-z]+$/.test(a))return true
+ if(a.length<4||!/^[a-z]+$/.test(a)||respuestasBanco.has(a)||identidadesBanco.has(a))return false
+ if(![...aceptadas].some(b=>b.length>=5&&/^[a-z]+$/.test(b)&&unaErrata(a,b)))return false
+ for(const b of vocabularioEscrito)if(!aceptadas.has(b)&&unaErrata(a,b))return false
+ return !otros.some(x=>{const b=canonNombre(x);return !aceptadas.has(b)&&(a===b||unaErrata(a,b))})
+}
 function coincideNombre(valor,objetivo){
- const a=canonNombre(valor),b=canonNombre(objetivo)
- if(!a||!b||!/[a-z]/.test(b)||/[^a-z]/.test(a+b))return false
- if(a===b)return true
- if(!identidadesBanco.has(b)||b.length<6||a.length<5||respuestasBanco.has(a)||identidadesBanco.has(a)||!unaErrata(a,b))return false
- for(const otro of identidadesBanco)if(otro!==b&&unaErrata(a,otro))return false
- return true
+ return coincideEscrita(valor,[objetivo])
 }
 function evaluarRespuesta(c,valor){
  if(acepta(c.respuestas,valor))return norm(valor)===norm(c.respuestas[0])?'exacta':'variante'
- if(!c.opciones&&c.respuestas.some(r=>coincideNombre(valor,r)))return 'variante'
+ if(!c.opciones&&!/\d/.test(c.respuestas[0])&&coincideEscrita(valor,c.respuestas))return 'variante'
  return 'incorrecta'
 }

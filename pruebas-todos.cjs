@@ -295,3 +295,33 @@ test('Local permite continuar una vez por balance, incluso con confirmaciones an
   assert.equal(s.fase,'mesa');assert(!s.evento)
  }
 })
+
+test('El dado combina historiales de navegadores y prioriza las inéditas del servidor',()=>{
+ const a=new Sala('MEMORIA1')
+ const ids=vm.runInContext('banco.map(c=>c.id)',ctx)
+ const [x,y]=ids.splice(0,2)
+ a.unir({},{...perfil(0),previas:ids.slice(0,1500)})
+ a.unir({},{...perfil(1),previas:[...ids.slice(1500),'no-existe',null]})
+ a.recientes=new Set([x])
+ a.iniciar()
+ assert.equal(a.g.historia.preguntas.length,m.total-2)
+ jugar(a,0,'tirar')
+ assert.equal(a.g.id,y)
+ assert(a.recientes.has(y))
+ a.reloj(a.g.vencePregunta)
+ assert.equal(a.vista(a.jugadores[0]).refPregunta,y)
+ jugar(a,0,'pasar');jugar(a,1,'tirar')
+ assert.equal(a.g.id,x)
+})
+test('Español, inglés y erratas acotadas sin confundir códigos ni nombres',()=>{
+ const banco=vm.runInContext('banco',ctx)
+ const evaluar=(r,s)=>m.evaluarRespuesta(banco.find(c=>!c.opciones&&c.respuestas[0]===r),s)
+ for(const [r,s] of [['Escudo','shield'],['Escudo','sheild'],['Escudo','escuddo'],['Pólvora','gunpowder'],['Balón','ball'],['Cama','bed'],['Guitarra','guitar']])assert.equal(evaluar(r,s),'variante',s)
+ for(const [r,s] of [['Escudo','shald'],['Cama','cana'],['DCM','DMC'],['Guitarra','gtrra']])assert.equal(evaluar(r,s),'incorrecta',s)
+ assert.equal(m.evaluarRespuesta({respuestas:['16','sixteen']},'sixten'),'incorrecta')
+ assert.equal(m.evaluarRespuesta({respuestas:['Escudo'],opciones:['Escudo','Espada']},'Escuddo'),'incorrecta')
+ const a=evento(2,2,2),e=a.g.evento
+ e.indice=47
+ act(a,0,'acierto','Wither Skelton')
+ assert.equal(e.paso,'balance')
+})

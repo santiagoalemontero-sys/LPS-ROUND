@@ -14,6 +14,8 @@ function crearServidor(secreto=process.env.SALAS_SECRET){
   const app=express()
   const http=createServer(app)
   const salas=new Map()
+  // Compartido por las salas activas de este servidor. No forma parte del respaldo.
+  const recientes=new Set()
   app.disable('x-powered-by')
   app.get('/salud',(_,res)=>res.json({ok:true,recuperacion:!!respaldo}))
   // Una lectura por imagen incluso cuando toda la sala pide la misma carta.
@@ -115,6 +117,7 @@ function crearServidor(secreto=process.env.SALAS_SECRET){
       }
       if(!nueva)throw Object.assign(new Error('La sala no está activa. Si estaban jugando, pedile a otro jugador que vuelva desde su pestaña original. Si no se recupera, creen una sala nueva.'),{motivo:'ausente'})
       if(nueva.reloj())emitir(nueva)
+      if(!nueva.recientes)Object.defineProperty(nueva,'recientes',{value:recientes})
       jugador=nueva.unir(socket,d)
       sala=nueva
       salas.set(sala.codigo,sala)

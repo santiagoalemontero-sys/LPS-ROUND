@@ -55,22 +55,28 @@ La ruleta elige entre Bomb Party, 10 Pistas e Impostor (desde cuatro jugadores).
 
 [Ver reglas, cobertura y pruebas](INFORME-TODOS.md)
 
+## Historial y respuestas
+
+Al formar una sala se combinan los identificadores de preguntas vistas en los navegadores participantes. Se priorizan las inéditas para el grupo y, entre ellas, las que no salieron en otras salas del mismo proceso del servidor. Reiniciar Render vacía esa memoria compartida. El historial del navegador se conserva entre partidas en el mismo sitio con almacenamiento habilitado. Las preguntas online se guardan en el navegador al mostrar el resultado.
+
+Se admiten equivalencias en español e inglés definidas en idiomas.js y en el banco. Para respuestas escritas de cinco letras o más se admite una errata simple o dos letras contiguas invertidas si no hay ambigüedad. Las cantidades y los códigos deben ser exactos.
+
 ## Dado normal
 
 Tenés 20 segundos para confirmar cada respuesta desde que aparece la pregunta. La pausa detiene ambos relojes. Los comodines y las recargas no reinician el plazo. Si se acaba, se registra un error con cero puntos y se muestra la respuesta correcta. El límite no afecta a los ataques ni a los desempates.
 
 Al cerrar una pregunta se comparan la respuesta enviada y la correcta. Las respuestas escritas admiten alias como Alphis para Alphys y una errata en nombres del repertorio de al menos seis letras cuando la coincidencia es única. Se mantienen exactas las opciones y las cifras. En Quién es Quién, al final cada participante ve sus propios intentos junto a la identidad rival.
 
-El banco tiene 3400 preguntas, 850 por dificultad. La ronda 21 agrega 100 preguntas de parejas repartidas entre los once temas prioritarios. El dado sortea entre los niveles que tienen contenido inédito. Primero aparecen los temas nunca jugados y después las demás preguntas nuevas. Una vez agotadas, continúa la rotación sin límite de turnos. Las ampliaciones se incorporan a las partidas en curso.
+El banco tiene 3500 preguntas, 875 por dificultad. La ronda 22 agrega 100 preguntas repartidas entre los once temas prioritarios. El dado sortea entre los niveles que tienen contenido inédito. Primero aparecen los temas nunca jugados y después las demás preguntas nuevas. Una vez agotadas, continúa la rotación sin límite de turnos. Las ampliaciones se incorporan a las partidas en curso.
 
 El navegador conserva el historial entre partidas mientras el almacenamiento local esté habilitado y no se borren los datos. En cada modalidad de duelo se ofrecen primero juegos que nadie eligió antes y luego los que tienen variantes sin estrenar. Al elegir un juego se priorizan sus variantes inéditas. Mentiroso recuerda los juegos elegidos y permite repetirlos.
 
 | Dificultad | Premio base | Pista | 50/50 | Opción múltiple | Escritas |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Fácil | 1 | 1 | 1 | 610 | 240 |
-| Normal | 3 | 2 | 2 | 571 | 279 |
-| Difícil | 5 | 4 | 3 | 511 | 339 |
-| Imposible | 10 | 8 | 7 | 427 | 423 |
+| Fácil | 1 | 1 | 1 | 628 | 247 |
+| Normal | 3 | 2 | 2 | 590 | 285 |
+| Difícil | 5 | 4 | 3 | 530 | 345 |
+| Imposible | 10 | 8 | 7 | 446 | 429 |
 
 Después de leer la pregunta podés gastar un multiplicador y una ayuda. Tenés siete dobles, siete triples y diez ayudas. En opción múltiple podés elegir entre una pista y descartar dos respuestas incorrectas con el 50/50. En las escritas solo hay pista. Ambas ayudas bloquean el uso de cualquiera de las dos en tu próxima pregunta individual. Los turnos ajenos y los duelos no afectan ese bloqueo.
 

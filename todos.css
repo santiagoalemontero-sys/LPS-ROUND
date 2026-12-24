@@ -5,7 +5,7 @@
 .tct form{display:flex;justify-content:center;flex-wrap:wrap;align-items:center}
 .tct input{width:min(340px,95%);font-size:17px}
 .filaTodos{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;margin:10px auto}
-.filaTodos span,.tct li{border:1px solid #ffffff25;border-radius:12px;background:#14182eee;padding:.45em .8em}
+.filaTodos>span,.tct li{border:1px solid #ffffff25;border-radius:12px;background:#14182eee;padding:.45em .8em}
 .filaTodos .activo{color:var(--luz);border-color:currentColor}
 .filaTodos .fuera{opacity:.6;text-decoration:line-through}
 .tct ol{margin:8px auto;padding-left:0;max-width:540px;text-align:left;list-style-position:inside}
@@ -29,3 +29,98 @@
 @keyframes latidoTodos{to{transform:scale(1.08);color:#ff996e}}
 @media(max-width:600px){.dosTodos{grid-template-columns:1fr}.silueta{width:48px}.tct li{font-size:14px}.tct h2{font-size:22px}}
 @media(prefers-reduced-motion:reduce){.tct *{animation-duration:.01s!important}}
+/* Arena compartida por el modo local y las salas */
+.panel:has(>.tct){padding:clamp(6px,1vw,14px);background:#101027;border:1px solid #918aff45}
+.tct{--luz:#b9a2ff;--tono:#6842df;isolation:isolate;position:relative;border-radius:19px;overflow:hidden;max-width:1050px;padding:clamp(12px,2vw,26px);font-family:Outfit,sans-serif;background:radial-gradient(ellipse at 50% 0%,color-mix(in srgb,var(--tono) 42%,transparent),transparent 70%),linear-gradient(150deg,#141933,#0c1023);box-shadow:inset 0 0 0 1px #ffffff16}
+.modoT0{--luz:#ff94cb;--tono:#a32877}
+.modoT1{--luz:#ffcf79;--tono:#c34a27}
+.modoT2{--luz:#75f7eb;--tono:#076b94}
+.tct:before,.tct:after{content:"";pointer-events:none;position:absolute;inset:0;z-index:-1}
+.tct:before{background-image:linear-gradient(#b7cfff12 1px,transparent 1px),linear-gradient(90deg,#b7cfff12 1px,transparent 1px);background-size:36px 36px;mask-image:linear-gradient(90deg,#000,transparent 46%,#000)}
+.tct:after{background:radial-gradient(circle at 12px 20px,var(--luz) 1px,transparent 1.6px) 0 0/109px 117px,radial-gradient(circle at 33px 64px,white 1px,transparent 1.6px) 0 0/153px 101px;opacity:.28;animation:polvoT 24s linear infinite}
+.tct small,.tct .barraT{font:700 12px/1.3 Space,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--luz)}
+.barraT,.barraT span,.cabT,.firmaT,.turnoT,.respuestaT,.equipoT,.retoT,.rankingT li{display:flex;align-items:center;justify-content:center;gap:10px}
+.tct .barraT{justify-content:space-between;border-bottom:1px solid #ffffff24;padding-bottom:13px;color:#dddff5;letter-spacing:.04em}
+.barraT b{color:var(--luz)}
+.barraT i{height:6px;width:19px;transform:skew(-20deg);background:#ffffff30}
+.barraT .hechoT{background:var(--luz);box-shadow:0 0 10px var(--tono)}
+.cabT{margin:14px auto;text-align:left;gap:14px}
+.tct .cabT h2,.introT h1{font:900 clamp(30px,5vw,56px)/1 Outfit,sans-serif;letter-spacing:-.045em;text-transform:uppercase;margin:2px 0;color:#fff;text-shadow:0 4px var(--tono)}
+.selloT{flex:none;width:clamp(60px,8vw,86px);color:var(--luz);filter:drop-shadow(0 5px 12px var(--tono));animation:flotarT 3.5s ease-in-out infinite}
+.chispaT{transform-origin:75px 17px;animation:chispaT .5s infinite alternate}
+.introT{padding:5% 0}
+.introT .selloT{width:110px}
+.tct .introT h1{font-size:clamp(34px,6vw,72px);margin:18px auto 32px;text-wrap:balance}
+.introT em{color:var(--luz)}
+.equipoT,.respuestaT,.turnoT{flex-wrap:wrap}
+.firmaT{display:inline-flex;vertical-align:middle;gap:7px;color:var(--tinta);max-width:100%;min-width:0;line-height:1.15}
+.firmaT b{min-width:0;overflow-wrap:anywhere;letter-spacing:0}
+.insigniaT{display:grid;place-items:center;flex:none;width:32px;aspect-ratio:1;background:linear-gradient(145deg,color-mix(in srgb,var(--tinta) 24%,#101427),#090e22);border:1px solid var(--tinta);border-radius:35%;box-shadow:inset 0 2px #ffffff26,0 0 14px color-mix(in srgb,var(--tinta) 19%,transparent)}
+.tct .insigniaT svg{display:block;width:86%;height:auto;margin:0}
+.filaTodos>span,.equipoT>.firmaT{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 10px;border:1px solid #ffffff24;border-radius:14px;background:#10132ddd;max-width:100%;flex-wrap:wrap}
+.filaTodos .activo{border-color:var(--tinta);box-shadow:0 0 16px color-mix(in srgb,var(--tinta) 24%,transparent)}
+.filaTodos .fuera{opacity:.56;filter:grayscale(.7)}
+.vidasT{color:#ff789b;letter-spacing:2px}
+.turnoT{width:fit-content;max-width:100%;margin:16px auto;padding:9px clamp(12px,3vw,36px);background:linear-gradient(110deg,#0c1025d9,color-mix(in srgb,var(--tinta) 14%,#0e132a),#0c1025d9);border-block:1px solid color-mix(in srgb,var(--tinta) 55%,transparent);border-radius:18px;animation:subirT .32s ease-out}
+.turnoT .firmaT{font:700 clamp(21px,3vw,34px)/1.12 Space,sans-serif}
+.turnoT .insigniaT,.equipoT .insigniaT{width:clamp(42px,6vw,60px)}
+.turnoT small{color:#eceaff}
+.tct button[data-tct=abrir],.tct button[data-tct=listo],.tct button[data-tct=continuar],.tct form .primario{background:linear-gradient(120deg,#fff,var(--luz));color:#11142a;border:0;font-weight:800;box-shadow:0 5px 0 var(--tono)}
+.tct button[data-tct=votar]{background:#111630}
+.tct button:focus-visible{outline:3px solid var(--luz);outline-offset:3px}
+.tct .disco{width:min(440px,90%);margin:22px auto}
+.disco:before{content:"✦";position:absolute;inset:43%;border-radius:50%;background:#171733;color:var(--luz);border:2px solid currentColor;display:grid;place-items:center;font-size:clamp(16px,4vw,30px);z-index:1}
+.retoT{margin:18px auto 6px;gap:clamp(18px,5vw,56px)}
+.retoT h1{font:900 clamp(68px,11vw,122px)/1 Outfit,sans-serif;letter-spacing:.05em;margin:0;color:#fff;text-shadow:0 5px var(--tono),0 0 28px #ff984861}
+.tct .bombaTodos{--anillo:var(--luz);position:relative;isolation:isolate;display:grid;place-items:center;aspect-ratio:1;width:clamp(88px,13vw,138px);background:conic-gradient(var(--anillo) var(--resto,100%),#ffffff20 0);color:#fff;border-radius:50%;font:700 clamp(23px,4vw,36px)/1 Space,sans-serif;animation:none;font-variant-numeric:tabular-nums}
+.bombaTodos:before{content:"";position:absolute;inset:6px;background:#13152b;border-radius:50%;z-index:-1}
+.tct .urgenteT{--anillo:#ff547b;animation:latidoTodos .4s infinite alternate}
+.dosTodos{gap:12px;grid-template-columns:minmax(150px,1fr) minmax(0,2fr);max-width:800px;margin:12px auto}
+.misterioT{padding:14px 4px;border:1px solid #81eaff42;border-radius:20px;background:repeating-linear-gradient(0deg,#a6fcff0b 0 2px,transparent 2px 6px),radial-gradient(ellipse,#19778777,#0c1127)}
+.misterioT .silueta{margin:12px auto;filter:drop-shadow(0 0 12px #5ef0ea99)}
+.tct .ocultaT{color:#878fae;background:#090e2259;padding-block:4px}
+.tct .nuevaT{border-color:var(--luz);background:#113244;animation:subirT .28s both}
+.respuestaT{max-width:800px;margin:6px auto;background:#0c1024b8;border-radius:14px;padding:6px 12px;gap:4px}
+.respuestaT>.firmaT{margin-right:auto}
+.respuestaT form{flex-basis:100%}
+.tct .rankingT{list-style:none;max-width:630px}
+.tct .rankingT li{justify-content:flex-start;padding:8px 12px;animation:subirT .35s both}
+.rankingT li:first-child{border-color:#fed36d;background:linear-gradient(120deg,#543e29,#161832)}
+.rankingT li>b{color:#ffda81;font-family:Space,sans-serif}
+.rankingT strong{margin-left:auto;color:#80ffcb;white-space:nowrap}
+.rankingT .pierdeT{color:#ff97ac}
+.rankingT small{color:#dfe1ff;letter-spacing:0;white-space:nowrap}
+@keyframes subirT{from{transform:translateY(10px);opacity:.2}}
+@keyframes polvoT{to{background-position:109px -117px,-153px -101px}}
+@keyframes flotarT{50%{transform:translateY(-4px) rotate(-4deg)}}
+@keyframes chispaT{to{transform:rotate(50deg) scale(.7)}}
+@media(max-width:620px){
+ .tct .barraT{font-size:10px;gap:3px}.barraT i{display:none}
+ .tct .filaTodos{gap:5px}.filaTodos>span{font-size:13px;padding:5px 7px}
+ .tct .firmaT{gap:5px}.insigniaT{width:26px}
+ .cabT{margin:10px auto}.cabT small{font-size:10px}
+ .tct .dosTodos{grid-template-columns:1fr;gap:3px}
+ .misterioT{display:flex;align-items:center;justify-content:space-evenly;padding:4px}.misterioT .silueta{margin:2px}
+ .tct .rankingT li{font-size:14px;padding:7px 6px;gap:6px}
+ .tct .rankingT small{font-size:10px}
+ .respuestaT{padding:5px}.tct .respuestaT button{font-size:12px;margin:2px;padding:10px}
+ .tct .disco span{font-size:clamp(9px,2.7vw,13px);padding-left:9%}
+}
+@media(prefers-reduced-motion:reduce){.tct,.tct *,.tct:after{animation-iteration-count:1!important;animation-duration:.01ms!important;transition:none!important}}
+
+.tct .cabT{isolation:isolate;position:relative;border-radius:16px;overflow:hidden;padding:14px 8px;background:linear-gradient(105deg,#10142d80,#0f1126b5,#10142d80);border:1px solid #ffffff20}
+.tct .cabT .fondoT{position:absolute;inset:0;z-index:-2;width:100%;height:100%;max-width:none;max-height:none;margin:0;object-fit:cover;opacity:.57;mask-image:linear-gradient(90deg,#000,#0002 39%,#0002 61%,#000)}
+.tct .cabT:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,transparent 40%,#ffffff12 50%,transparent 60%);background-size:280% 100%;animation:brilloT 6s ease-in-out infinite}
+@keyframes brilloT{0%,35%{background-position:100% 0}80%,100%{background-position:0 0}}
+.tct .dosTodos ol{display:flex;flex-wrap:wrap;gap:5px}
+.tct .dosTodos li{margin:0;flex:1 0 100%}
+.tct .dosTodos .ocultaT{flex:0 0 29px;list-style:none;padding:6px 0;text-align:center;font:700 12px Space,sans-serif;border-radius:7px}
+.relevoT{padding:18px 0 26px}
+.relevoT .turnoT{flex-direction:column;padding:22px 42px;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--tinta) 14%,#101128),#10132a);box-shadow:0 12px 40px #0004}
+.relevoT .turnoT .insigniaT{width:84px;animation:flotarT 3s infinite ease-in-out}
+.relevoT .turnoT .firmaT{flex-direction:column;margin-top:6px}
+.tct .firmaT b{color:var(--tinta)}
+.tct .equipoT{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:680px;margin:auto}
+.equipoT:has(>:nth-child(2):last-child),.equipoT:has(>:nth-child(4):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:620px){.tct .cabT{padding:6px 3px;gap:6px}.tct .cabT h2{font-size:clamp(21px,7vw,29px)}.tct .equipoT{grid-template-columns:repeat(2,minmax(0,1fr))}.tct .equipoT>.firmaT{padding:6px;font-size:14px}.tct .equipoT .insigniaT{width:30px}.tct .turnoT{padding-inline:12px}.relevoT{padding:0 0 14px}.tct .firmaT{min-width:0}.filaTodos>span .firmaT{padding:0}.tct .respuestaT button{min-height:42px}}
+@media(prefers-reduced-motion:reduce){.tct .cabT:after,.relevoT .turnoT .insigniaT{animation:none}}
