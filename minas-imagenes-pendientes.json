@@ -922,5 +922,110 @@
     "juego": "Jujutsu Kaisen",
     "rutaSugerida": "galeria/22/todos_u11-40.webp",
     "estado": "solo local"
+  },
+  {
+    "id": "minas-9-51",
+    "nombre": "Nappa",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-51.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-52",
+    "nombre": "Rey Vegeta",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-52.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-53",
+    "nombre": "Tarble",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-53.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-54",
+    "nombre": "Broly",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-54.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-55",
+    "nombre": "Paragus",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-55.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-56",
+    "nombre": "Cabba",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-56.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-57",
+    "nombre": "Caulifla",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-57.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-58",
+    "nombre": "Kale",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-58.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-59",
+    "nombre": "Gine",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-59.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-60",
+    "nombre": "Tora",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-60.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-61",
+    "nombre": "Fasha",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-61.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-62",
+    "nombre": "Borgos",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-62.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-63",
+    "nombre": "Shugesh",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-63.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-64",
+    "nombre": "Turles",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-64.webp",
+    "estado": "pendiente"
+  },
+  {
+    "id": "minas-9-65",
+    "nombre": "Beets",
+    "juego": "Dragon Ball",
+    "rutaSugerida": "galeria/13/minas-65.webp",
+    "estado": "pendiente"
   }
 ]

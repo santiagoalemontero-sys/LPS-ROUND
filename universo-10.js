@@ -11,16 +11,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4383.webp",
    "pistas": [
-    "Una travesura con pintura afecta a un monumento de la aldea.",
-    "Comparte grupo con Minato Namikaze en «Jinchūriki de Kurama, incluidos los que recibieron la mitad de su chakra».",
-    "Le gusta comer ramen.",
-    "¿Quién cumple años el 10 de octubre?",
-    "Otra coincidencia con Sasuke Uchiha en «Miembros originales del equipo 7 con su instructor».",
-    "Sus vocales en orden son A · U · O · U · U · A · I.",
-    "Otra coincidencia con Neji Hyuga en «Miembros de la misión de rescate de Sasuke que salieron juntos de Konoha bajo el mando de Shikamaru».",
-    "Jinchūriki del zorro de nueve colas y séptimo Hokage.",
-    "Así se escribe: N _ R _ T _ U _ U _ A _ _.",
-    "Comienza con «NA» y termina en «I»."
+    "Busqué llamar la atención para dejar de sentirme invisible.",
+    "Crecí sin mis padres en una aldea ninja.",
+    "Mis travesuras solían terminar con un castigo en la Academia.",
+    "Un maestro me defendió de un ataque con un shuriken gigante.",
+    "Formé equipo con dos compañeros bajo el mando de Kakashi.",
+    "Mi padrino me enseñó a concentrar chakra giratorio en una mano.",
+    "Desarrollé una técnica de viento con forma de shuriken.",
+    "Compartí mi cuerpo con Kurama desde mi nacimiento.",
+    "Cumplí mi sueño de convertirme en el Séptimo Hokage.",
+    "Así se escribe en la ficha. N _ R _ T _  /  _ Z _ M _ K _."
    ]
   },
   {
@@ -33,16 +33,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4411.webp",
    "pistas": [
-    "Rompe un lazo de amistad en el Valle del Fin.",
-    "Comparte grupo con Sakura Haruno en «Miembros originales del equipo 7 con su instructor».",
+    "Un hecho de mi infancia me llevó a abandonar a mis compañeros.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Es miembro del equipo 7.",
-    "¿Quién cumple años el 23 de julio?",
+    "Rompe un lazo de amistad en el Valle del Fin.",
+    "El nombre tiene 12 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Sakura Haruno en «Miembros originales del equipo 7 con su instructor».",
     "Otra coincidencia con Itachi Uchiha en «Uchiha de nacimiento».",
-    "Sus vocales en orden son A · U · E · U · I · A.",
-    "Tiene 12 caracteres alfanuméricos y termina en «A».",
+    "¿Quién cumple años el 23 de julio?",
     "Hermano menor de Itachi que usa el Chidori.",
-    "Así se escribe: S _ S _ K _ U _ H _ H _.",
-    "Comienza con «SA» y termina en «A»."
+    "Así se escribe en la ficha. S _ S _ K _  /  _ C _ I _ _."
    ]
   },
   {
@@ -55,16 +55,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4406.webp",
    "pistas": [
-    "Libera un sello acumulado en la frente durante la guerra.",
-    "Comparte grupo con Kakashi Hatake en «Miembros originales del equipo 7 con su instructor».",
+    "Me propuse dejar de mirar a mis compañeros desde atrás.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Se forma en medicina.",
+    "Libera un sello acumulado en la frente durante la guerra.",
+    "El nombre tiene 12 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Kakashi Hatake en «Miembros originales del equipo 7 con su instructor».",
     "¿Quién cumple años el 28 de marzo?",
-    "A diferencia de Choji Akimichi, queda fuera de «Miembros del equipo 10 de Asuma con su instructor».",
-    "Sus vocales en orden son A · U · A · A · U · O.",
-    "Tiene 12 caracteres alfanuméricos y termina en «O».",
+    "Las vocales del nombre, en orden, son A · U · A · A · U · O.",
     "Discípula de Tsunade de pelo rosado.",
-    "Así se escribe: S _ K _ R _ H _ R _ N _.",
-    "Comienza con «SA» y termina en «O»."
+    "Así se escribe en la ficha. S _ K _ R _  /  _ A _ U _ _."
    ]
   },
   {
@@ -77,16 +77,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4355.webp",
    "pistas": [
-    "Llega tarde a la prueba de los cascabeles.",
-    "Comparte grupo con Naruto Uzumaki en «Miembros originales del equipo 7 con su instructor».",
+    "Mis pérdidas me enseñaron a valorar el trabajo en grupo.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Fue maestro del equipo 7.",
-    "¿Quién cumple años el 15 de septiembre?",
+    "Llega tarde a la prueba de los cascabeles.",
+    "El nombre tiene 13 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Naruto Uzumaki en «Miembros originales del equipo 7 con su instructor».",
     "Otra coincidencia con Tobirama Senju en «Los siete primeros Hokage».",
-    "Sus vocales en orden son A · A · I · A · A · E.",
-    "Tiene 13 caracteres alfanuméricos y termina en «E».",
+    "¿Quién cumple años el 15 de septiembre?",
     "Ninja que cubre su rostro y copia técnicas.",
-    "Así se escribe: K _ K _ S _ I _ A _ A _ _.",
-    "Comienza con «KA» y termina en «E»."
+    "Así se escribe en la ficha. K _ K _ S _ I  /  H _ T _ K _."
    ]
   },
   {
@@ -96,16 +96,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/naruto__sai.webp",
    "pistas": [
-    "Lleva un libro ilustrado relacionado con su hermano.",
-    "A diferencia de Tobirama Senju, queda fuera de «Los siete primeros Hokage».",
+    "Aprendí a expresar sentimientos después de una formación muy estricta.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Se integra al equipo de Yamato.",
+    "Lleva un libro ilustrado relacionado con su hermano.",
+    "El nombre tiene 3 letras o cifras y 3 son distintas.",
     "¿Quién materializa animales dibujados con tinta?",
-    "Sus vocales en orden son A · I.",
-    "Tiene 3 caracteres alfanuméricos y termina en «I».",
-    "La inicial es la «S».",
+    "Las vocales del nombre, en orden, son A · I.",
+    "La inicial es «S».",
     "Da vida a dibujos de tinta.",
-    "Así se escribe: S _ _.",
-    "Sus iniciales empiezan por S y termina en I."
+    "Así se escribe en la ficha. S _ _."
    ]
   },
   {
@@ -117,16 +117,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4442.webp",
    "pistas": [
-    "Su técnica ayuda a contener el chakra del Nueve Colas.",
-    "A diferencia de Orochimaru, queda fuera de «Los tres Sannin».",
+    "Mi pasado como sujeto de pruebas condicionó mi trabajo.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Es capitán de equipo.",
+    "Su técnica ayuda a contener el chakra del Nueve Colas.",
+    "El nombre tiene 6 letras o cifras y 5 son distintas.",
     "¿Quién reemplaza temporalmente a Kakashi como capitán y utiliza madera?",
-    "Sus vocales en orden son A · A · O.",
-    "Tiene 6 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «Y».",
+    "Las vocales del nombre, en orden, son A · A · O.",
+    "La inicial es «Y».",
     "Utiliza el elemento madera para contener al zorro.",
-    "Así se escribe: Y _ M _ T _.",
-    "Comienza con «YA» y termina en «O»."
+    "Así se escribe en la ficha. Y _ M _ T _."
    ]
   },
   {
@@ -139,16 +139,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/naruto__rock_lee.webp",
    "pistas": [
-    "Dejar caer unas pesas cambia un combate del examen.",
-    "Comparte grupo con Might Guy en «Miembros del equipo de Guy con su instructor».",
+    "Me esforcé para competir pese a carecer de aptitudes habituales.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Se especializa en taijutsu.",
+    "Dejar caer unas pesas cambia un combate del examen.",
+    "El nombre tiene 7 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Might Guy en «Miembros del equipo de Guy con su instructor».",
     "¿Quién cumple años el 27 de noviembre?",
-    "A diferencia de Gaara, queda fuera de «Hermanos de la Arena, incluido Gaara».",
-    "Sus vocales en orden son O · E · E.",
-    "Tiene 7 caracteres alfanuméricos y termina en «E».",
+    "Las vocales del nombre, en orden, son O · E · E.",
     "Alumno de Guy con traje verde y cejas gruesas.",
-    "Así se escribe: R _ C _ L _ _.",
-    "Comienza con «RO» y termina en «E»."
+    "Así se escribe en la ficha. R _ C _  /  _ E _."
    ]
   },
   {
@@ -164,16 +164,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/naruto__might_guy.webp",
    "pistas": [
-    "Su último gran ataque recibe el nombre de la noche.",
-    "Comparte grupo con Neji Hyuga en «Miembros del equipo de Guy con su instructor».",
+    "Convierto la rivalidad en una forma de motivación.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Es maestro de un equipo.",
+    "Su último gran ataque recibe el nombre de la noche.",
+    "El nombre tiene 8 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Neji Hyuga en «Miembros del equipo de Guy con su instructor».",
     "¿Quién dirige el equipo de Neji, Lee y Tenten en Naruto?",
-    "A diferencia de Yagura Karatachi, queda fuera de «Jinchūriki capturados y reanimados como los seis caminos de Obito».",
-    "Sus vocales en orden son I · U.",
-    "Tiene 8 caracteres alfanuméricos y termina en «Y».",
+    "Las vocales del nombre, en orden, son I · U.",
     "Abre la octava puerta contra Madara.",
-    "Así se escribe: M _ G _ T _ U _.",
-    "Comienza con «MI» y termina en «Y»."
+    "Así se escribe en la ficha. M _ G _ T  /  G _ _."
    ]
   },
   {
@@ -186,16 +186,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4392.webp",
    "pistas": [
-    "Un sello en la frente marca su lugar en la familia.",
-    "Comparte grupo con Hinata Hyuga en «Miembros del clan Hyuga».",
+    "Crecí creyendo que el destino estaba decidido al nacer.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Utiliza el puño suave.",
+    "Un sello en la frente marca su lugar en la familia.",
+    "El nombre tiene 9 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Hinata Hyuga en «Miembros del clan Hyuga».",
     "Otra coincidencia con Tenten en «Miembros del equipo de Guy con su instructor».",
-    "Sus vocales en orden son E · I · U · A.",
     "Otra coincidencia con Naruto Uzumaki en «Miembros de la misión de rescate de Sasuke que salieron juntos de Konoha bajo el mando de Shikamaru».",
-    "Tiene 9 caracteres alfanuméricos y termina en «A».",
     "Miembro de la rama secundaria que entrena con Lee.",
-    "Así se escribe: N _ J _ H _ U _ _.",
-    "Comienza con «NE» y termina en «A»."
+    "Así se escribe en la ficha. N _ J _  /  _ Y _ G _."
    ]
   },
   {
@@ -205,16 +205,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/todos_tenten.webp",
    "pistas": [
-    "Guarda un arsenal en pergaminos.",
-    "Comparte grupo con Rock Lee en «Miembros del equipo de Guy con su instructor».",
+    "Mi colección de herramientas ocupa menos espacio del que parece.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Combate a distancia.",
+    "Guarda un arsenal en pergaminos.",
+    "El nombre tiene 6 letras o cifras y 3 son distintas.",
+    "Comparte grupo con Rock Lee en «Miembros del equipo de Guy con su instructor».",
     "¿Qué kunoichi de Konoha enfrenta a Temari en las preliminares chūnin?",
-    "A diferencia de Choji Akimichi, queda fuera de «Miembros de la misión de rescate de Sasuke que salieron juntos de Konoha bajo el mando de Shikamaru».",
-    "Sus vocales en orden son E · E.",
     "Durante las preliminares chūnin, ¿quién se enfrenta a Temari usando un arsenal de armas arrojadizas?",
     "Compañera de Neji que invoca armas con pergaminos.",
-    "Así se escribe: T _ N _ E _.",
-    "Comienza con «TE» y termina en «N»."
+    "Así se escribe en la ficha. T _ N _ E _."
    ]
   },
   {
@@ -227,16 +227,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4341.webp",
    "pistas": [
-    "Interviene ante Pain pese a la diferencia de fuerza.",
-    "Comparte grupo con Neji Hyuga en «Miembros del clan Hyuga».",
+    "La presión familiar afectó mi confianza al combatir.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Integra el equipo 8.",
-    "¿Quién cumple años el 27 de diciembre?",
+    "Interviene ante Pain pese a la diferencia de fuerza.",
+    "El nombre tiene 11 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Neji Hyuga en «Miembros del clan Hyuga».",
     "Otra coincidencia con Shino Aburame en «Miembros del equipo 8 con su instructora».",
-    "Sus vocales en orden son I · A · A · U · A.",
-    "Tiene 11 caracteres alfanuméricos y termina en «A».",
+    "¿Quién cumple años el 27 de diciembre?",
     "Usuaria del Byakugan que se casa con el séptimo Hokage.",
-    "Así se escribe: H _ N _ T _ H _ U _ _.",
-    "Comienza con «HI» y termina en «A»."
+    "Así se escribe en la ficha. H _ N _ T _  /  _ Y _ G _."
    ]
   },
   {
@@ -249,16 +249,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4362.webp",
    "pistas": [
-    "Una píldora permite que su compañero animal cambie de aspecto.",
-    "Comparte grupo con Kurenai Yuhi en «Miembros del equipo 8 con su instructora».",
+    "Confío en un compañero con sentidos distintos de los míos.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Tiene un olfato destacado.",
+    "Una píldora permite que su compañero animal cambie de aspecto.",
+    "El nombre tiene 11 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Kurenai Yuhi en «Miembros del equipo 8 con su instructora».",
     "Otra coincidencia con Choji Akimichi en «Miembros de la misión de rescate de Sasuke que salieron juntos de Konoha bajo el mando de Shikamaru».",
-    "Sus vocales en orden son I · A · I · U · U · A.",
-    "Tiene 11 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «K».",
+    "Las vocales del nombre, en orden, son I · A · I · U · U · A.",
     "Combate junto a Akamaru.",
-    "Así se escribe: K _ B _ I _ U _ U _ _.",
-    "Comienza con «KI» y termina en «A»."
+    "Así se escribe en la ficha. K _ B _  /  _ N _ Z _ K _."
    ]
   },
   {
@@ -271,16 +271,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4421.webp",
    "pistas": [
-    "Sus insectos obstruyen los conductos de aire de un rival.",
-    "Comparte grupo con Hinata Hyuga en «Miembros del equipo 8 con su instructora».",
+    "Mi estrategia puede avanzar sin que el adversario la note.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Lleva gafas oscuras.",
-    "A diferencia de Rock Lee, queda fuera de «Miembros del equipo de Guy con su instructor».",
-    "Sus vocales en orden son I · O · A · U · A · E.",
-    "Tiene 12 caracteres alfanuméricos y termina en «E».",
-    "La inicial es la «S».",
+    "Sus insectos obstruyen los conductos de aire de un rival.",
+    "El nombre tiene 12 letras o cifras y 11 son distintas.",
+    "Comparte grupo con Hinata Hyuga en «Miembros del equipo 8 con su instructora».",
+    "Las vocales del nombre, en orden, son I · O · A · U · A · E.",
+    "La inicial es «S».",
     "Miembro del equipo 8 que utiliza insectos.",
-    "Así se escribe: S _ I _ O _ B _ R _ M _.",
-    "Comienza con «SH» y termina en «E»."
+    "Así se escribe en la ficha. S _ I _ O  /  A _ U _ A _ _."
    ]
   },
   {
@@ -293,16 +293,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/todos_u10-13.webp",
    "pistas": [
-    "Intenta atrapar a Itachi en una ilusión.",
-    "Comparte grupo con Kiba Inuzuka en «Miembros del equipo 8 con su instructora».",
+    "Enseño a un equipo especializado en detectar enemigos.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Es especialista en ilusiones.",
-    "A diferencia de Ino Yamanaka, queda fuera de «Miembros del equipo 10 de Asuma con su instructor».",
-    "Sus vocales en orden son U · E · A · I · U · I.",
-    "Tiene 11 caracteres alfanuméricos y termina en «I».",
-    "La inicial es la «K».",
+    "Intenta atrapar a Itachi en una ilusión.",
+    "El nombre tiene 11 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Kiba Inuzuka en «Miembros del equipo 8 con su instructora».",
+    "Las vocales del nombre, en orden, son U · E · A · I · U · I.",
+    "La inicial es «K».",
     "Maestra del equipo de Hinata.",
-    "Así se escribe: K _ R _ N _ I _ U _ _.",
-    "Comienza con «KU» y termina en «I»."
+    "Así se escribe en la ficha. K _ R _ N _ I  /  Y _ H _."
    ]
   },
   {
@@ -315,16 +315,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4419.webp",
    "pistas": [
-    "Abandona un combate que parecía tener ganado.",
-    "Comparte grupo con Asuma Sarutobi en «Miembros del equipo 10 de Asuma con su instructor».",
+    "Prefiero ahorrar esfuerzo incluso cuando tengo ventaja.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Destaca como estratega.",
+    "Abandona un combate que parecía tener ganado.",
+    "El nombre tiene 13 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Asuma Sarutobi en «Miembros del equipo 10 de Asuma con su instructor».",
     "Otra coincidencia con Kiba Inuzuka en «Miembros de la misión de rescate de Sasuke que salieron juntos de Konoha bajo el mando de Shikamaru».",
-    "Sus vocales en orden son I · A · A · U · A · A.",
-    "Tiene 13 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «S».",
+    "Las vocales del nombre, en orden, son I · A · A · U · A · A.",
     "Atrapa adversarios mediante la sombra.",
-    "Así se escribe: S _ I _ A _ A _ U _ A _ _.",
-    "Comienza con «SH» y termina en «A»."
+    "Así se escribe en la ficha. S _ I _ A _ A _ U  /  N _ R _."
    ]
   },
   {
@@ -337,16 +337,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4344.webp",
    "pistas": [
-    "Se corta el cabello para preparar una trampa.",
-    "Comparte grupo con Shikamaru Nara en «Miembros del equipo 10 de Asuma con su instructor».",
+    "Una amistad de la infancia se convirtió en rivalidad.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Su familia tiene una floristería.",
-    "A diferencia de Jiraiya, queda fuera de «Los tres Sannin».",
-    "Sus vocales en orden son I · O · A · A · A · A.",
-    "Tiene 11 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «I».",
+    "Se corta el cabello para preparar una trampa.",
+    "El nombre tiene 11 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Shikamaru Nara en «Miembros del equipo 10 de Asuma con su instructor».",
+    "Las vocales del nombre, en orden, son I · O · A · A · A · A.",
+    "La inicial es «I».",
     "Integra el equipo 10 y transfiere su mente.",
-    "Así se escribe: I _ O _ A _ A _ A _ _.",
-    "Comienza con «IN» y termina en «A»."
+    "Así se escribe en la ficha. I _ O  /  Y _ M _ N _ K _."
    ]
   },
   {
@@ -359,16 +359,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4329.webp",
    "pistas": [
-    "Tres píldoras familiares tienen efectos cada vez más peligrosos.",
-    "Comparte grupo con Ino Yamanaka en «Miembros del equipo 10 de Asuma con su instructor».",
+    "Mi familia guarda técnicas con un coste físico elevado.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Puede aumentar su tamaño.",
+    "Tres píldoras familiares tienen efectos cada vez más peligrosos.",
+    "El nombre tiene 13 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Ino Yamanaka en «Miembros del equipo 10 de Asuma con su instructor».",
     "Otra coincidencia con Naruto Uzumaki en «Miembros de la misión de rescate de Sasuke que salieron juntos de Konoha bajo el mando de Shikamaru».",
-    "Sus vocales en orden son O · I · A · I · I · I.",
-    "Tiene 13 caracteres alfanuméricos y termina en «I».",
-    "La inicial es la «C».",
+    "Las vocales del nombre, en orden, son O · I · A · I · I · I.",
     "Miembro del equipo 10 con alas de chakra de mariposa.",
-    "Así se escribe: C _ O _ I _ K _ M _ C _ _.",
-    "Comienza con «CH» y termina en «I»."
+    "Así se escribe en la ficha. C _ O _ I  /  A _ I _ I _ H _."
    ]
   },
   {
@@ -381,16 +381,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4326.webp",
    "pistas": [
-    "Sus cuchillas transmiten chakra de viento.",
-    "Comparte grupo con Choji Akimichi en «Miembros del equipo 10 de Asuma con su instructor».",
+    "Mis alumnos tardaron en comprender una metáfora sobre el futuro.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Usa cuchillas de chakra.",
+    "Sus cuchillas transmiten chakra de viento.",
+    "El nombre tiene 13 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Choji Akimichi en «Miembros del equipo 10 de Asuma con su instructor».",
     "¿Quién dirige al equipo 10 original de Naruto?",
-    "A diferencia de Kankurō, queda fuera de «Hermanos de la Arena, incluido Gaara».",
-    "Sus vocales en orden son A · U · A · A · U · O · I.",
-    "Tiene 13 caracteres alfanuméricos y termina en «I».",
+    "Las vocales del nombre, en orden, son A · U · A · A · U · O · I.",
     "Maestro del trío Ino-Shika-Cho e hijo del tercero.",
-    "Así se escribe: A _ U _ A _ A _ U _ O _ _.",
-    "Comienza con «AS» y termina en «I»."
+    "Así se escribe en la ficha. A _ U _ A  /  S _ R _ T _ B _."
    ]
   },
   {
@@ -403,16 +403,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4346.webp",
    "pistas": [
-    "Protege a un alumno de un shuriken gigante.",
-    "A diferencia de Obito Uchiha, queda fuera de «Uchiha de nacimiento».",
+    "Entiendo a los alumnos que crecieron en soledad.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Es profesor en la academia.",
-    "Sus vocales en orden son I · U · A · U · I · O.",
-    "Tiene 10 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «I».",
-    "La segunda posición la ocupa «R».",
+    "Protege a un alumno de un shuriken gigante.",
+    "El nombre tiene 10 letras o cifras y 8 son distintas.",
+    "Las vocales del nombre, en orden, son I · U · A · U · I · O.",
+    "El nombre termina en «O».",
+    "La inicial es «I».",
     "Entrega su protector frontal al protagonista.",
-    "Así se escribe: I _ U _ A _ M _ N _.",
-    "Comienza con «IR» y termina en «O»."
+    "Así se escribe en la ficha. I _ U _ A  /  U _ I _ _."
    ]
   },
   {
@@ -424,16 +424,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4349.webp",
    "pistas": [
-    "Codifica su último mensaje sobre la espalda de un sapo.",
-    "Comparte grupo con Orochimaru en «Los tres Sannin».",
+    "Viajé para buscar respuestas y material para escribir.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Es escritor y uno de los Sannin.",
+    "Codifica su último mensaje sobre la espalda de un sapo.",
+    "El nombre tiene 7 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Orochimaru en «Los tres Sannin».",
     "¿Quién le enseña a Naruto el Rasengan durante la búsqueda de Tsunade?",
-    "A diferencia de Minato Namikaze, queda fuera de «Jinchūriki de Kurama, incluidos los que recibieron la mitad de su chakra».",
-    "Sus vocales en orden son I · A · I · A.",
     "¿Quién viaja con Naruto para buscar a la quinta Hokage?",
     "Ermitaño de los sapos que enseña el Rasengan.",
-    "Así se escribe: J _ R _ I _ _.",
-    "Comienza con «JI» y termina en «A»."
+    "Así se escribe en la ficha. J _ R _ I _ _."
    ]
   },
   {
@@ -443,16 +443,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4439.webp",
    "pistas": [
+    "Dos pérdidas me alejaron de mi aldea durante años.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
+    "Es especialista médica.",
     "Su temor a la sangre tiene origen en dos pérdidas.",
     "Comparte grupo con Jiraiya en «Los tres Sannin».",
-    "Es especialista médica.",
-    "¿Quién le regala a Naruto un collar que perteneció a su abuelo?",
     "Otra coincidencia con Hashirama Senju en «Los siete primeros Hokage».",
-    "Sus vocales en orden son U · A · E.",
+    "¿Quién le regala a Naruto un collar que perteneció a su abuelo?",
     "¿Quién cumple años el 2 de agosto?",
     "Nieta de Hashirama y quinta Hokage.",
-    "Así se escribe: T _ U _ A _ _.",
-    "Comienza con «TS» y termina en «E»."
+    "Así se escribe en la ficha. T _ U _ A _ _."
    ]
   },
   {
@@ -465,16 +465,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4429.webp",
    "pistas": [
-    "Reparte bestias con cola entre aldeas.",
-    "Comparte grupo con Tobirama Senju en «Hermanos Senju que fueron Hokage».",
+    "Intenté acabar con una rivalidad que se heredaba entre familias.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Fue rival de Madara.",
+    "Reparte bestias con cola entre aldeas.",
+    "El nombre tiene 14 letras o cifras y 10 son distintas.",
+    "Comparte grupo con Tobirama Senju en «Hermanos Senju que fueron Hokage».",
     "Otra coincidencia con Tobirama Senju en «Los siete primeros Hokage».",
-    "Sus vocales en orden son A · I · A · A · E · U.",
-    "Tiene 14 caracteres alfanuméricos y termina en «U».",
-    "La inicial es la «H».",
+    "Las vocales del nombre, en orden, son A · I · A · A · E · U.",
     "Primer Hokage especialista en madera.",
-    "Así se escribe: H _ S _ I _ A _ A _ E _ J _.",
-    "Comienza con «HA» y termina en «U»."
+    "Así se escribe en la ficha. H _ S _ I _ A _ A  /  S _ N _ _."
    ]
   },
   {
@@ -487,16 +487,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4431.webp",
    "pistas": [
-    "Crea una técnica prohibida de reanimación.",
-    "Comparte grupo con Hashirama Senju en «Hermanos Senju que fueron Hokage».",
+    "Ayudé a organizar instituciones de una aldea recién fundada.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Destaca en técnicas de agua.",
+    "Crea una técnica prohibida de reanimación.",
+    "El nombre tiene 13 letras o cifras y 12 son distintas.",
+    "Comparte grupo con Hashirama Senju en «Hermanos Senju que fueron Hokage».",
     "Otra coincidencia con Hiruzen Sarutobi en «Los siete primeros Hokage».",
-    "Sus vocales en orden son O · I · A · A · E · U.",
-    "Tiene 13 caracteres alfanuméricos y termina en «U».",
-    "La inicial es la «T».",
+    "Las vocales del nombre, en orden, son O · I · A · A · E · U.",
     "Segundo Hokage y hermano del primero.",
-    "Así se escribe: T _ B _ R _ M _ S _ N _ _.",
-    "Comienza con «TO» y termina en «U»."
+    "Así se escribe en la ficha. T _ B _ R _ M _  /  _ E _ J _."
    ]
   },
   {
@@ -509,16 +509,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4434.webp",
    "pistas": [
-    "Combate contra sus dos predecesores en una azotea.",
-    "Comparte grupo con Minato Namikaze en «Los siete primeros Hokage».",
+    "Me tocó dirigir a más de una generación de ninjas.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Enseñó a los Sannin.",
-    "A diferencia de Tenten, queda fuera de «Miembros del equipo de Guy con su instructor».",
-    "Sus vocales en orden son I · U · E · A · U · O · I.",
-    "Tiene 15 caracteres alfanuméricos y termina en «I».",
-    "La inicial es la «H».",
+    "Combate contra sus dos predecesores en una azotea.",
+    "El nombre tiene 15 letras o cifras y 12 son distintas.",
+    "Comparte grupo con Minato Namikaze en «Los siete primeros Hokage».",
+    "Las vocales del nombre, en orden, son I · U · E · A · U · O · I.",
+    "La inicial es «H».",
     "Tercer Hokage conocido como el Profesor.",
-    "Así se escribe: H _ R _ Z _ N _ A _ U _ O _ _.",
-    "Comienza con «HI» y termina en «I»."
+    "Así se escribe en la ficha. H _ R _ Z _ N  /  S _ R _ T _ B _."
    ]
   },
   {
@@ -531,16 +531,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4375.webp",
    "pistas": [
-    "Deja marcas para desplazarse instantáneamente.",
-    "Comparte grupo con Kushina Uzumaki en «Padres de Naruto».",
+    "La rapidez de mis intervenciones cambió el curso de una guerra.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Utiliza una técnica de teletransporte.",
-    "¿Quién es el padre de Naruto?",
+    "Deja marcas para desplazarse instantáneamente.",
     "Otra coincidencia con Naruto Uzumaki en «Jinchūriki de Kurama, incluidos los que recibieron la mitad de su chakra».",
-    "Sus vocales en orden son I · A · O · A · I · A · E.",
     "Otra coincidencia con Naruto Uzumaki en «Los siete primeros Hokage».",
+    "Comparte grupo con Kushina Uzumaki en «Padres de Naruto».",
+    "¿Quién es el padre de Naruto?",
     "Cuarto Hokage conocido como el Relámpago Amarillo.",
-    "Así se escribe: M _ N _ T _ N _ M _ K _ Z _.",
-    "Comienza con «MI» y termina en «E»."
+    "Así se escribe en la ficha. M _ N _ T _  /  _ A _ I _ A _ _."
    ]
   },
   {
@@ -553,16 +553,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/todos_kushinauzumaki.webp",
    "pistas": [
-    "Su cabello permitió seguir el rastro de un secuestro.",
-    "Comparte grupo con Minato Namikaze en «Padres de Naruto».",
+    "Llegué desde otra tierra para cargar con una responsabilidad.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Tiene el pelo rojo.",
+    "Su cabello permitió seguir el rastro de un secuestro.",
+    "El nombre tiene 14 letras o cifras y 9 son distintas.",
     "Otra coincidencia con Minato Namikaze en «Jinchūriki de Kurama, incluidos los que recibieron la mitad de su chakra».",
-    "Sus vocales en orden son U · I · A · U · U · A · I.",
-    "Tiene 14 caracteres alfanuméricos y termina en «I».",
-    "La inicial es la «K».",
+    "Comparte grupo con Minato Namikaze en «Padres de Naruto».",
+    "Las vocales del nombre, en orden, son U · I · A · U · U · A · I.",
     "Madre del protagonista y anterior portadora del zorro.",
-    "Así se escribe: K _ S _ I _ A _ Z _ M _ K _.",
-    "Comienza con «KU» y termina en «I»."
+    "Así se escribe en la ficha. K _ S _ I _ A  /  U _ U _ A _ _."
    ]
   },
   {
@@ -575,16 +575,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4423.webp",
    "pistas": [
-    "Confía un ojo a su mejor amigo antes de morir.",
-    "Comparte grupo con Obito Uchiha en «Uchiha de nacimiento».",
+    "Intenté impedir un conflicto dentro de mi propia comunidad.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Fue cercano a Itachi.",
-    "A diferencia de Hiruzen Sarutobi, queda fuera de «Los siete primeros Hokage».",
-    "Sus vocales en orden son I · U · I · U · I · A.",
-    "Tiene 12 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «S».",
+    "Confía un ojo a su mejor amigo antes de morir.",
+    "El nombre tiene 12 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Obito Uchiha en «Uchiha de nacimiento».",
+    "Las vocales del nombre, en orden, son I · U · I · U · I · A.",
+    "La inicial es «S».",
     "Su técnica ocular se llama Kotoamatsukami.",
-    "Así se escribe: S _ I _ U _ U _ H _ H _.",
-    "Comienza con «SH» y termina en «A»."
+    "Así se escribe en la ficha. S _ I _ U _  /  _ C _ I _ _."
    ]
   },
   {
@@ -597,16 +597,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/naruto__anko_mitarashi.webp",
    "pistas": [
-    "Conserva una marca de su antiguo maestro en el cuello.",
-    "A diferencia de Asuma Sarutobi, queda fuera de «Miembros del equipo 10 de Asuma con su instructor».",
+    "Sobreviví al entrenamiento de un maestro peligroso.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Lleva una marca maldita.",
+    "Conserva una marca de su antiguo maestro en el cuello.",
+    "El nombre tiene 13 letras o cifras y 10 son distintas.",
     "¿Quién dirige la segunda prueba del primer examen chūnin de Naruto?",
-    "Sus vocales en orden son A · O · I · A · A · I.",
     "En Naruto, ¿qué examinadora anuncia la segunda etapa entrando por la ventana del aula de Ibiki?",
-    "Tiene 13 caracteres alfanuméricos y termina en «I».",
+    "Las vocales del nombre, en orden, son A · O · I · A · A · I.",
     "Supervisa la fase del Bosque de la Muerte.",
-    "Así se escribe: A _ K _ M _ T _ R _ S _ _.",
-    "Comienza con «AN» y termina en «I»."
+    "Así se escribe en la ficha. A _ K _  /  _ I _ A _ A _ H _."
    ]
   },
   {
@@ -619,16 +619,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/naruto__hayate_gekko.webp",
    "pistas": [
-    "Descubre un plan de invasión antes de morir.",
-    "A diferencia de Naruto Uzumaki, queda fuera de «Los siete primeros Hokage».",
+    "Descubrí una conspiración mientras cumplía una misión de vigilancia.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Suele toser.",
+    "Descubre un plan de invasión antes de morir.",
+    "El nombre tiene 11 letras o cifras y 8 son distintas.",
     "¿Quién supervisa las preliminares individuales del examen chūnin antes de ser sustituido por Genma?",
-    "Sus vocales en orden son A · A · E · E · O.",
-    "Tiene 11 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «H».",
+    "Las vocales del nombre, en orden, son A · A · E · E · O.",
+    "La inicial es «H».",
     "Árbitro de las preliminares sustituido por Genma.",
-    "Así se escribe: H _ Y _ T _ G _ K _ _.",
-    "Comienza con «HA» y termina en «Ō»."
+    "Así se escribe en la ficha. H _ Y _ T _  /  _ E _ K _."
    ]
   },
   {
@@ -638,16 +638,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4335.webp",
    "pistas": [
-    "Una defensa automática conserva el amor de su madre.",
-    "A diferencia de Fū, queda fuera de «Jinchūriki capturados y reanimados como los seis caminos de Obito».",
+    "El rechazo de mi infancia me hizo temer y odiar a otros.",
+    "Mi ficha encaja en «Jinchūriki de 1–8 colas».",
     "Tiene dos hermanos.",
+    "Una defensa automática conserva el amor de su madre.",
+    "El nombre tiene 5 letras o cifras y 3 son distintas.",
     "En las preliminares chūnin de Naruto, ¿qué rival provoca que Lee abra cinco puertas internas?",
-    "Sus vocales en orden son A · A · A.",
     "¿Quién lleva el símbolo del amor en la frente?",
-    "Tiene 5 caracteres alfanuméricos y termina en «A».",
+    "Las vocales del nombre, en orden, son A · A · A.",
     "Kazekage que manipula arena y porta una calabaza.",
-    "Así se escribe: G _ A _ _.",
-    "Comienza con «GA» y termina en «A»."
+    "Así se escribe en la ficha. G _ A _ _."
    ]
   },
   {
@@ -657,16 +657,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4425.webp",
    "pistas": [
-    "Un abanico con tres círculos mide su poder.",
-    "Comparte grupo con Gaara en «Hermanos de la Arena, incluido Gaara».",
+    "Mantengo las distancias para aprovechar mejor mis ataques.",
+    "Mi ficha encaja en «Ninjas de la Arena por origen».",
     "Procede de la Arena.",
+    "Un abanico con tres círculos mide su poder.",
+    "El nombre tiene 6 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Gaara en «Hermanos de la Arena, incluido Gaara».",
     "¿Cómo se llama la hermana mayor de Gaara que lucha con un abanico?",
-    "A diferencia de Naruto Uzumaki, queda fuera de «Jinchūriki de Kurama, incluidos los que recibieron la mitad de su chakra».",
-    "Sus vocales en orden son E · A · I.",
     "¿Quién invoca a Kamatari para arrasar el bosque?",
     "Hermana de Gaara con un abanico gigante.",
-    "Así se escribe: T _ M _ R _.",
-    "Comienza con «TE» y termina en «I»."
+    "Así se escribe en la ficha. T _ M _ R _."
    ]
   },
   {
@@ -678,16 +678,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4359.webp",
    "pistas": [
+    "Mi rival puede confundir mi posición con la de un señuelo.",
+    "Mi ficha encaja en «Ninjas de la Arena por origen».",
+    "Procede de la Arena.",
     "Utiliza un disfraz para ocultar quién maneja los hilos.",
     "Comparte grupo con Temari en «Hermanos de la Arena, incluido Gaara».",
-    "Procede de la Arena.",
-    "¿Quién esconde su cuerpo real bajo vendas al engañar a Misumi?",
     "Otra coincidencia con Sasori en «Usuarios de marionetas de la Aldea de la Arena».",
-    "Sus vocales en orden son A · U · O.",
+    "¿Quién esconde su cuerpo real bajo vendas al engañar a Misumi?",
     "En el rescate de Sasuke, ¿quién interviene para salvar a Kiba y Akamaru frente a Sakon y Ukon?",
     "Hermano de Gaara especializado en marionetas.",
-    "Así se escribe: K _ N _ U _ _.",
-    "Comienza con «KA» y termina en «Ō»."
+    "Así se escribe en la ficha. K _ N _ U _ _."
    ]
   },
   {
@@ -697,16 +697,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/naruto_shippuden__chiyo.webp",
    "pistas": [
-    "Da su vida para revivir al líder de su aldea.",
-    "Comparte grupo con Kankurō en «Usuarios de marionetas de la Aldea de la Arena».",
+    "Al final intenté reparar parte del daño que causé.",
+    "Mi ficha encaja en «Ninjas de la Arena por origen».",
     "Es una veterana de la Arena.",
+    "Da su vida para revivir al líder de su aldea.",
+    "El nombre tiene 5 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Kankurō en «Usuarios de marionetas de la Aldea de la Arena».",
     "En Naruto, ¿qué aldeana de la Arena pelea junto a Sakura contra Sasori?",
-    "A diferencia de Kiba Inuzuka, queda fuera de «Miembros de la misión de rescate de Sasuke que salieron juntos de Konoha bajo el mando de Shikamaru».",
-    "Sus vocales en orden son I · O.",
     "¿Quién da su vida para resucitar al Quinto Kazekage?",
     "Abuela de Sasori que lucha junto a Sakura.",
-    "Así se escribe: C _ I _ _.",
-    "Comienza con «CH» y termina en «O»."
+    "Así se escribe en la ficha. C _ I _ _."
    ]
   },
   {
@@ -719,16 +719,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4364.webp",
    "pistas": [
-    "Escribe rimas incluso durante el combate.",
-    "Comparte grupo con Yugito Nii en «Jinchūriki de la Nube».",
+    "Conservo mi vocación artística incluso bajo presión.",
+    "Mi ficha encaja en «Jinchūriki de 1–8 colas».",
     "Procede de la Nube.",
-    "A diferencia de Naruto Uzumaki, queda fuera de «Jinchūriki de Kurama, incluidos los que recibieron la mitad de su chakra».",
-    "Sus vocales en orden son I · E.",
-    "Tiene 7 caracteres alfanuméricos y termina en «B».",
-    "La inicial es la «K».",
+    "Escribe rimas incluso durante el combate.",
+    "El nombre tiene 7 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Yugito Nii en «Jinchūriki de la Nube».",
+    "Las vocales del nombre, en orden, son I · E.",
+    "La inicial es «K».",
     "Jinchūriki de ocho colas que rapea.",
-    "Así se escribe: K _ L _ E _ _.",
-    "Comienza con «KI» y termina en «B»."
+    "Así se escribe en la ficha. K _ L _ E _  /  _."
    ]
   },
   {
@@ -741,16 +741,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4443.webp",
    "pistas": [
-    "Atrae al dúo inmortal a un espacio cerrado.",
-    "Comparte grupo con Killer B en «Jinchūriki de la Nube».",
+    "Decidí elegir el lugar donde enfrentar a mis perseguidores.",
+    "Mi ficha encaja en «Jinchūriki de 1–8 colas».",
     "Es una ninja de la Nube.",
+    "Atrae al dúo inmortal a un espacio cerrado.",
+    "El nombre tiene 9 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Killer B en «Jinchūriki de la Nube».",
     "Otra coincidencia con Fū en «Jinchūriki capturados y reanimados como los seis caminos de Obito».",
-    "Sus vocales en orden son U · I · O · I · I.",
-    "Tiene 9 caracteres alfanuméricos y termina en «I».",
-    "La inicial es la «Y».",
+    "Las vocales del nombre, en orden, son U · I · O · I · I.",
     "Jinchūriki de dos colas.",
-    "Así se escribe: Y _ G _ T _ N _ _.",
-    "Comienza con «YU» y termina en «I»."
+    "Así se escribe en la ficha. Y _ G _ T _  /  _ I _."
    ]
   },
   {
@@ -763,16 +763,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4441.webp",
    "pistas": [
-    "Su compañero con cola tiene aspecto de tortuga.",
-    "Comparte grupo con Utakata en «Jinchūriki de la Niebla».",
+    "Mi autoridad fue manipulada desde las sombras.",
+    "Mi ficha encaja en «Jinchūriki de 1–8 colas».",
     "Fue líder de la Niebla.",
+    "Su compañero con cola tiene aspecto de tortuga.",
+    "El nombre tiene 15 letras o cifras y 10 son distintas.",
+    "Comparte grupo con Utakata en «Jinchūriki de la Niebla».",
     "Otra coincidencia con Yugito Nii en «Jinchūriki capturados y reanimados como los seis caminos de Obito».",
-    "Sus vocales en orden son A · U · A · A · A · A · I.",
-    "Tiene 15 caracteres alfanuméricos y termina en «I».",
-    "La inicial es la «Y».",
+    "Las vocales del nombre, en orden, son A · U · A · A · A · A · I.",
     "Mizukage y portador de tres colas.",
-    "Así se escribe: Y _ G _ R _ K _ R _ T _ C _ _.",
-    "Comienza con «YA» y termina en «I»."
+    "Así se escribe en la ficha. Y _ G _ R _  /  _ A _ A _ A _ H _."
    ]
   },
   {
@@ -782,16 +782,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4404.webp",
    "pistas": [
-    "Usa lava y comparte nombre con un maestro de otra serie.",
-    "Comparte grupo con Han en «Jinchūriki de la Roca».",
+    "Viajé para entender mejor el poder que llevaba dentro.",
+    "Mi ficha encaja en «Jinchūriki de 1–8 colas».",
     "Es un ninja de la Roca.",
-    "¿Qué jinchūriki de la Roca albergaba al mono de cuatro colas?",
+    "Usa lava y comparte nombre con un maestro de otra serie.",
+    "El nombre tiene 5 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Han en «Jinchūriki de la Roca».",
     "Otra coincidencia con Yagura Karatachi en «Jinchūriki capturados y reanimados como los seis caminos de Obito».",
-    "Sus vocales en orden son O · I.",
-    "Tiene 5 caracteres alfanuméricos y termina en «I».",
+    "¿Qué jinchūriki de la Roca albergaba al mono de cuatro colas?",
     "Portador de cuatro colas.",
-    "Así se escribe: R _ S _ _.",
-    "Comienza con «RO» y termina en «I»."
+    "Así se escribe en la ficha. R _ S _ _."
    ]
   },
   {
@@ -801,16 +801,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4337.webp",
    "pistas": [
-    "La presión de vapor potencia sus golpes.",
-    "Comparte grupo con Roshi en «Jinchūriki de la Roca».",
+    "Mi armadura forma parte de mi estilo de lucha.",
+    "Mi ficha encaja en «Jinchūriki de 1–8 colas».",
     "Procede de la Roca.",
+    "La presión de vapor potencia sus golpes.",
+    "El nombre tiene 3 letras o cifras y 3 son distintas.",
+    "Comparte grupo con Roshi en «Jinchūriki de la Roca».",
     "Otra coincidencia con Roshi en «Jinchūriki capturados y reanimados como los seis caminos de Obito».",
-    "Sus vocales en orden son A.",
-    "Tiene 3 caracteres alfanuméricos y termina en «N».",
-    "La inicial es la «H».",
+    "Las vocales del nombre, en orden, son A.",
     "Guerrero con armadura que porta cinco colas.",
-    "Así se escribe: H _ _.",
-    "Sus iniciales empiezan por H y termina en N."
+    "Así se escribe en la ficha. H _ _."
    ]
   },
   {
@@ -820,16 +820,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4440.webp",
    "pistas": [
-    "Una boquilla sirve para formar burbujas.",
-    "Comparte grupo con Yagura Karatachi en «Jinchūriki de la Niebla».",
+    "Mi técnica aprovecha algo que flota en el aire.",
+    "Mi ficha encaja en «Jinchūriki de 1–8 colas».",
     "Procede de la Niebla.",
-    "¿Qué ninja de la Niebla albergaba a Saiken y peleaba con burbujas?",
+    "Una boquilla sirve para formar burbujas.",
+    "El nombre tiene 7 letras o cifras y 4 son distintas.",
+    "Comparte grupo con Yagura Karatachi en «Jinchūriki de la Niebla».",
     "Otra coincidencia con Han en «Jinchūriki capturados y reanimados como los seis caminos de Obito».",
-    "Sus vocales en orden son U · A · A · A.",
-    "Tiene 7 caracteres alfanuméricos y termina en «A».",
+    "¿Qué ninja de la Niebla albergaba a Saiken y peleaba con burbujas?",
     "Utiliza burbujas y porta seis colas.",
-    "Así se escribe: U _ A _ A _ _.",
-    "Comienza con «UT» y termina en «A»."
+    "Así se escribe en la ficha. U _ A _ A _ _."
    ]
   },
   {
@@ -841,16 +841,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4334.webp",
    "pistas": [
-    "Su bestia con cola tiene rasgos de insecto.",
-    "Comparte grupo con Utakata en «Jinchūriki capturados y reanimados como los seis caminos de Obito».",
+    "Mi poder me permite alejarme del suelo.",
+    "Mi ficha encaja en «Jinchūriki de 1–8 colas».",
     "Procede de la Cascada.",
-    "A diferencia de Madara Uchiha, queda fuera de «Uchiha de nacimiento».",
-    "Sus vocales en orden son U.",
-    "Tiene 2 caracteres alfanuméricos y termina en «U».",
-    "La inicial es la «F».",
     "Jinchūriki de siete colas.",
+    "Su bestia con cola tiene rasgos de insecto.",
+    "El nombre tiene 2 letras o cifras y 2 son distintas.",
+    "Comparte grupo con Utakata en «Jinchūriki capturados y reanimados como los seis caminos de Obito».",
+    "Las vocales del nombre, en orden, son U.",
     "Primera letra: F.",
-    "Sus iniciales empiezan por F y termina en Ū."
+    "Así se escribe en la ficha. F _."
    ]
   },
   {
@@ -863,16 +863,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4347.webp",
    "pistas": [
-    "Golpear la frente de su hermano era un gesto de afecto.",
-    "Comparte grupo con Kisame Hoshigaki en «Pareja de Akatsuki integrada por un Uchiha y un espadachín de la Niebla».",
+    "Mi reputación oculta una decisión que tomé por la aldea.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Utiliza genjutsu.",
-    "¿Quién cumple años el 9 de junio?",
+    "Golpear la frente de su hermano era un gesto de afecto.",
+    "El nombre tiene 12 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Kisame Hoshigaki en «Pareja de Akatsuki integrada por un Uchiha y un espadachín de la Niebla».",
     "Otra coincidencia con Sasuke Uchiha en «Uchiha de nacimiento».",
-    "Sus vocales en orden son I · A · I · U · I · A.",
-    "Tiene 12 caracteres alfanuméricos y termina en «A».",
+    "¿Quién cumple años el 9 de junio?",
     "Hermano mayor de Sasuke y compañero de Kisame.",
-    "Así se escribe: I _ A _ H _ U _ H _ H _.",
-    "Comienza con «IT» y termina en «A»."
+    "Así se escribe en la ficha. I _ A _ H _  /  _ C _ I _ _."
    ]
   },
   {
@@ -885,16 +885,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/4366.webp",
    "pistas": [
-    "Su espada termina mostrando preferencia por otro dueño.",
-    "Comparte grupo con Itachi Uchiha en «Pareja de Akatsuki integrada por un Uchiha y un espadachín de la Niebla».",
+    "Desconfío de un mundo construido sobre secretos.",
+    "Mi ficha encaja en «Akatsuki (con Orochimaru)».",
     "Proviene de la Niebla.",
+    "Su espada termina mostrando preferencia por otro dueño.",
+    "El nombre tiene 15 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Itachi Uchiha en «Pareja de Akatsuki integrada por un Uchiha y un espadachín de la Niebla».",
     "En Naruto, ¿qué miembro de Akatsuki acompaña a Itachi cuando encuentran a Naruto en un hotel?",
-    "A diferencia de Orochimaru, queda fuera de «Los tres Sannin».",
-    "Sus vocales en orden son I · A · E · O · I · A · I.",
-    "Tiene 15 caracteres alfanuméricos y termina en «I».",
+    "Las vocales del nombre, en orden, son I · A · E · O · I · A · I.",
     "Espadachín de aspecto de tiburón con Samehada.",
-    "Así se escribe: K _ S _ M _ H _ S _ I _ A _ _.",
-    "Comienza con «KI» y termina en «I»."
+    "Así se escribe en la ficha. K _ S _ M _  /  _ O _ H _ G _ K _."
    ]
   },
   {
@@ -904,16 +904,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4333.webp",
    "pistas": [
-    "Una boca en el pecho reserva su última explosión.",
-    "Comparte grupo con Sasori en «Integrantes de la pareja artística de Akatsuki».",
+    "Creo que la belleza dura apenas un instante.",
+    "Mi ficha encaja en «Akatsuki (con Orochimaru)».",
     "Considera que el arte es efímero.",
+    "Una boca en el pecho reserva su última explosión.",
+    "El nombre tiene 7 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Sasori en «Integrantes de la pareja artística de Akatsuki».",
     "¿Qué miembro de Akatsuki planta explosivos de arcilla y considera el estallido una forma de arte?",
-    "A diferencia de Itachi Uchiha, queda fuera de «Uchiha de nacimiento».",
-    "Sus vocales en orden son E · I · A · A.",
     "¿Qué miembro de Akatsuki usa el anillo del índice derecho con el símbolo 青?",
     "Modela arcilla explosiva con bocas en las manos.",
-    "Así se escribe: D _ I _ A _ _.",
-    "Comienza con «DE» y termina en «A»."
+    "Así se escribe en la ficha. D _ I _ A _ _."
    ]
   },
   {
@@ -923,16 +923,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4410.webp",
    "pistas": [
+    "Para mí el arte debe resistir al paso del tiempo.",
+    "Mi ficha encaja en «Akatsuki (con Orochimaru)».",
+    "Proviene de la Arena.",
     "Transforma los cuerpos de sus padres en marionetas.",
     "Comparte grupo con Deidara en «Integrantes de la pareja artística de Akatsuki».",
-    "Proviene de la Arena.",
-    "¿Qué marionetista de Akatsuki se oculta dentro de Hiruko en Naruto Shippuden?",
     "Otra coincidencia con Chiyo en «Usuarios de marionetas de la Aldea de la Arena».",
-    "Sus vocales en orden son A · O · I.",
+    "¿Qué marionetista de Akatsuki se oculta dentro de Hiruko en Naruto Shippuden?",
     "¿A qué miembro de Akatsuki pertenecía el anillo del pulgar izquierdo antes de que lo usara Tobi?",
     "Titiretero que se esconde dentro de Hiruko.",
-    "Así se escribe: S _ S _ R _.",
-    "Comienza con «SA» y termina en «I»."
+    "Así se escribe en la ficha. S _ S _ R _."
    ]
   },
   {
@@ -942,16 +942,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4367.webp",
    "pistas": [
-    "Prepara una trampa explosiva de diez minutos.",
-    "Comparte grupo con Nagato en «Discípulos de Jiraiya entrenados en la Aldea de la Lluvia».",
+    "Transformé un pasatiempo infantil en un recurso de combate.",
+    "Mi ficha encaja en «Akatsuki (con Orochimaru)».",
     "Creció en la Lluvia.",
+    "Prepara una trampa explosiva de diez minutos.",
+    "El nombre tiene 5 letras o cifras y 4 son distintas.",
+    "Comparte grupo con Nagato en «Discípulos de Jiraiya entrenados en la Aldea de la Lluvia».",
     "¿Qué integrante de Akatsuki lleva el anillo blanco en el dedo medio derecho?",
-    "A diferencia de Roshi, queda fuera de «Jinchūriki capturados y reanimados como los seis caminos de Obito».",
-    "Sus vocales en orden son O · A.",
     "¿Quién prepara un océano de sellos explosivos para combatir a Obito?",
     "Combate usando papel y lleva una flor en el cabello.",
-    "Así se escribe: K _ N _ _.",
-    "Comienza con «KO» y termina en «N»."
+    "Así se escribe en la ficha. K _ N _ _."
    ]
   },
   {
@@ -961,16 +961,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4357.webp",
    "pistas": [
-    "Mantiene varios corazones en su cuerpo.",
-    "Comparte grupo con Hidan en «Integrantes del dúo inmortal de Akatsuki».",
+    "Mido las misiones según la ganancia que pueden dejar.",
+    "Mi ficha encaja en «Akatsuki (con Orochimaru)».",
     "Es aficionado al dinero.",
+    "Mantiene varios corazones en su cuerpo.",
+    "El nombre tiene 6 letras o cifras y 4 son distintas.",
+    "Comparte grupo con Hidan en «Integrantes del dúo inmortal de Akatsuki».",
     "En Naruto Shippuden, ¿qué miembro de Akatsuki es originario de la Aldea de la Cascada?",
-    "A diferencia de Naruto Uzumaki, queda fuera de «Jinchūriki de Kurama, incluidos los que recibieron la mitad de su chakra».",
-    "Sus vocales en orden son A · U · U.",
     "¿Qué miembro de Akatsuki lleva el anillo con 北 en el dedo medio izquierdo?",
     "Compañero de Hidan que posee varios corazones.",
-    "Así se escribe: K _ K _ Z _.",
-    "Comienza con «KA» y termina en «U»."
+    "Así se escribe en la ficha. K _ K _ Z _."
    ]
   },
   {
@@ -980,16 +980,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4340.webp",
    "pistas": [
-    "Un círculo trazado con sangre conecta el daño de dos personas.",
-    "Comparte grupo con Kakuzu en «Integrantes del dúo inmortal de Akatsuki».",
+    "Mi devoción religiosa determina cómo peleo.",
+    "Mi ficha encaja en «Akatsuki (con Orochimaru)».",
     "Es seguidor de Jashin.",
+    "Un círculo trazado con sangre conecta el daño de dos personas.",
+    "El nombre tiene 5 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Kakuzu en «Integrantes del dúo inmortal de Akatsuki».",
     "¿Qué miembro de Akatsuki practica el culto a Jashin en Naruto Shippuden?",
-    "A diferencia de Neji Hyuga, queda fuera de «Miembros de la misión de rescate de Sasuke que salieron juntos de Konoha bajo el mando de Shikamaru».",
-    "Sus vocales en orden son I · A.",
     "¿Quién necesita probar la sangre de su objetivo para realizar el ritual de Jashin?",
     "Inmortal que usa una guadaña de tres hojas.",
-    "Así se escribe: H _ D _ _.",
-    "Comienza con «HI» y termina en «N»."
+    "Así se escribe en la ficha. H _ D _ _."
    ]
   },
   {
@@ -999,16 +999,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4377.webp",
    "pistas": [
-    "Los receptores negros enlazan varios cuerpos bajo su control.",
-    "Comparte grupo con Konan en «Discípulos de Jiraiya entrenados en la Aldea de la Lluvia».",
+    "Intenté imponer la paz a través de una experiencia compartida.",
+    "Mi ficha encaja en «Akatsuki (con Orochimaru)».",
     "Es alumno de Jiraiya.",
+    "Los receptores negros enlazan varios cuerpos bajo su control.",
+    "El nombre tiene 6 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Konan en «Discípulos de Jiraiya entrenados en la Aldea de la Lluvia».",
     "¿Quién controla los seis cuerpos de Pain a distancia?",
-    "A diferencia de Sasori, queda fuera de «Usuarios de marionetas de la Aldea de la Arena».",
-    "Sus vocales en orden son A · A · O.",
-    "Tiene 6 caracteres alfanuméricos y termina en «O».",
+    "Las vocales del nombre, en orden, son A · A · O.",
     "Controla a distancia los seis caminos de Pain.",
-    "Así se escribe: N _ G _ T _.",
-    "Comienza con «NA» y termina en «O»."
+    "Así se escribe en la ficha. N _ G _ T _."
    ]
   },
   {
@@ -1022,16 +1022,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/naruto__obito_uchiha.webp",
    "pistas": [
-    "Sobrevive a un derrumbe que sus compañeros creían mortal.",
-    "Comparte grupo con Sasuke Uchiha en «Uchiha de nacimiento».",
+    "Me oculté tras una identidad ajena durante años.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Fue compañero de Rin.",
-    "A diferencia de Minato Namikaze, queda fuera de «Los siete primeros Hokage».",
-    "Sus vocales en orden son O · I · O · U · I · A.",
-    "Tiene 11 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «O».",
+    "Sobrevive a un derrumbe que sus compañeros creían mortal.",
+    "El nombre tiene 11 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Sasuke Uchiha en «Uchiha de nacimiento».",
+    "Las vocales del nombre, en orden, son O · I · O · U · I · A.",
+    "La inicial es «O».",
     "Usuario de Kamui que se oculta tras una máscara naranja.",
-    "Así se escribe: O _ I _ O _ C _ I _ _.",
-    "Comienza con «OB» y termina en «A»."
+    "Así se escribe en la ficha. O _ I _ O  /  U _ H _ H _."
    ]
   },
   {
@@ -1041,16 +1041,16 @@ bancoTodos[10]={
    "alias": [],
    "imagen": "galeria/14/4398.webp",
    "pistas": [
-    "Cambia de recipiente en busca de la inmortalidad.",
-    "Comparte grupo con Tsunade en «Los tres Sannin».",
+    "El paso del tiempo es un obstáculo para mi investigación.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Fue discípulo de Hiruzen.",
+    "Cambia de recipiente en busca de la inmortalidad.",
+    "El nombre tiene 10 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Tsunade en «Los tres Sannin».",
     "En Naruto, ¿qué sannin ataca al equipo 7 disfrazado de participante en el Bosque de la Muerte?",
-    "A diferencia de Madara Uchiha, queda fuera de «Uchiha de nacimiento».",
-    "Sus vocales en orden son O · O · I · A · U.",
     "¿Quién se hace pasar por el cuarto Kazekage durante los exámenes de Konoha?",
     "Sannin asociado a serpientes que busca la inmortalidad.",
-    "Así se escribe: O _ O _ H _ M _ R _.",
-    "Comienza con «OR» y termina en «U»."
+    "Así se escribe en la ficha. O _ O _ H _ M _ R _."
    ]
   },
   {
@@ -1063,16 +1063,16 @@ bancoTodos[10]={
    ],
    "imagen": "galeria/14/naruto__madara_uchiha.webp",
    "pistas": [
-    "El enfrentamiento con su antiguo amigo dio forma al Valle del Fin.",
-    "Comparte grupo con Itachi Uchiha en «Uchiha de nacimiento».",
+    "Quise acabar con las guerras imponiendo mi propia idea de paz.",
+    "Mi ficha encaja en «Konoha (incluye exmiembros)».",
     "Combatió en el Valle del Fin.",
-    "A diferencia de Kankurō, queda fuera de «Hermanos de la Arena, incluido Gaara».",
-    "Sus vocales en orden son A · A · A · U · I · A.",
-    "Tiene 12 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «M».",
+    "El enfrentamiento con su antiguo amigo dio forma al Valle del Fin.",
+    "El nombre tiene 12 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Itachi Uchiha en «Uchiha de nacimiento».",
+    "Las vocales del nombre, en orden, son A · A · A · U · I · A.",
+    "La inicial es «M».",
     "Cofundador de la Hoja y rival del primer Hokage.",
-    "Así se escribe: M _ D _ R _ U _ H _ H _.",
-    "Comienza con «MA» y termina en «A»."
+    "Así se escribe en la ficha. M _ D _ R _  /  _ C _ I _ _."
    ]
   }
  ]

@@ -10,16 +10,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4519.webp",
    "pistas": [
-    "El cuero permite fabricar libros.",
-    "Comparte grupo con Cabra en «Criaturas adultas que dan leche con un cubo».",
-    "Come trigo.",
-    "Otra coincidencia con Oveja en «Animales que se reproducen con trigo».",
-    "Sus vocales en orden son A · A.",
-    "Tiene 4 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «V».",
-    "Permite llenar un cubo de leche.",
-    "Así se escribe: V _ C _.",
-    "Comienza con «VA» y termina en «A»."
+    "Puedo dar recursos útiles sin morir.",
+    "Me encuentro en zonas de superficie con pasto.",
+    "Puedo vivir en un corral con otros animales.",
+    "Sigo a quien sostiene trigo.",
+    "Tengo manchas y cuatro patas.",
+    "Dejo cuero que puede terminar en una biblioteca.",
+    "Con un cubo doy un alimento que elimina efectos de estado.",
+    "Al esquilar a mi pariente cubierta de hongos se obtiene un ejemplar de mi especie.",
+    "Soy el animal bovino común que se ordeña.",
+    "Así se escribe en la ficha. V _ C _."
    ]
   },
   {
@@ -31,16 +31,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4636.webp",
    "pistas": [
-    "Un rayo puede cambiar su especie.",
-    "Comparte grupo con Aldeano en «Criaturas que un rayo convierte en bruja o piglin zombificado en Java».",
+    "Me pueden guiar mientras llevo un pasajero.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Admite una montura.",
+    "Un rayo puede cambiar su especie.",
+    "El nombre tiene 5 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Aldeano en «Criaturas que un rayo convierte en bruja o piglin zombificado en Java».",
     "Otra coincidencia con Burro en «Animales que admiten una silla de montar en Java».",
-    "Sus vocales en orden son E · O.",
-    "Tiene 5 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «C».",
+    "Las vocales del nombre, en orden, son E · O.",
     "Se dirige con una zanahoria en una caña.",
-    "Así se escribe: C _ R _ _.",
-    "Comienza con «CE» y termina en «O»."
+    "Así se escribe en la ficha. C _ R _ _."
    ]
   },
   {
@@ -52,16 +52,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4645.webp",
    "pistas": [
-    "El tinte persiste después del esquilado.",
-    "Comparte grupo con Vaca en «Animales que se reproducen con trigo».",
+    "El color cambia lo que se obtiene de mí.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Admite tintes.",
-    "A diferencia de Esqueleto, queda fuera de «No muertos».",
-    "Sus vocales en orden son O · E · A.",
-    "Tiene 5 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «O».",
+    "El tinte persiste después del esquilado.",
+    "El nombre tiene 5 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Vaca en «Animales que se reproducen con trigo».",
+    "Las vocales del nombre, en orden, son O · E · A.",
+    "La inicial es «O».",
     "Las tijeras permiten obtener su lana.",
-    "Así se escribe: O _ E _ _.",
-    "Comienza con «OV» y termina en «A»."
+    "Así se escribe en la ficha. O _ E _ _."
    ]
   },
   {
@@ -74,16 +74,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4515.webp",
    "pistas": [
-    "Un huevo lanzado puede hacer aparecer varias crías.",
-    "A diferencia de Phantom, queda fuera de «No muertos».",
+    "Dejo un recurso en el suelo sin que nadie me golpee.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Se reproduce con semillas.",
-    "Sus vocales en orden son A · I · A.",
-    "Tiene 7 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «G».",
-    "La segunda posición la ocupa «A».",
+    "Un huevo lanzado puede hacer aparecer varias crías.",
+    "El nombre tiene 7 letras o cifras y 5 son distintas.",
+    "Las vocales del nombre, en orden, son A · I · A.",
+    "El nombre termina en «A».",
+    "La inicial es «G».",
     "Pone huevos sin necesidad de una pareja.",
-    "Así se escribe: G _ L _ I _ _.",
-    "Comienza con «GA» y termina en «A»."
+    "Así se escribe en la ficha. G _ L _ I _ _."
    ]
   },
   {
@@ -95,16 +95,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4623.webp",
    "pistas": [
-    "Se le puede poner armadura de diamante.",
-    "Comparte grupo con Burro en «Criaturas que se reproducen con zanahorias doradas».",
+    "Mi velocidad varía entre ejemplares.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Se doma montándolo varias veces.",
+    "Se le puede poner armadura de diamante.",
+    "El nombre tiene 7 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Burro en «Criaturas que se reproducen con zanahorias doradas».",
     "Otra coincidencia con Cerdo en «Animales que admiten una silla de montar en Java».",
-    "Sus vocales en orden son A · A · O.",
-    "Tiene 7 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «C».",
+    "Las vocales del nombre, en orden, son A · A · O.",
     "Puede llevar armadura equina.",
-    "Así se escribe: C _ B _ L _ _.",
-    "Comienza con «CA» y termina en «O»."
+    "Así se escribe en la ficha. C _ B _ L _ _."
    ]
   },
   {
@@ -116,16 +116,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4524.webp",
    "pistas": [
-    "Puede tener descendencia híbrida con otra especie.",
-    "Comparte grupo con Conejo en «Criaturas que se reproducen con zanahorias doradas».",
+    "Puedo ayudar a mudar una base.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Admite un cofre.",
+    "Puede tener descendencia híbrida con otra especie.",
+    "El nombre tiene 5 letras o cifras y 4 son distintas.",
+    "Comparte grupo con Conejo en «Criaturas que se reproducen con zanahorias doradas».",
     "Otra coincidencia con Caballo en «Animales que admiten una silla de montar en Java».",
-    "Sus vocales en orden son U · O.",
-    "Tiene 5 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «B».",
+    "Las vocales del nombre, en orden, son U · O.",
     "Puede tener una mula como descendencia.",
-    "Así se escribe: B _ R _ _.",
-    "Comienza con «BU» y termina en «O»."
+    "Así se escribe en la ficha. B _ R _ _."
    ]
   },
   {
@@ -137,16 +137,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4642.webp",
    "pistas": [
-    "Su pie interviene en la poción de salto.",
-    "Comparte grupo con Caballo en «Criaturas que se reproducen con zanahorias doradas».",
+    "Soy pequeño y me desplazo a saltos.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Salta para desplazarse.",
-    "A diferencia de Ajolote, queda fuera de «Anfibios».",
-    "Sus vocales en orden son O · E · O.",
-    "Tiene 6 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «C».",
+    "Su pie interviene en la poción de salto.",
+    "El nombre tiene 6 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Caballo en «Criaturas que se reproducen con zanahorias doradas».",
+    "Las vocales del nombre, en orden, son O · E · O.",
+    "La inicial es «C».",
     "Puede dejar una pata usada en pociones.",
-    "Así se escribe: C _ N _ J _.",
-    "Comienza con «CO» y termina en «O»."
+    "Así se escribe en la ficha. C _ N _ J _."
    ]
   },
   {
@@ -158,16 +158,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4668.webp",
    "pistas": [
-    "La armadura de escamas de armadillo le sirve de protección.",
-    "A diferencia de Burro, queda fuera de «Criaturas que se reproducen con zanahorias doradas».",
+    "Puedo defender a quien me cuida.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Acepta huesos.",
+    "La armadura de escamas de armadillo le sirve de protección.",
+    "El nombre tiene 4 letras o cifras y 3 son distintas.",
     "¿Qué animal de Minecraft se puede domesticar dándole huesos?",
-    "Sus vocales en orden son O · O.",
-    "Tiene 4 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «L».",
+    "Las vocales del nombre, en orden, son O · O.",
+    "La inicial es «L».",
     "Una vez domesticado lleva collar.",
-    "Así se escribe: L _ B _.",
-    "Comienza con «LO» y termina en «O»."
+    "Así se escribe en la ficha. L _ B _."
    ]
   },
   {
@@ -179,16 +179,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4512.webp",
    "pistas": [
-    "Puede traer regalos después de dormir.",
-    "A diferencia de Ajolote, queda fuera de «Criaturas que se pueden recoger en un cubo con agua».",
+    "Mi presencia aleja a ciertos enemigos.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Puede aparecer en aldeas.",
+    "Puede traer regalos después de dormir.",
+    "El nombre tiene 4 letras o cifras y 4 son distintas.",
     "¿Qué criatura puede dejarte regalos al despertar?",
-    "Sus vocales en orden son A · O.",
-    "Tiene 4 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «G».",
+    "Las vocales del nombre, en orden, son A · O.",
+    "La inicial es «G».",
     "Ahuyenta a los creepers.",
-    "Así se escribe: G _ T _.",
-    "Comienza con «GA» y termina en «O»."
+    "Así se escribe en la ficha. G _ T _."
    ]
   },
   {
@@ -200,16 +200,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4616.webp",
    "pistas": [
-    "Guarda objetos en la boca.",
-    "A diferencia de Vaca, queda fuera de «Animales que se reproducen con trigo».",
+    "Suelo descansar cuando sale el sol.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Puede descansar de día.",
+    "Guarda objetos en la boca.",
+    "El nombre tiene 5 letras o cifras y 3 son distintas.",
     "¿Qué criatura puede dormir con la cola sobre el hocico y llevar bayas en la boca?",
-    "Sus vocales en orden son O · O.",
-    "Tiene 5 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «Z».",
+    "Las vocales del nombre, en orden, son O · O.",
+    "La inicial es «Z».",
     "Lleva objetos en el hocico.",
-    "Así se escribe: Z _ R _ _.",
-    "Comienza con «ZO» y termina en «O»."
+    "Así se escribe en la ficha. Z _ R _ _."
    ]
   },
   {
@@ -221,16 +221,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4503.webp",
    "pistas": [
-    "Su picadura tiene un costo fatal.",
-    "A diferencia de Cerdo, queda fuera de «Animales que admiten una silla de montar en Java».",
+    "Trabajo entre flores y regreso a un hogar.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Puede picar.",
+    "Su picadura tiene un costo fatal.",
+    "El nombre tiene 5 letras o cifras y 4 son distintas.",
     "En Minecraft, ¿qué insecto produce la cera que permite proteger bloques de cobre?",
-    "Sus vocales en orden son A · E · A.",
-    "Tiene 5 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «A».",
+    "Las vocales del nombre, en orden, son A · E · A.",
+    "La inicial es «A».",
     "Poliniza cultivos y vuelve a su colmena.",
-    "Así se escribe: A _ E _ _.",
-    "Comienza con «AB» y termina en «A»."
+    "Así se escribe en la ficha. A _ E _ _."
    ]
   },
   {
@@ -243,16 +243,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4650.webp",
    "pistas": [
-    "Su huevo se encuentra en grava sospechosa de ruinas cálidas.",
-    "Comparte grupo con Tortuga en «Criaturas que salen de huevos colocados como bloques».",
+    "Busco cosas antiguas bajo tus pies.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Nace de un huevo grande.",
+    "Su huevo se encuentra en grava sospechosa de ruinas cálidas.",
+    "El nombre tiene 7 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Tortuga en «Criaturas que salen de huevos colocados como bloques».",
     "¿Qué criatura antigua de Minecraft desentierra semillas con su enorme hocico?",
-    "A diferencia de Wither, queda fuera de «No muertos».",
-    "Sus vocales en orden son I · E.",
-    "Tiene 7 caracteres alfanuméricos y termina en «R».",
+    "Las vocales del nombre, en orden, son I · E.",
     "Desentierra semillas de plantas antiguas.",
-    "Así se escribe: S _ I _ F _ _.",
-    "Comienza con «SN» y termina en «R»."
+    "Así se escribe en la ficha. S _ I _ F _ _."
    ]
   },
   {
@@ -262,16 +262,16 @@ bancoTodos[2]={
    "alias": [],
    "imagen": "galeria/15/todos_panda.webp",
    "pistas": [
-    "La genética influye en su personalidad.",
-    "A diferencia de Cubo de magma, queda fuera de «Criaturas exclusivas del Nether en su aparición natural».",
+    "Mi comportamiento varía según mi herencia.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Habita junglas.",
-    "Sus vocales en orden son A · A.",
-    "Tiene 5 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «P».",
-    "La segunda posición la ocupa «A».",
+    "La genética influye en su personalidad.",
+    "El nombre tiene 5 letras o cifras y 4 son distintas.",
+    "Las vocales del nombre, en orden, son A · A.",
+    "El nombre termina en «A».",
+    "La inicial es «P».",
     "Su comida característica es el bambú.",
-    "Así se escribe: P _ N _ _.",
-    "Comienza con «PA» y termina en «A»."
+    "Así se escribe en la ficha. P _ N _ _."
    ]
   },
   {
@@ -283,16 +283,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/todos_aldeano.webp",
    "pistas": [
-    "Un atril puede cambiar su oficio.",
-    "Comparte grupo con Cerdo en «Criaturas que un rayo convierte en bruja o piglin zombificado en Java».",
+    "Mi rutina depende de los bloques cercanos.",
     "Puede adoptar una profesión.",
-    "A diferencia de Bacalao, queda fuera de «Peces».",
-    "Sus vocales en orden son A · E · A · O.",
-    "Tiene 7 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «A».",
+    "Un atril puede cambiar su oficio.",
+    "El nombre tiene 7 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Cerdo en «Criaturas que un rayo convierte en bruja o piglin zombificado en Java».",
+    "Las vocales del nombre, en orden, son A · E · A · O.",
+    "El nombre termina en «O».",
+    "La inicial es «A».",
     "Comercia con esmeraldas.",
-    "Así se escribe: A _ D _ A _ _.",
-    "Comienza con «AL» y termina en «O»."
+    "Así se escribe en la ficha. A _ D _ A _ _."
    ]
   },
   {
@@ -304,16 +304,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/todos_golemdehierro.webp",
    "pistas": [
-    "Las grietas de su cuerpo indican daño.",
-    "Comparte grupo con Gólem de nieve en «Gólems».",
+    "Protejo a una comunidad de los ataques.",
     "Puede ofrecer una amapola.",
-    "A diferencia de Renacuajo, queda fuera de «Anfibios».",
-    "Sus vocales en orden son O · E · E · I · E · O.",
-    "Tiene 13 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «G».",
+    "Las grietas de su cuerpo indican daño.",
+    "El nombre tiene 13 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Gólem de nieve en «Gólems».",
+    "Las vocales del nombre, en orden, son O · E · E · I · E · O.",
+    "El nombre termina en «O».",
+    "La inicial es «G».",
     "Defiende aldeas y tiene cuerpo metálico.",
-    "Así se escribe: G _ L _ M _ E _ I _ R _ _.",
-    "Comienza con «GÓ» y termina en «O»."
+    "Así se escribe en la ficha. G _ L _ M  /  D _  /  _ I _ R _ _."
    ]
   },
   {
@@ -325,16 +325,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/todos_golemdenieve.webp",
    "pistas": [
-    "Las tijeras revelan la cara bajo una calabaza.",
-    "Comparte grupo con Gólem de hierro en «Gólems».",
+    "Puedo modificar el suelo al caminar.",
     "Puede dejar un rastro blanco.",
-    "A diferencia de Caballo, queda fuera de «Criaturas que se reproducen con zanahorias doradas».",
-    "Sus vocales en orden son O · E · E · I · E · E.",
-    "Tiene 12 caracteres alfanuméricos y termina en «E».",
-    "La inicial es la «G».",
+    "Las tijeras revelan la cara bajo una calabaza.",
+    "El nombre tiene 12 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Gólem de hierro en «Gólems».",
+    "Las vocales del nombre, en orden, son O · E · E · I · E · E.",
+    "El nombre termina en «E».",
+    "La inicial es «G».",
     "Se fabrica con una calabaza y dos bloques de nieve.",
-    "Así se escribe: G _ L _ M _ E _ I _ V _.",
-    "Comienza con «GÓ» y termina en «E»."
+    "Así se escribe en la ficha. G _ L _ M  /  D _  /  _ I _ V _."
    ]
   },
   {
@@ -347,16 +347,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/todos_camello.webp",
    "pistas": [
-    "Se sienta sin necesidad de recibir órdenes.",
-    "Comparte grupo con Cerdo en «Animales que admiten una silla de montar en Java».",
+    "Me adapto a viajes compartidos por el desierto.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Se alimenta de cactus.",
-    "A diferencia de Esqueleto del Wither, queda fuera de «No muertos».",
-    "Sus vocales en orden son A · E · O.",
-    "Tiene 7 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «C».",
+    "Se sienta sin necesidad de recibir órdenes.",
+    "El nombre tiene 7 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Cerdo en «Animales que admiten una silla de montar en Java».",
+    "Las vocales del nombre, en orden, son A · E · O.",
+    "La inicial es «C».",
     "Puede transportar a dos personas a la vez.",
-    "Así se escribe: C _ M _ L _ _.",
-    "Comienza con «CA» y termina en «O»."
+    "Así se escribe en la ficha. C _ M _ L _ _."
    ]
   },
   {
@@ -368,16 +368,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/todos_cabra.webp",
    "pistas": [
-    "Al embestir ciertos bloques puede perder un cuerno.",
-    "Comparte grupo con Vaca en «Criaturas adultas que dan leche con un cubo».",
+    "Prefiero las alturas y salto muy lejos.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Vive en zonas montañosas.",
+    "Al embestir ciertos bloques puede perder un cuerno.",
+    "El nombre tiene 5 letras o cifras y 4 son distintas.",
+    "Comparte grupo con Vaca en «Criaturas adultas que dan leche con un cubo».",
     "Otra coincidencia con Oveja en «Animales que se reproducen con trigo».",
-    "Sus vocales en orden son A · A.",
-    "Tiene 5 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «C».",
+    "Las vocales del nombre, en orden, son A · A.",
     "Puede perder un cuerno al embestir.",
-    "Así se escribe: C _ B _ _.",
-    "Comienza con «CA» y termina en «A»."
+    "Así se escribe en la ficha. C _ B _ _."
    ]
   },
   {
@@ -389,16 +389,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4523.webp",
    "pistas": [
-    "Juega con objetos tirados al agua.",
-    "A diferencia de Camello, queda fuera de «Animales que admiten una silla de montar en Java».",
+    "Puedo ayudar a un nadador a desplazarse.",
+    "Mi ficha encaja en «Delfines, calamares y peces».",
     "Necesita respirar aire.",
+    "Juega con objetos tirados al agua.",
+    "El nombre tiene 6 letras o cifras y 6 son distintas.",
     "¿Qué criatura puede guiarte a un tesoro si le das pescado?",
-    "Sus vocales en orden son E · I.",
-    "Tiene 6 caracteres alfanuméricos y termina en «N».",
-    "La inicial es la «D».",
+    "Las vocales del nombre, en orden, son E · I.",
+    "La inicial es «D».",
     "Su gracia mejora la velocidad al nadar.",
-    "Así se escribe: D _ L _ Í _.",
-    "Comienza con «DE» y termina en «N»."
+    "Así se escribe en la ficha. D _ L _ Í _."
    ]
   },
   {
@@ -410,16 +410,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4653.webp",
    "pistas": [
-    "Deja un ingrediente para libros con pluma.",
-    "A diferencia de Zombi, queda fuera de «No muertos».",
+    "Mi defensa oscurece el agua.",
     "Tiene tentáculos.",
+    "Deja un ingrediente para libros con pluma.",
+    "El nombre tiene 7 letras o cifras y 5 son distintas.",
     "En Minecraft, ¿de qué criatura común se obtiene directamente un saco de tinta negro al morir?",
-    "Sus vocales en orden son A · A · A.",
     "¿Qué criatura de Minecraft deja caer tinta negra al morir y nada en ríos y océanos?",
-    "Tiene 7 caracteres alfanuméricos y termina en «R».",
+    "Las vocales del nombre, en orden, son A · A · A.",
+    "La inicial es «C».",
     "Suelta sacos de tinta.",
-    "Así se escribe: C _ L _ M _ _.",
-    "Comienza con «CA» y termina en «R»."
+    "Así se escribe en la ficha. C _ L _ M _ _."
    ]
   },
   {
@@ -431,16 +431,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4644.webp",
    "pistas": [
-    "Nada río arriba en el mundo real y aparece en ríos del juego.",
-    "Comparte grupo con Bacalao en «Peces».",
+    "Puedo ser parte de un banco en un río.",
+    "Mi ficha encaja en «Capturables con cubo».",
     "Cabe en un cubo.",
+    "Nada río arriba en el mundo real y aparece en ríos del juego.",
+    "El nombre tiene 6 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Bacalao en «Peces».",
     "Otra coincidencia con Bacalao en «Criaturas que se pueden recoger en un cubo con agua».",
-    "Sus vocales en orden son A · O.",
-    "Tiene 6 caracteres alfanuméricos y termina en «N».",
-    "La inicial es la «S».",
+    "Las vocales del nombre, en orden, son A · O.",
     "Pez rojizo que aparece en ríos.",
-    "Así se escribe: S _ L _ Ó _.",
-    "Comienza con «SA» y termina en «N»."
+    "Así se escribe en la ficha. S _ L _ Ó _."
    ]
   },
   {
@@ -452,16 +452,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4517.webp",
    "pistas": [
-    "Es una presa habitual del delfín.",
-    "Comparte grupo con Pez globo en «Peces».",
+    "Suelo aparecer en grupos en el océano.",
+    "Mi ficha encaja en «Capturables con cubo».",
     "Puede cocinarse.",
+    "Es una presa habitual del delfín.",
+    "El nombre tiene 7 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Pez globo en «Peces».",
     "Otra coincidencia con Pez globo en «Criaturas que se pueden recoger en un cubo con agua».",
-    "Sus vocales en orden son A · A · A · O.",
-    "Tiene 7 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «B».",
+    "Las vocales del nombre, en orden, son A · A · A · O.",
     "Pez de tonos pardos común en el océano.",
-    "Así se escribe: B _ C _ L _ _.",
-    "Comienza con «BA» y termina en «O»."
+    "Así se escribe en la ficha. B _ C _ L _ _."
    ]
   },
   {
@@ -473,16 +473,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4641.webp",
    "pistas": [
-    "Es ingrediente de una poción de respiración acuática.",
-    "Comparte grupo con Salmón en «Peces».",
+    "Mi tamaño cambia ante una amenaza.",
+    "Mi ficha encaja en «Capturables con cubo».",
     "Se usa en una poción de respiración acuática.",
-    "¿Qué ingrediente permite preparar respiración acuática a partir de una poción rara?",
+    "Es ingrediente de una poción de respiración acuática.",
+    "El nombre tiene 8 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Salmón en «Peces».",
     "Otra coincidencia con Ajolote en «Criaturas que se pueden recoger en un cubo con agua».",
-    "Sus vocales en orden son E · O · O.",
-    "Tiene 8 caracteres alfanuméricos y termina en «O».",
+    "¿Qué ingrediente permite preparar respiración acuática a partir de una poción rara?",
     "Se infla y envenena.",
-    "Así se escribe: P _ Z _ L _ B _.",
-    "Comienza con «PE» y termina en «O»."
+    "Así se escribe en la ficha. P _ Z  /  G _ O _ _."
    ]
   },
   {
@@ -494,16 +494,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4499.webp",
    "pistas": [
+    "Puedo ayudar en una batalla submarina.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
+    "Puede hacerse el muerto.",
     "Puede simular su muerte durante una pelea.",
     "Comparte grupo con Renacuajo en «Anfibios».",
-    "Puede hacerse el muerto.",
-    "¿Qué criatura de Minecraft tiene branquias externas, vive bajo el agua y puede hacerse la muerta?",
     "Otra coincidencia con Renacuajo en «Criaturas que se pueden recoger en un cubo con agua».",
-    "Sus vocales en orden son A · O · O · E.",
+    "¿Qué criatura de Minecraft tiene branquias externas, vive bajo el agua y puede hacerse la muerta?",
     "¿Qué criatura puede fingir estar muerto bajo el agua?",
     "Anfibio con una variante azul muy rara.",
-    "Así se escribe: A _ O _ O _ _.",
-    "Comienza con «AJ» y termina en «E»."
+    "Así se escribe en la ficha. A _ O _ O _ _."
    ]
   },
   {
@@ -515,16 +515,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/minecraft__rana.webp",
    "pistas": [
-    "El color de cierta luz depende de su variante.",
-    "Comparte grupo con Ajolote en «Anfibios».",
+    "Mi aspecto depende del clima de mi infancia.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Puede comer pequeños cubos de magma.",
-    "A diferencia de Ahogado, queda fuera de «No muertos».",
-    "Sus vocales en orden son A · A.",
-    "Tiene 4 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «R».",
+    "El color de cierta luz depende de su variante.",
+    "El nombre tiene 4 letras o cifras y 3 son distintas.",
+    "Comparte grupo con Ajolote en «Anfibios».",
+    "Las vocales del nombre, en orden, son A · A.",
+    "La inicial es «R».",
     "Produce bloques luminosos y antes fue renacuajo.",
-    "Así se escribe: R _ N _.",
-    "Comienza con «RA» y termina en «A»."
+    "Así se escribe en la ficha. R _ N _."
    ]
   },
   {
@@ -536,16 +536,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4657.webp",
    "pistas": [
-    "Un cubo permite decidir en qué clima crecerá.",
-    "Comparte grupo con Rana en «Anfibios».",
+    "Mi hogar actual no es el de mi etapa adulta.",
+    "Mi ficha encaja en «Capturables con cubo».",
     "Puede llevarse en un cubo.",
-    "¿Cómo se llama la fase acuática de una rana de Minecraft antes de hacerse adulta?",
+    "Un cubo permite decidir en qué clima crecerá.",
+    "El nombre tiene 9 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Rana en «Anfibios».",
     "Otra coincidencia con Bacalao en «Criaturas que se pueden recoger en un cubo con agua».",
-    "Sus vocales en orden son E · A · U · A · O.",
-    "Tiene 9 caracteres alfanuméricos y termina en «O».",
+    "¿Cómo se llama la fase acuática de una rana de Minecraft antes de hacerse adulta?",
     "El clima determina en qué variedad de rana se convierte.",
-    "Así se escribe: R _ N _ C _ A _ _.",
-    "Comienza con «RE» y termina en «O»."
+    "Así se escribe en la ficha. R _ N _ C _ A _ _."
    ]
   },
   {
@@ -557,16 +557,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/todos_tortuga.webp",
    "pistas": [
-    "Recuerda la playa de su nacimiento.",
-    "Comparte grupo con Sniffer en «Criaturas que salen de huevos colocados como bloques».",
+    "Regreso a un lugar concreto para reproducirme.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Pone huevos en arena.",
-    "A diferencia de Caballo, queda fuera de «Animales que admiten una silla de montar en Java».",
-    "Sus vocales en orden son O · U · A.",
-    "Tiene 7 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «T».",
+    "Recuerda la playa de su nacimiento.",
+    "El nombre tiene 7 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Sniffer en «Criaturas que salen de huevos colocados como bloques».",
+    "Las vocales del nombre, en orden, son O · U · A.",
+    "La inicial es «T».",
     "Deja una escama al alcanzar la edad adulta.",
-    "Así se escribe: T _ R _ U _ _.",
-    "Comienza con «TO» y termina en «A»."
+    "Así se escribe en la ficha. T _ R _ U _ _."
    ]
   },
   {
@@ -578,16 +578,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4621.webp",
    "pistas": [
-    "Puede causar daño al golpear sus espinas.",
-    "A diferencia de Phantom, queda fuera de «No muertos».",
+    "Patrullo una estructura sumergida.",
     "Se asocia a la prismarina.",
-    "Sus vocales en orden son U · A · I · A.",
-    "Tiene 8 caracteres alfanuméricos y termina en «N».",
-    "La inicial es la «G».",
+    "Puede causar daño al golpear sus espinas.",
+    "El nombre tiene 8 letras o cifras y 7 son distintas.",
+    "Las vocales del nombre, en orden, son U · A · I · A.",
     "La segunda posición la ocupa «U».",
+    "El nombre termina en «N».",
+    "La inicial es «G».",
     "Ataca con un rayo junto a monumentos oceánicos.",
-    "Así se escribe: G _ A _ D _ Á _.",
-    "Comienza con «GU» y termina en «N»."
+    "Así se escribe en la ficha. G _ A _ D _ Á _."
    ]
   },
   {
@@ -599,16 +599,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4525.webp",
    "pistas": [
-    "A veces lleva una concha de nautilo.",
-    "Comparte grupo con Esqueleto del Wither en «No muertos».",
+    "Conservo algo de lo que fui en tierra.",
     "Es un no muerto.",
-    "A diferencia de Ajolote, queda fuera de «Criaturas que se pueden recoger en un cubo con agua».",
-    "Sus vocales en orden son A · O · A · O.",
-    "Tiene 7 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «A».",
+    "A veces lleva una concha de nautilo.",
+    "El nombre tiene 7 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Esqueleto del Wither en «No muertos».",
+    "Las vocales del nombre, en orden, son A · O · A · O.",
+    "El nombre termina en «O».",
+    "La inicial es «A».",
     "Puede atacar bajo el agua con tridente.",
-    "Así se escribe: A _ O _ A _ _.",
-    "Comienza con «AH» y termina en «O»."
+    "Así se escribe en la ficha. A _ O _ A _ _."
    ]
   },
   {
@@ -620,16 +620,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4670.webp",
    "pistas": [
-    "Las puertas de madera son vulnerables en dificultad alta.",
-    "Comparte grupo con Wither en «No muertos».",
+    "Puedo contagiar a un habitante de una aldea.",
     "Puede llevar armadura.",
-    "A diferencia de Cabra, queda fuera de «Animales que se reproducen con trigo».",
-    "Sus vocales en orden son O · I.",
-    "Tiene 5 caracteres alfanuméricos y termina en «I».",
-    "La inicial es la «Z».",
+    "Las puertas de madera son vulnerables en dificultad alta.",
+    "El nombre tiene 5 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Wither en «No muertos».",
+    "Las vocales del nombre, en orden, son O · I.",
+    "El nombre termina en «I».",
+    "La inicial es «Z».",
     "No muerto que puede convertir aldeanos.",
-    "Así se escribe: Z _ M _ _.",
-    "Comienza con «ZO» y termina en «I»."
+    "Así se escribe en la ficha. Z _ M _ _."
    ]
   },
   {
@@ -641,16 +641,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4648.webp",
    "pistas": [
-    "La pólvora de otra criatura puede convertirse en disco gracias a su puntería.",
-    "Comparte grupo con Ahogado en «No muertos».",
+    "Me conviene mantener la distancia para atacar.",
     "Puede arder bajo el sol.",
-    "A diferencia de Cerdo, queda fuera de «Animales que admiten una silla de montar en Java».",
-    "Sus vocales en orden son E · U · E · E · O.",
-    "Tiene 9 caracteres alfanuméricos y termina en «O».",
-    "La inicial es la «E».",
+    "La pólvora de otra criatura puede convertirse en disco gracias a su puntería.",
+    "El nombre tiene 9 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Ahogado en «No muertos».",
+    "Las vocales del nombre, en orden, son E · U · E · E · O.",
+    "El nombre termina en «O».",
+    "La inicial es «E».",
     "Usa arco y deja huesos.",
-    "Así se escribe: E _ Q _ E _ E _ _.",
-    "Comienza con «ES» y termina en «O»."
+    "Así se escribe en la ficha. E _ Q _ E _ E _ _."
    ]
   },
   {
@@ -662,16 +662,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4652.webp",
    "pistas": [
-    "Puede llevar un jinete armado con arco.",
-    "A diferencia de Burro, queda fuera de «Criaturas que se reproducen con zanahorias doradas».",
+    "La luz del día cambia mi agresividad.",
     "Puede escalar paredes.",
-    "Sus vocales en orden son A · A · A.",
-    "Tiene 5 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «A».",
+    "Puede llevar un jinete armado con arco.",
+    "El nombre tiene 5 letras o cifras y 3 son distintas.",
+    "Las vocales del nombre, en orden, son A · A · A.",
     "La segunda posición la ocupa «R».",
+    "El nombre termina en «A».",
+    "La inicial es «A».",
     "Tiene ocho patas y puede dejar hilo.",
-    "Así se escribe: A _ A _ _.",
-    "Comienza con «AR» y termina en «A»."
+    "Así se escribe en la ficha. A _ A _ _."
    ]
   },
   {
@@ -681,16 +681,16 @@ bancoTodos[2]={
    "alias": [],
    "imagen": "galeria/15/4521.webp",
    "pistas": [
-    "Los felinos le sirven al jugador como defensa.",
-    "A diferencia de Pez globo, queda fuera de «Criaturas que se pueden recoger en un cubo con agua».",
+    "Me acerco en silencio antes de atacar.",
     "Le teme a los gatos.",
-    "Sus vocales en orden son E · E · E.",
-    "Tiene 7 caracteres alfanuméricos y termina en «R».",
-    "La inicial es la «C».",
+    "Los felinos le sirven al jugador como defensa.",
+    "El nombre tiene 7 letras o cifras y 4 son distintas.",
+    "Las vocales del nombre, en orden, son E · E · E.",
     "La segunda posición la ocupa «R».",
+    "El nombre termina en «R».",
+    "La inicial es «C».",
     "Sisea antes de explotar.",
-    "Así se escribe: C _ E _ P _ _.",
-    "Comienza con «CR» y termina en «R»."
+    "Así se escribe en la ficha. C _ E _ P _ _."
    ]
   },
   {
@@ -700,16 +700,16 @@ bancoTodos[2]={
    "alias": [],
    "imagen": "galeria/15/4613.webp",
    "pistas": [
-    "El agua le hace daño.",
-    "Comparte grupo con Blaze en «Criaturas que arrojan perlas de ender o varas de blaze como botín».",
+    "El contacto visual puede provocar una pelea.",
     "Puede mover bloques.",
-    "A diferencia de Vaca, queda fuera de «Animales que se reproducen con trigo».",
-    "Sus vocales en orden son E · E · A.",
-    "Tiene 8 caracteres alfanuméricos y termina en «N».",
-    "La inicial es la «E».",
+    "El agua le hace daño.",
+    "El nombre tiene 8 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Blaze en «Criaturas que arrojan perlas de ender o varas de blaze como botín».",
+    "Las vocales del nombre, en orden, son E · E · A.",
+    "El nombre termina en «N».",
+    "La inicial es «E».",
     "Se enfurece al mirarlo a los ojos y se teletransporta.",
-    "Así se escribe: E _ D _ R _ A _.",
-    "Comienza con «EN» y termina en «N»."
+    "Así se escribe en la ficha. E _ D _ R _ A _."
    ]
   },
   {
@@ -721,16 +721,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4635.webp",
    "pistas": [
-    "Dormir previene su aparición natural.",
-    "Comparte grupo con Wither en «No muertos».",
+    "Castigo un mal hábito nocturno.",
     "Aparece tras pasar noches sin dormir.",
-    "A diferencia de Burro, queda fuera de «Criaturas que se reproducen con zanahorias doradas».",
-    "Sus vocales en orden son A · O.",
-    "Tiene 7 caracteres alfanuméricos y termina en «M».",
-    "La inicial es la «P».",
+    "Dormir previene su aparición natural.",
+    "El nombre tiene 7 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Wither en «No muertos».",
+    "Las vocales del nombre, en orden, son A · O.",
+    "El nombre termina en «M».",
+    "La inicial es «P».",
     "Vuela y su membrana repara élitros.",
-    "Así se escribe: P _ A _ T _ _.",
-    "Comienza con «PH» y termina en «M»."
+    "Así se escribe en la ficha. P _ A _ T _ _."
    ]
   },
   {
@@ -742,16 +742,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4666.webp",
    "pistas": [
-    "Puede beber una poción al caer al agua.",
-    "A diferencia de Wither, queda fuera de «No muertos».",
+    "Combino ataques a distancia y curación.",
     "Puede curarse.",
-    "Sus vocales en orden son U · A.",
-    "Tiene 5 caracteres alfanuméricos y termina en «A».",
-    "La inicial es la «B».",
+    "Puede beber una poción al caer al agua.",
+    "El nombre tiene 5 letras o cifras y 5 son distintas.",
+    "Las vocales del nombre, en orden, son U · A.",
     "La segunda posición la ocupa «R».",
+    "El nombre termina en «A».",
+    "La inicial es «B».",
     "Lanza pociones y lleva sombrero puntiagudo.",
-    "Así se escribe: B _ U _ _.",
-    "Comienza con «BR» y termina en «A»."
+    "Así se escribe en la ficha. B _ U _ _."
    ]
   },
   {
@@ -763,16 +763,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4615.webp",
    "pistas": [
-    "Su botín permite evitar una muerte.",
-    "Comparte grupo con Saqueador en «Illagers».",
+    "Puedo delegar parte del combate en aliados.",
     "Ataca con colmillos.",
-    "A diferencia de Ghast, queda fuera de «Criaturas exclusivas del Nether en su aparición natural».",
-    "Sus vocales en orden son E · O · A · O.",
-    "Tiene 8 caracteres alfanuméricos y termina en «R».",
-    "La inicial es la «E».",
+    "Su botín permite evitar una muerte.",
+    "El nombre tiene 8 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Saqueador en «Illagers».",
+    "Las vocales del nombre, en orden, son E · O · A · O.",
+    "El nombre termina en «R».",
+    "La inicial es «E».",
     "Deja un tótem de inmortalidad.",
-    "Así se escribe: E _ O _ A _ O _.",
-    "Comienza con «EV» y termina en «R»."
+    "Así se escribe en la ficha. E _ O _ A _ O _."
    ]
   },
   {
@@ -784,16 +784,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4661.webp",
    "pistas": [
-    "Atraviesa paredes incluso con una espada en la mano.",
-    "A diferencia de Bacalao, queda fuera de «Peces».",
+    "Mi tamaño disimula el peligro de perseguirte.",
     "Cruza bloques sólidos.",
-    "Sus vocales en orden son E.",
-    "Tiene 3 caracteres alfanuméricos y termina en «X».",
-    "La inicial es la «V».",
+    "Atraviesa paredes incluso con una espada en la mano.",
+    "El nombre tiene 3 letras o cifras y 3 son distintas.",
+    "Las vocales del nombre, en orden, son E.",
     "La segunda posición la ocupa «E».",
+    "El nombre termina en «X».",
+    "La inicial es «V».",
     "Lo invoca un evocador y lleva una espada.",
-    "Así se escribe: V _ _.",
-    "Sus iniciales empiezan por V y termina en X."
+    "Así se escribe en la ficha. V _ _."
    ]
   },
   {
@@ -805,16 +805,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4665.webp",
    "pistas": [
-    "Puede detectar vibraciones a través de la oscuridad.",
-    "A diferencia de Renacuajo, queda fuera de «Anfibios».",
+    "Dependo de sentidos distintos de la vista.",
     "Detecta vibraciones.",
+    "Puede detectar vibraciones a través de la oscuridad.",
+    "El nombre tiene 6 letras o cifras y 6 son distintas.",
     "¿Qué criatura se genera al activar suficientes veces un chillador natural de sculk bajo condiciones válidas?",
-    "Sus vocales en orden son A · E.",
-    "Tiene 6 caracteres alfanuméricos y termina en «N».",
-    "La inicial es la «W».",
+    "Las vocales del nombre, en orden, son A · E.",
+    "El nombre termina en «N».",
+    "La inicial es «W».",
     "Gigante ciego del bioma de oscuridad profunda.",
-    "Así se escribe: W _ R _ E _.",
-    "Comienza con «WA» y termina en «N»."
+    "Así se escribe en la ficha. W _ R _ E _."
    ]
   },
   {
@@ -826,16 +826,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/todos_slime.webp",
    "pistas": [
-    "La fase lunar influye en sus apariciones en pantanos.",
-    "Comparte grupo con Cubo de magma en «Criaturas que se dividen al morir en tamaños grandes».",
+    "Una victoria contra mí puede multiplicar el problema.",
     "Al morir puede dividirse.",
-    "A diferencia de Caballo, queda fuera de «Criaturas que se reproducen con zanahorias doradas».",
-    "Sus vocales en orden son I · E.",
-    "Tiene 5 caracteres alfanuméricos y termina en «E».",
-    "La inicial es la «S».",
+    "La fase lunar influye en sus apariciones en pantanos.",
+    "El nombre tiene 5 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Cubo de magma en «Criaturas que se dividen al morir en tamaños grandes».",
+    "Las vocales del nombre, en orden, son I · E.",
+    "El nombre termina en «E».",
+    "La inicial es «S».",
     "Cubo verde que deja bolas pegajosas.",
-    "Así se escribe: S _ I _ _.",
-    "Comienza con «SL» y termina en «E»."
+    "Así se escribe en la ficha. S _ I _ _."
    ]
   },
   {
@@ -847,16 +847,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/todos_saqueador.webp",
    "pistas": [
-    "Su arma se puede romper tras muchos disparos.",
-    "Comparte grupo con Evocador en «Illagers».",
+    "Puedo integrar una patrulla lejos de una aldea.",
     "Participa en incursiones.",
-    "A diferencia de Salmón, queda fuera de «Criaturas que se pueden recoger en un cubo con agua».",
-    "Sus vocales en orden son A · U · E · A · O.",
-    "Tiene 9 caracteres alfanuméricos y termina en «R».",
-    "La inicial es la «S».",
+    "Su arma se puede romper tras muchos disparos.",
+    "El nombre tiene 9 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Evocador en «Illagers».",
+    "Las vocales del nombre, en orden, son A · U · E · A · O.",
+    "El nombre termina en «R».",
+    "La inicial es «S».",
     "Usa una ballesta en puestos de avanzada.",
-    "Así se escribe: S _ Q _ E _ D _ _.",
-    "Comienza con «SA» y termina en «R»."
+    "Así se escribe en la ficha. S _ Q _ E _ D _ _."
    ]
   },
   {
@@ -866,16 +866,16 @@ bancoTodos[2]={
    "alias": [],
    "imagen": "galeria/15/4505.webp",
    "pistas": [
-    "Su botín sirve de combustible para elaborar pociones.",
-    "Comparte grupo con Ghast en «Criaturas que disparan bolas de fuego en el Nether».",
+    "Custodio una fortaleza en otra dimensión.",
+    "Mi ficha encaja en «Criaturas del Nether».",
     "Dispara proyectiles ardientes.",
-    "¿Qué criatura de Minecraft deja varas que se usan para fabricar el soporte de pociones?",
+    "Su botín sirve de combustible para elaborar pociones.",
+    "El nombre tiene 5 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Ghast en «Criaturas que disparan bolas de fuego en el Nether».",
     "Otra coincidencia con Esqueleto del Wither en «Criaturas exclusivas del Nether en su aparición natural».",
-    "Sus vocales en orden son A · E.",
-    "Tiene 5 caracteres alfanuméricos y termina en «E».",
+    "¿Qué criatura de Minecraft deja varas que se usan para fabricar el soporte de pociones?",
     "Sus varas sirven para fabricar un soporte de pociones.",
-    "Así se escribe: B _ A _ _.",
-    "Comienza con «BL» y termina en «E»."
+    "Así se escribe en la ficha. B _ A _ _."
    ]
   },
   {
@@ -885,16 +885,16 @@ bancoTodos[2]={
    "alias": [],
    "imagen": "galeria/15/4618.webp",
    "pistas": [
-    "Una devolución al remitente da un desafío.",
-    "Comparte grupo con Blaze en «Criaturas que disparan bolas de fuego en el Nether».",
+    "Puedo atacar desde muy alto en espacios abiertos.",
+    "Mi ficha encaja en «Criaturas del Nether».",
     "Vuela sobre la lava.",
+    "Una devolución al remitente da un desafío.",
+    "El nombre tiene 5 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Blaze en «Criaturas que disparan bolas de fuego en el Nether».",
     "Otra coincidencia con Blaze en «Criaturas exclusivas del Nether en su aparición natural».",
-    "Sus vocales en orden son A.",
-    "Tiene 5 caracteres alfanuméricos y termina en «T».",
-    "La inicial es la «G».",
+    "Las vocales del nombre, en orden, son A.",
     "Criatura blanca flotante que deja lágrimas.",
-    "Así se escribe: G _ A _ _.",
-    "Comienza con «GH» y termina en «T»."
+    "Así se escribe en la ficha. G _ A _ _."
    ]
   },
   {
@@ -904,16 +904,16 @@ bancoTodos[2]={
    "alias": [],
    "imagen": "galeria/15/4637.webp",
    "pistas": [
-    "El oro cambia su actitud hacia el jugador.",
-    "Comparte grupo con Ghast en «Criaturas exclusivas del Nether en su aparición natural».",
+    "Me interesa el material de lo que llevás puesto.",
+    "Mi ficha encaja en «Criaturas del Nether».",
     "Reacciona a la armadura de oro.",
+    "El oro cambia su actitud hacia el jugador.",
+    "El nombre tiene 6 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Ghast en «Criaturas exclusivas del Nether en su aparición natural».",
     "¿Qué criatura de Minecraft se enfurece si abrís un cofre a su lado aunque lleves armadura dorada?",
-    "A diferencia de Oveja, queda fuera de «Animales que se reproducen con trigo».",
-    "Sus vocales en orden son I · I.",
-    "Tiene 6 caracteres alfanuméricos y termina en «N».",
+    "Las vocales del nombre, en orden, son I · I.",
     "Acepta lingotes dorados para el trueque.",
-    "Así se escribe: P _ G _ I _.",
-    "Comienza con «PI» y termina en «N»."
+    "Así se escribe en la ficha. P _ G _ I _."
    ]
   },
   {
@@ -925,16 +925,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4656.webp",
    "pistas": [
-    "Tiembla al salir de la lava.",
-    "Comparte grupo con Cerdo en «Animales que admiten una silla de montar en Java».",
+    "Puedo transportar pasajeros por donde otros arden.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Cambia de color cuando tiene frío.",
-    "¿Qué criatura de Minecraft se puede montar para atravesar los océanos de lava del Nether?",
+    "Tiembla al salir de la lava.",
+    "El nombre tiene 7 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Cerdo en «Animales que admiten una silla de montar en Java».",
     "Otra coincidencia con Piglin en «Criaturas exclusivas del Nether en su aparición natural».",
-    "Sus vocales en orden son I · E.",
-    "Tiene 7 caracteres alfanuméricos y termina en «R».",
+    "¿Qué criatura de Minecraft se puede montar para atravesar los océanos de lava del Nether?",
     "Montura que camina sobre lava.",
-    "Así se escribe: S _ R _ D _ _.",
-    "Comienza con «ST» y termina en «R»."
+    "Así se escribe en la ficha. S _ R _ D _ _."
    ]
   },
   {
@@ -944,16 +944,16 @@ bancoTodos[2]={
    "alias": [],
    "imagen": "galeria/15/4622.webp",
    "pistas": [
-    "Los hongos distorsionados le dan miedo.",
-    "Comparte grupo con Strider en «Criaturas exclusivas del Nether en su aparición natural».",
+    "Mi fuerza puede lanzar a alguien hacia arriba.",
+    "Mi ficha encaja en «Criaturas criables en Java».",
     "Puede soltar carne de cerdo.",
-    "A diferencia de Phantom, queda fuera de «No muertos».",
-    "Sus vocales en orden son O · I.",
-    "Tiene 6 caracteres alfanuméricos y termina en «N».",
-    "La inicial es la «H».",
+    "Los hongos distorsionados le dan miedo.",
+    "El nombre tiene 6 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Strider en «Criaturas exclusivas del Nether en su aparición natural».",
+    "Las vocales del nombre, en orden, son O · I.",
+    "La inicial es «H».",
     "Huye de los hongos distorsionados.",
-    "Así se escribe: H _ G _ I _.",
-    "Comienza con «HO» y termina en «N»."
+    "Así se escribe en la ficha. H _ G _ I _."
    ]
   },
   {
@@ -965,16 +965,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/4627.webp",
    "pistas": [
-    "Una rana puede convertir al ejemplar pequeño en iluminación.",
-    "Comparte grupo con Slime en «Criaturas que se dividen al morir en tamaños grandes».",
+    "Los ejemplares pequeños tienen un uso especial.",
+    "Mi ficha encaja en «Criaturas del Nether».",
     "Se divide al morir.",
-    "¿Qué criatura pequeña debe comer una rana de Minecraft para producir una luz de rana?",
+    "Una rana puede convertir al ejemplar pequeño en iluminación.",
+    "El nombre tiene 11 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Slime en «Criaturas que se dividen al morir en tamaños grandes».",
     "Otra coincidencia con Hoglin en «Criaturas exclusivas del Nether en su aparición natural».",
-    "Sus vocales en orden son U · O · E · A · A.",
-    "Tiene 11 caracteres alfanuméricos y termina en «A».",
+    "¿Qué criatura pequeña debe comer una rana de Minecraft para producir una luz de rana?",
     "Su salto muestra capas incandescentes.",
-    "Así se escribe: C _ B _ D _ M _ G _ _.",
-    "Comienza con «CU» y termina en «A»."
+    "Así se escribe en la ficha. C _ B _  /  _ E  /  M _ G _ _."
    ]
   },
   {
@@ -986,16 +986,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/todos_u2-47.webp",
    "pistas": [
-    "Su cráneo se necesita por triplicado.",
-    "Comparte grupo con Esqueleto en «No muertos».",
+    "Soy demasiado alto para algunos pasillos.",
+    "Mi ficha encaja en «Criaturas del Nether».",
     "Empuña una espada de piedra.",
+    "Su cráneo se necesita por triplicado.",
+    "El nombre tiene 18 letras o cifras y 12 son distintas.",
+    "Comparte grupo con Esqueleto en «No muertos».",
     "Otra coincidencia con Cubo de magma en «Criaturas exclusivas del Nether en su aparición natural».",
-    "Sus vocales en orden son E · U · E · E · O · E · I · E.",
-    "Tiene 18 caracteres alfanuméricos y termina en «R».",
-    "La inicial es la «E».",
+    "Las vocales del nombre, en orden, son E · U · E · E · O · E · I · E.",
     "Se usan tres de sus cráneos para invocar a un jefe.",
-    "Así se escribe: E _ Q _ E _ E _ O _ E _ W _ T _ E _.",
-    "Comienza con «ES» y termina en «R»."
+    "Así se escribe en la ficha. E _ Q _ E _ E _ O  /  D _ L  /  W _ T _ E _."
    ]
   },
   {
@@ -1005,16 +1005,16 @@ bancoTodos[2]={
    "alias": [],
    "imagen": "galeria/15/4646.webp",
    "pistas": [
-    "Sus proyectiles pueden hacer que otro de su especie se multiplique.",
-    "Comparte grupo con Ender Dragon en «Criaturas originarias de las ciudades o islas del End, sin contar endermen».",
+    "Mi defensa se parece a parte del escenario.",
     "Su proyectil causa levitación.",
-    "A diferencia de Ajolote, queda fuera de «Criaturas que se pueden recoger en un cubo con agua».",
-    "Sus vocales en orden son U · E.",
-    "Tiene 7 caracteres alfanuméricos y termina en «R».",
-    "La inicial es la «S».",
+    "Sus proyectiles pueden hacer que otro de su especie se multiplique.",
+    "El nombre tiene 7 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Ender Dragon en «Criaturas originarias de las ciudades o islas del End, sin contar endermen».",
+    "Las vocales del nombre, en orden, son U · E.",
+    "El nombre termina en «R».",
+    "La inicial es «S».",
     "Sus caparazones sirven para fabricar cajas.",
-    "Así se escribe: S _ U _ K _ _.",
-    "Comienza con «SH» y termina en «R»."
+    "Así se escribe en la ficha. S _ U _ K _ _."
    ]
   },
   {
@@ -1027,16 +1027,16 @@ bancoTodos[2]={
    ],
    "imagen": "galeria/15/todos_enderdragon.webp",
    "pistas": [
-    "Hay que destruir cristales para impedir su curación.",
-    "Comparte grupo con Wither en «Jefes con barra de vida global».",
+    "Mi derrota abre una ruta de regreso.",
     "Se cura con cristales.",
+    "Hay que destruir cristales para impedir su curación.",
+    "El nombre tiene 11 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Wither en «Jefes con barra de vida global».",
     "Otra coincidencia con Shulker en «Criaturas originarias de las ciudades o islas del End, sin contar endermen».",
-    "Sus vocales en orden son E · E · A · O.",
-    "Tiene 11 caracteres alfanuméricos y termina en «N».",
-    "La inicial es la «E».",
+    "Las vocales del nombre, en orden, son E · E · A · O.",
+    "La inicial es «E».",
     "Jefe alado que protege el portal de salida del End.",
-    "Así se escribe: E _ D _ R _ R _ G _ _.",
-    "Comienza con «EN» y termina en «N»."
+    "Así se escribe en la ficha. E _ D _ R  /  D _ A _ O _."
    ]
   },
   {
@@ -1046,16 +1046,16 @@ bancoTodos[2]={
    "alias": [],
    "imagen": "galeria/15/todos_wither.webp",
    "pistas": [
-    "La arena de almas sirve para construir su cuerpo.",
-    "Comparte grupo con Ender Dragon en «Jefes con barra de vida global».",
+    "Mi aparición depende de una construcción.",
     "Se invoca con una estructura en forma de T.",
+    "La arena de almas sirve para construir su cuerpo.",
+    "El nombre tiene 6 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Ender Dragon en «Jefes con barra de vida global».",
     "Otra coincidencia con Ahogado en «No muertos».",
-    "Sus vocales en orden son I · E.",
-    "Tiene 6 caracteres alfanuméricos y termina en «R».",
-    "La inicial es la «W».",
+    "Las vocales del nombre, en orden, son I · E.",
+    "La inicial es «W».",
     "Jefe de tres cabezas que suelta la estrella del Nether.",
-    "Así se escribe: W _ T _ E _.",
-    "Comienza con «WI» y termina en «R»."
+    "Así se escribe en la ficha. W _ T _ E _."
    ]
   }
  ]

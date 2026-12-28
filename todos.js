@@ -72,17 +72,23 @@ const Todos=(()=>{
  }
  // El tablero conserva sólo índices estables y el estado de cada casilla.
  function prepararMinas(s,e,t){
+  if(!s.categoriasMinas){s.histMinas={};s.categoriasMinas=true}
+  e.categorias=true
   if(!s.histMinas||typeof s.histMinas!=='object'||Array.isArray(s.histMinas))s.histMinas={}
   const historial=s.histMinas
   if(!Array.isArray(historial[e.juego]))historial[e.juego]=[]
   const banco=consignasMinas[e.juego]
   let usadas=historial[e.juego]??=[]
-  let opciones=banco.map((_,i)=>i).filter(i=>!usadas.includes(i))
+  let opciones=banco.map((_,i)=>i).filter(i=>!usadas.includes(i)&&!e.serie.includes(i))
   if(!opciones.length){
    historial[e.juego]=usadas=e.serie.slice()
    opciones=banco.map((_,i)=>i).filter(i=>!usadas.includes(i))
   }
-  e.reto=sortear(opciones);usadas.push(e.reto);e.serie.push(e.reto)
+  // Agotar primero las categorías individuales y luego las uniones más breves.
+  const cantidad=i=>banco[i].texto.split(" · ").length
+  const minimo=Math.min(...opciones.map(cantidad))
+  e.reto=sortear(opciones.filter(i=>cantidad(i)===minimo))
+  usadas.push(e.reto);e.serie.push(e.reto)
   const n=s.ps.length,total=tamano(n)
   const {bien,mal}=banco[e.reto]
   const elegir=(ids,k)=>mezcla(ids).slice(0,k)
@@ -96,7 +102,7 @@ const Todos=(()=>{
   const expira=pos===null
   if(!expira){
    exigir(Number.isInteger(pos)&&e.abiertas[pos]===0,'Elegí una casilla sin descubrir')
-   e.abiertas[pos]=consignasMinas[e.juego][e.reto].mal.includes(e.tablero[pos])?-1:1
+   e.abiertas[pos]=retoMinas(e).mal.includes(e.tablero[pos])?-1:1
   }
   if(expira||e.abiertas[pos]===-1){
    e.vidas[i]=0;puntos(s,i,-3)
@@ -113,9 +119,17 @@ const Todos=(()=>{
   }
  }
  const tamano=n=>n<4?16:n<6?20:25
- const fichaMina=(e,pos)=>bancos[e.juego].fichas[e.tablero[pos]]
+ const fichaMina=(e,pos)=>fichasMinas(e.juego)[e.tablero[pos]]
+ function retoMinas(e){
+  if(e.categorias)return consignasMinas[e.juego]?.[e.reto]
+  const anterior=tablerosAnteriores[e.juego]?.[e.reto]
+  if(!anterior)return
+  const [texto,mal]=anterior
+  const bien=bancos[e.juego].fichas.map((_,i)=>i).filter(i=>i<(e.juego===1?30:51)&&!mal.includes(i))
+  return {texto,bien,mal}
+ }
  function validaMinas(e,n){
-  const reto=consignasMinas[e.juego]?.[e.reto]
+  const reto=retoMinas(e)
   if(!reto||!Number.isInteger(e.reto)||e.ronda>2||e.serie.length!==e.ronda||e.serie.at(-1)!==e.reto||new Set(e.serie).size!==e.ronda)return false
   if(!Array.isArray(e.tablero)||e.tablero.length!==tamano(n)||new Set(e.tablero).size!==tamano(n)||!Array.isArray(e.abiertas)||e.abiertas.length!==tamano(n))return false
   let minas=0,faltan=0
@@ -278,7 +292,7 @@ const Todos=(()=>{
   }
   if(e.paso==='pistas')r.pistas=ficha(e).pistas.slice(0,e.n)
   if(e.modo===3&&['minas','balance'].includes(e.paso)){
-   r.consigna=consignasMinas[e.juego][e.reto].texto
+   r.consigna=retoMinas(e).texto
    r.faltan=e.faltan
    r.casillas=e.tablero.map((_,k)=>{
     const {nombre,imagen}=fichaMina(e,k)

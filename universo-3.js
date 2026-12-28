@@ -10,16 +10,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__the_d6.webp",
    "pistas": [
-    "Isaac puede llevarlo tras un desbloqueo.",
-    "Comparte grupo con D20 en «Dados que vuelven a sortear elementos».",
-    "Tiene caras numeradas.",
-    "¿Qué objeto figura en el puesto 105 de la colección de Rebirth?",
-    "Otra coincidencia con D20 en «Objetos activos».",
-    "Sus vocales en orden son E.",
-    "Tiene 5 caracteres alfanuméricos y termina en «6».",
-    "Cambia objetos sobre pedestales.",
-    "Así se escribe: T _ E _ _.",
-    "Comienza con «TH» y termina en «6»."
+    "Doy otra oportunidad ante una elección de equipo.",
+    "Ocupo un espacio de objeto activo.",
+    "Conviene guardarme hasta encontrar una recompensa poco atractiva.",
+    "Después de usarme hay que volver a cargarme.",
+    "En Rebirth mi carga completa ocupa seis segmentos.",
+    "Afecto a los objetos que descansan en pedestales.",
+    "Al derrotar a Isaac con el personaje de corazones azules se desbloquea mi uso inicial.",
+    "Mi icono es un dado rojo.",
+    "Mis seis caras distinguen mi nombre del dado que cambia consumibles.",
+    "Así se escribe en la ficha. T _ E  /  D _."
    ]
   },
   {
@@ -31,16 +31,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2465.webp",
    "pistas": [
-    "Resulta especialmente útil con monedas acumuladas en Greed.",
-    "Comparte grupo con D4 en «Dados que vuelven a sortear elementos».",
-    "Es un dado de muchas caras.",
-    "En Isaac: Rebirth, ¿qué dado activo cambia los consumibles que hay en el suelo de la sala?",
+    "Una sala llena de recursos aumenta mi utilidad.",
     "Otra coincidencia con D4 en «Objetos activos».",
-    "Sus vocales en orden son ninguna.",
-    "Tiene 3 caracteres alfanuméricos y termina en «0».",
+    "Es un dado de muchas caras.",
+    "Resulta especialmente útil con monedas acumuladas en Greed.",
+    "El nombre tiene 3 letras o cifras y 3 son distintas.",
+    "Comparte grupo con D4 en «Dados que vuelven a sortear elementos».",
+    "En Isaac: Rebirth, ¿qué dado activo cambia los consumibles que hay en el suelo de la sala?",
+    "Las vocales del nombre, en orden, son ninguna.",
     "Cambia consumibles que están en el suelo.",
-    "Así se escribe: D _ _.",
-    "Sus iniciales empiezan por D y termina en 0."
+    "Así se escribe en la ficha. D _ _."
    ]
   },
   {
@@ -52,16 +52,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2466.webp",
    "pistas": [
-    "Puede cambiar casi toda una colección de pasivos.",
-    "Comparte grupo con The D6 en «Dados que vuelven a sortear elementos».",
-    "Tiene forma de tetraedro.",
-    "¿Qué dado de Isaac: Rebirth vuelve a sortear los objetos pasivos que llevás en vez de los de los pedestales?",
+    "Puedo alterar una estrategia ya avanzada.",
     "Otra coincidencia con The Book of Belial en «Objetos activos».",
-    "Sus vocales en orden son ninguna.",
-    "Tiene 2 caracteres alfanuméricos y termina en «4».",
+    "Tiene forma de tetraedro.",
     "Vuelve a sortear objetos pasivos del personaje.",
+    "Puede cambiar casi toda una colección de pasivos.",
+    "El nombre tiene 2 letras o cifras y 2 son distintas.",
+    "Comparte grupo con The D6 en «Dados que vuelven a sortear elementos».",
+    "¿Qué dado de Isaac: Rebirth vuelve a sortear los objetos pasivos que llevás en vez de los de los pedestales?",
     "Primera letra: D.",
-    "Sus iniciales empiezan por D y termina en 4."
+    "Así se escribe en la ficha. D _."
    ]
   },
   {
@@ -75,16 +75,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__the_book_of_belial.webp",
    "pistas": [
-    "Es el activo inicial de Judas.",
-    "Comparte grupo con The Bible en «Libros activos».",
-    "Tiene un símbolo en la portada.",
+    "Mi beneficio ofensivo tiene una duración limitada.",
     "Otra coincidencia con Book of Revelations en «Objetos activos».",
-    "Sus vocales en orden son E · O · O · O · E · I · A.",
-    "Tiene 15 caracteres alfanuméricos y termina en «L».",
-    "La inicial es la «T».",
+    "Tiene un símbolo en la portada.",
+    "El nombre tiene 15 letras o cifras y 10 son distintas.",
+    "Comparte grupo con The Bible en «Libros activos».",
+    "Las vocales del nombre, en orden, son E · O · O · O · E · I · A.",
+    "El nombre termina en «L».",
+    "La inicial es «T».",
     "Judas lo usa para aumentar su daño.",
-    "Así se escribe: T _ E _ O _ K _ F _ E _ I _ _.",
-    "Comienza con «TH» y termina en «L»."
+    "Así se escribe en la ficha. T _ E  /  B _ O _  /  _ F  /  B _ L _ A _."
    ]
   },
   {
@@ -96,16 +96,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2383.webp",
    "pistas": [
-    "Puede cambiar el jefe previsto por un jinete.",
-    "Comparte grupo con The Book of Belial en «Libros activos».",
-    "Está relacionado con jinetes.",
-    "¿Qué libro de Isaac permite conseguir corazones de alma y puede alterar el jefe del piso para encontrar un jinete?",
+    "Combino defensa y cambios en encuentros futuros.",
     "Otra coincidencia con The Bible en «Objetos activos».",
-    "Sus vocales en orden son O · O · O · E · E · A · I · O.",
-    "Tiene 17 caracteres alfanuméricos y termina en «S».",
+    "Está relacionado con jinetes.",
+    "Puede cambiar el jefe previsto por un jinete.",
+    "El nombre tiene 17 letras o cifras y 13 son distintas.",
+    "Comparte grupo con The Book of Belial en «Libros activos».",
+    "¿Qué libro de Isaac permite conseguir corazones de alma y puede alterar el jefe del piso para encontrar un jinete?",
+    "Las vocales del nombre, en orden, son O · O · O · E · E · A · I · O.",
     "Libro que otorga un corazón de alma.",
-    "Así se escribe: B _ O _ O _ R _ V _ L _ T _ O _ _.",
-    "Comienza con «BO» y termina en «S»."
+    "Así se escribe en la ficha. B _ O _  /  _ F  /  R _ V _ L _ T _ O _ _."
    ]
   },
   {
@@ -118,16 +118,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/todos_thebible.webp",
    "pistas": [
-    "Usarlo ante Satan es fatal.",
-    "Comparte grupo con Book of Revelations en «Libros activos».",
-    "Permite volar temporalmente.",
+    "Mi efecto depende mucho del enemigo presente.",
     "Otra coincidencia con The Poop en «Objetos activos».",
-    "Sus vocales en orden son E · I · E.",
-    "Tiene 8 caracteres alfanuméricos y termina en «E».",
-    "La inicial es la «T».",
+    "Permite volar temporalmente.",
+    "Usarlo ante Satan es fatal.",
+    "El nombre tiene 8 letras o cifras y 6 son distintas.",
+    "Comparte grupo con Book of Revelations en «Libros activos».",
+    "Las vocales del nombre, en orden, son E · I · E.",
+    "La inicial es «T».",
     "Libro capaz de derrotar a Mom al instante.",
-    "Así se escribe: T _ E _ I _ L _.",
-    "Comienza con «TH» y termina en «E»."
+    "Así se escribe en la ficha. T _ E  /  B _ B _ _."
    ]
   },
   {
@@ -137,16 +137,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/todos_thepoop.webp",
    "pistas": [
-    "Acompaña al personaje de los corazones azules desde el inicio.",
+    "Creo un obstáculo que después podés romper.",
     "Comparte grupo con Guppy's Head en «Objetos activos».",
-    "Es parte del equipo inicial de Blue Baby.",
-    "A diferencia de Little Baggy, queda fuera de «Objetos que modifican directamente la identificación o la aparición de píldoras o cartas».",
-    "Sus vocales en orden son E · O · O.",
-    "Tiene 7 caracteres alfanuméricos y termina en «P».",
-    "La inicial es la «T».",
+    "Acompaña al personaje de los corazones azules desde el inicio.",
+    "El nombre tiene 7 letras o cifras y 5 son distintas.",
+    "Las vocales del nombre, en orden, son E · O · O.",
+    "La segunda posición la ocupa «H».",
+    "El nombre termina en «P».",
+    "La inicial es «T».",
     "Genera un montón de excremento.",
-    "Así se escribe: T _ E _ O _ _.",
-    "Comienza con «TH» y termina en «P»."
+    "Así se escribe en la ficha. T _ E  /  P _ O _."
    ]
   },
   {
@@ -158,16 +158,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2585.webp",
    "pistas": [
-    "Vuelve a ser útil después de una sola sala.",
-    "Comparte grupo con Dead Cat en «Objetos del conjunto Guppy».",
-    "Forma parte de una transformación felina.",
-    "¿Qué objeto de Guppy genera moscas azules al activarlo en Isaac: Rebirth?",
+    "Genero aliados de vida corta.",
+    "Mi ficha encaja en «Objetos de Guppy».",
     "Otra coincidencia con Guppy's Paw en «Objetos activos».",
-    "Sus vocales en orden son U · E · A.",
-    "Tiene 10 caracteres alfanuméricos y termina en «D».",
+    "Forma parte de una transformación felina.",
+    "Vuelve a ser útil después de una sola sala.",
+    "El nombre tiene 10 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Dead Cat en «Objetos del conjunto Guppy».",
+    "¿Qué objeto de Guppy genera moscas azules al activarlo en Isaac: Rebirth?",
     "Cabeza que genera moscas azules.",
-    "Así se escribe: G _ P _ Y _ H _ A _.",
-    "Comienza con «GU» y termina en «D»."
+    "Así se escribe en la ficha. G _ P _ Y _ S  /  H _ A _."
    ]
   },
   {
@@ -179,16 +179,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__guppy_s_paw.webp",
    "pistas": [
+    "Cambio una forma de salud por otra.",
+    "Mi ficha encaja en «Objetos de Guppy».",
+    "Otra coincidencia con Void en «Objetos activos».",
+    "Consume un contenedor rojo.",
     "Permite sacrificar recipientes rojos.",
     "Comparte grupo con Guppy's Tail en «Objetos del conjunto Guppy».",
-    "Consume un contenedor rojo.",
     "¿Qué objeto activo de Guppy se puede usar varias veces en una sala sin recargar y consume vida roja máxima?",
-    "Otra coincidencia con Void en «Objetos activos».",
-    "Sus vocales en orden son U · A.",
     "¿Qué objeto activo de Isaac intercambia un contenedor rojo por tres corazones de alma?",
     "Pata que lo convierte en tres corazones de alma.",
-    "Así se escribe: G _ P _ Y _ P _ _.",
-    "Comienza con «GU» y termina en «W»."
+    "Así se escribe en la ficha. G _ P _ Y _ S  /  P _ _."
    ]
   },
   {
@@ -198,16 +198,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/3001.webp",
    "pistas": [
-    "Apollyon lo lleva al comenzar.",
+    "Aprovecho objetos que quedarían abandonados.",
     "Comparte grupo con Yum Heart en «Objetos activos».",
     "Está ligado a Apollyon.",
+    "Apollyon lo lleva al comenzar.",
+    "El nombre tiene 4 letras o cifras y 4 son distintas.",
     "¿Con qué objeto activo empieza Apollyon en Afterbirth+?",
-    "A diferencia de The D6, queda fuera de «Dados que vuelven a sortear elementos».",
-    "Sus vocales en orden son O · I.",
-    "Tiene 4 caracteres alfanuméricos y termina en «D».",
+    "Las vocales del nombre, en orden, son O · I.",
+    "La inicial es «V».",
     "Absorbe objetos de pedestales.",
-    "Así se escribe: V _ I _.",
-    "Comienza con «VO» y termina en «D»."
+    "Así se escribe en la ficha. V _ I _."
    ]
   },
   {
@@ -217,16 +217,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/todos_yumheart.webp",
    "pistas": [
-    "Magdalene parte con este recurso.",
+    "Sirvo para recuperarte durante el recorrido.",
     "Comparte grupo con The D6 en «Objetos activos».",
     "Es un objeto de curación.",
-    "A diferencia de Book of Revelations, queda fuera de «Libros activos».",
-    "Sus vocales en orden son U · E · A.",
-    "Tiene 8 caracteres alfanuméricos y termina en «T».",
-    "La inicial es la «Y».",
+    "Magdalene parte con este recurso.",
+    "El nombre tiene 8 letras o cifras y 8 son distintas.",
+    "Las vocales del nombre, en orden, son U · E · A.",
+    "El nombre termina en «T».",
+    "La inicial es «Y».",
     "Corazón que lleva Magdalene al comenzar.",
-    "Así se escribe: Y _ M _ E _ R _.",
-    "Comienza con «YU» y termina en «T»."
+    "Así se escribe en la ficha. Y _ M  /  H _ A _ _."
    ]
   },
   {
@@ -239,16 +239,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2963.webp",
    "pistas": [
-    "Ocupa el primer ID de los coleccionables.",
+    "Mejoro la frecuencia de disparo.",
     "Comparte grupo con Skeleton Key en «Objetos pasivos».",
     "Mejora la cadencia.",
+    "Ocupa el primer ID de los coleccionables.",
+    "El nombre tiene 11 letras o cifras y 9 son distintas.",
     "En el catálogo de coleccionables de Isaac: Rebirth, ¿qué objeto corresponde al ID 1?",
-    "A diferencia de Guppy's Tail, queda fuera de «Objetos del conjunto Guppy».",
-    "Sus vocales en orden son E · A · O · I · O.",
     "¿Qué objeto de Isaac aparece como una cebolla con expresión de tristeza?",
+    "Las vocales del nombre, en orden, son E · A · O · I · O.",
     "Vegetal blanco con expresión triste.",
-    "Así se escribe: T _ E _ A _ O _ I _ _.",
-    "Comienza con «TH» y termina en «N»."
+    "Así se escribe en la ficha. T _ E  /  S _ D  /  O _ I _ _."
    ]
   },
   {
@@ -260,16 +260,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2945.webp",
    "pistas": [
-    "Su penalización de cadencia compensa las tres lágrimas.",
+    "Intercambio velocidad de disparo por cantidad.",
     "Comparte grupo con Steam Sale en «Objetos pasivos».",
     "Reduce la cadencia.",
+    "Su penalización de cadencia compensa las tres lágrimas.",
+    "El nombre tiene 11 letras o cifras y 7 son distintas.",
     "¿Qué objeto pasivo de Isaac: Rebirth otorga disparo triple y reduce la cadencia?",
-    "A diferencia de Cricket's Head, queda fuera de «Objetos que multiplican el daño de las lágrimas de forma permanente al recogerlos».",
-    "Sus vocales en orden son E · I · E · E · E.",
     "En Repentance, ¿qué coleccionable permite lanzar tres lágrimas juntas a cambio de reducir la cadencia?",
+    "Las vocales del nombre, en orden, son E · I · E · E · E.",
     "Permite lanzar tres lágrimas de una vez.",
-    "Así se escribe: T _ E _ N _ E _ E _ _.",
-    "Comienza con «TH» y termina en «E»."
+    "Así se escribe en la ficha. T _ E  /  I _ N _ R  /  E _ _."
    ]
   },
   {
@@ -279,16 +279,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2890.webp",
    "pistas": [
-    "La trayectoria puede curvarse hacia el blanco.",
+    "Ayudo cuando falla la puntería.",
     "Comparte grupo con Breakfast en «Objetos pasivos».",
     "Cambia la trayectoria de los disparos.",
+    "La trayectoria puede curvarse hacia el blanco.",
+    "El nombre tiene 11 letras o cifras y 8 son distintas.",
     "¿Qué objeto de Rebirth tiene forma de cuchara doblada y da lágrimas teledirigidas?",
-    "A diferencia de Starter Deck, queda fuera de «Objetos que modifican directamente la identificación o la aparición de píldoras o cartas».",
-    "Sus vocales en orden son O · O · E · E.",
-    "Tiene 11 caracteres alfanuméricos y termina en «R».",
+    "Las vocales del nombre, en orden, son O · O · E · E.",
+    "La inicial es «S».",
     "Utensilio doblado que da lágrimas teledirigidas.",
-    "Así se escribe: S _ O _ N _ E _ D _ _.",
-    "Comienza con «SP» y termina en «R»."
+    "Así se escribe en la ficha. S _ O _ N  /  B _ N _ E _."
    ]
   },
   {
@@ -300,16 +300,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2451.webp",
    "pistas": [
-    "Comparte multiplicador de daño con una seta famosa.",
-    "Comparte grupo con Magic Mushroom en «Objetos que multiplican el daño de las lágrimas de forma permanente al recogerlos».",
-    "Multiplica el daño.",
-    "En The Binding of Isaac: Rebirth, ¿qué objeto corresponde al ID 4 y muestra la cabeza de un gato?",
+    "Mejoro el daño mucho más de lo que sugiere mi tamaño.",
     "Otra coincidencia con The Compass en «Objetos pasivos».",
-    "Sus vocales en orden son I · E · E · A.",
-    "Tiene 12 caracteres alfanuméricos y termina en «D».",
+    "Multiplica el daño.",
+    "Comparte multiplicador de daño con una seta famosa.",
+    "El nombre tiene 12 letras o cifras y 10 son distintas.",
+    "Comparte grupo con Magic Mushroom en «Objetos que multiplican el daño de las lágrimas de forma permanente al recogerlos».",
+    "En The Binding of Isaac: Rebirth, ¿qué objeto corresponde al ID 4 y muestra la cabeza de un gato?",
+    "Las vocales del nombre, en orden, son I · E · E · A.",
     "Tiene forma de cabeza de perro.",
-    "Así se escribe: C _ I _ K _ T _ H _ A _.",
-    "Comienza con «CR» y termina en «D»."
+    "Así se escribe en la ficha. C _ I _ K _ T _ S  /  H _ A _."
    ]
   },
   {
@@ -319,16 +319,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__number_one.webp",
    "pistas": [
-    "Acorta la distancia que recorren las lágrimas.",
+    "Facilito atacar a corta distancia.",
     "Comparte grupo con Blue Map en «Objetos pasivos».",
     "Reduce el alcance.",
+    "Acorta la distancia que recorren las lágrimas.",
+    "El nombre tiene 9 letras o cifras y 7 son distintas.",
     "En Rebirth, ¿qué coleccionable tiene el ID 6?",
-    "A diferencia de Lilith, queda fuera de «Personajes jugables».",
-    "Sus vocales en orden son U · E · O · E.",
-    "Tiene 9 caracteres alfanuméricos y termina en «E».",
+    "Las vocales del nombre, en orden, son U · E · O · E.",
+    "La inicial es «N».",
     "Gota amarilla que aumenta la cadencia.",
-    "Así se escribe: N _ M _ E _ O _ _.",
-    "Comienza con «NU» y termina en «E»."
+    "Así se escribe en la ficha. N _ M _ E _  /  _ N _."
    ]
   },
   {
@@ -338,16 +338,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__blood_of_the_martyr.webp",
    "pistas": [
-    "Se representa con una corona de espinas.",
+    "Una señal de sufrimiento aumenta la ofensiva.",
     "Comparte grupo con Polyphemus en «Objetos pasivos».",
     "Mejora el daño.",
-    "A diferencia de D20, queda fuera de «Dados que vuelven a sortear elementos».",
-    "Sus vocales en orden son O · O · O · E · A.",
-    "Tiene 16 caracteres alfanuméricos y termina en «R».",
-    "La inicial es la «B».",
+    "Se representa con una corona de espinas.",
+    "El nombre tiene 16 letras o cifras y 12 son distintas.",
+    "Las vocales del nombre, en orden, son O · O · O · E · A.",
+    "El nombre termina en «R».",
+    "La inicial es «B».",
     "Su icono es una corona de espinas.",
-    "Así se escribe: B _ O _ D _ F _ H _ M _ R _ Y _.",
-    "Comienza con «BL» y termina en «R»."
+    "Así se escribe en la ficha. B _ O _ D  /  O _  /  _ H _  /  _ A _ T _ _."
    ]
   },
   {
@@ -357,16 +357,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2406.webp",
    "pistas": [
-    "Forma pareja temática con Sister Maggy.",
+    "Agrego otra fuente de disparos.",
+    "Mi ficha encaja en «Familiares y orbitales pasivos».",
     "Comparte grupo con Brimstone en «Objetos pasivos».",
     "Es un familiar.",
+    "Forma pareja temática con Sister Maggy.",
+    "El nombre tiene 12 letras o cifras y 7 son distintas.",
     "¿Qué familiar ocupa el puesto 8 de la colección?",
-    "A diferencia de The Bible, queda fuera de «Libros activos».",
-    "Sus vocales en orden son O · E · O.",
     "¿Qué familiar de Isaac: Rebirth se parece a un bebé azul y dispara lágrimas normales en la misma dirección que Isaac?",
     "Bebé azul que dispara lágrimas.",
-    "Así se escribe: B _ O _ H _ R _ O _ B _.",
-    "Comienza con «BR» y termina en «Y»."
+    "Así se escribe en la ficha. B _ O _ H _ R  /  B _ B _ _."
    ]
   },
   {
@@ -376,16 +376,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2869.webp",
    "pistas": [
-    "Se puede ganar en el juego de las calaveras.",
+    "Cambio la conducta de ciertos enemigos pequeños.",
     "Comparte grupo con Holy Mantle en «Objetos pasivos».",
     "Afecta a enemigos voladores.",
+    "Se puede ganar en el juego de las calaveras.",
+    "El nombre tiene 7 letras o cifras y 7 son distintas.",
     "¿Qué objeto hace que muchas moscas dejen de ser agresivas?",
-    "A diferencia de Dead Cat, queda fuera de «Objetos del conjunto Guppy».",
-    "Sus vocales en orden son A · O · E.",
-    "Tiene 7 caracteres alfanuméricos y termina en «E».",
+    "Las vocales del nombre, en orden, son A · O · E.",
+    "La inicial es «S».",
     "Vuelve inofensivas a varias moscas.",
-    "Así se escribe: S _ A _ O _ _.",
-    "Comienza con «SK» y termina en «E»."
+    "Así se escribe en la ficha. S _ A _ O _ _."
    ]
   },
   {
@@ -395,16 +395,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2591.webp",
    "pistas": [
-    "Dos defensores orbitan al portador.",
-    "Comparte grupo con Spider Mod en «Objetos que conceden familiares con forma de insecto o arácnido de manera permanente».",
-    "Ayuda a bloquear proyectiles.",
-    "En Isaac: Rebirth, ¿qué objeto de la colección tiene el ID 10?",
+    "Algo se interpone entre vos y los proyectiles.",
+    "Mi ficha encaja en «Familiares y orbitales pasivos».",
     "Otra coincidencia con The Wafer en «Objetos pasivos».",
-    "Sus vocales en orden son A · O · O · I · E.",
-    "Tiene 11 caracteres alfanuméricos y termina en «S».",
+    "Ayuda a bloquear proyectiles.",
+    "Dos defensores orbitan al portador.",
+    "El nombre tiene 11 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Spider Mod en «Objetos que conceden familiares con forma de insecto o arácnido de manera permanente».",
+    "En Isaac: Rebirth, ¿qué objeto de la colección tiene el ID 10?",
     "Otorga dos moscas orbitales.",
-    "Así se escribe: H _ L _ O _ F _ I _ _.",
-    "Comienza con «HA» y termina en «S»."
+    "Así se escribe en la ficha. H _ L _  /  _ F  /  F _ I _ _."
    ]
   },
   {
@@ -416,16 +416,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__1up.webp",
    "pistas": [
-    "Una seta verde da otra oportunidad.",
-    "Comparte grupo con Dead Cat en «Objetos que permiten revivir al portador».",
-    "Otorga otra oportunidad al morir.",
-    "¿Qué objeto de Isaac: Rebirth da una vida adicional y tiene forma de hongo verde?",
-    "Otra coincidencia con Magic Mushroom en «Objetos con forma de seta».",
-    "Sus vocales en orden son U.",
+    "Permito sobreponerse a un error fatal.",
     "Otra coincidencia con Gnawed Leaf en «Objetos pasivos».",
+    "Otorga otra oportunidad al morir.",
+    "Una seta verde da otra oportunidad.",
+    "El nombre tiene 3 letras o cifras y 3 son distintas.",
+    "Comparte grupo con Dead Cat en «Objetos que permiten revivir al portador».",
+    "Otra coincidencia con Magic Mushroom en «Objetos con forma de seta».",
+    "¿Qué objeto de Isaac: Rebirth da una vida adicional y tiene forma de hongo verde?",
     "Tiene forma de hongo verde.",
-    "Así se escribe: 1 _ _.",
-    "Sus iniciales empiezan por 1 y termina en P."
+    "Así se escribe en la ficha. 1 _ P _."
    ]
   },
   {
@@ -437,16 +437,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2691.webp",
    "pistas": [
+    "Afecto varias estadísticas al mismo tiempo.",
+    "Mi ficha encaja en «Objetos pasivos».",
+    "Aumenta el tamaño.",
     "Una seta roja también aumenta el tamaño corporal.",
     "Comparte grupo con 1up! en «Objetos con forma de seta».",
-    "Aumenta el tamaño.",
-    "¿Qué objeto del catálogo tiene el ID 12?",
     "Otra coincidencia con Polyphemus en «Objetos que multiplican el daño de las lágrimas de forma permanente al recogerlos».",
-    "Sus vocales en orden son A · I · U · O · O.",
+    "¿Qué objeto del catálogo tiene el ID 12?",
     "En Repentance, ¿qué objeto tiene forma de hongo rojo con lunares blancos y aumenta el tamaño de Isaac?",
     "Hongo rojo que mejora varios atributos.",
-    "Así se escribe: M _ G _ C _ U _ H _ O _ _.",
-    "Comienza con «MA» y termina en «M»."
+    "Así se escribe en la ficha. M _ G _ C  /  M _ S _ R _ O _."
    ]
   },
   {
@@ -458,16 +458,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__the_ladder.webp",
    "pistas": [
-    "No hace falta volar para cruzar un hueco estrecho.",
+    "Resuelvo problemas de movilidad en espacios estrechos.",
     "Comparte grupo con Dead Cat en «Objetos pasivos».",
     "Ayuda a superar obstáculos.",
+    "No hace falta volar para cruzar un hueco estrecho.",
+    "El nombre tiene 9 letras o cifras y 7 son distintas.",
     "En Isaac: Rebirth, ¿qué objeto de aspecto cotidiano permite atravesar huecos estrechos sin volar?",
-    "A diferencia de Cain, queda fuera de «Personajes jugables».",
-    "Sus vocales en orden son E · A · E.",
-    "Tiene 9 caracteres alfanuméricos y termina en «R».",
+    "Las vocales del nombre, en orden, son E · A · E.",
+    "La inicial es «T».",
     "Permite atravesar huecos de un bloque.",
-    "Así se escribe: T _ E _ A _ D _ _.",
-    "Comienza con «TH» y termina en «R»."
+    "Así se escribe en la ficha. T _ E  /  L _ D _ E _."
    ]
   },
   {
@@ -477,16 +477,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2870.webp",
    "pistas": [
-    "Lleva el contador de un recurso a 99.",
+    "Permito abrir muchos accesos cerrados.",
     "Comparte grupo con Little Baggy en «Objetos pasivos».",
     "Afecta un contador de recursos.",
+    "Lleva el contador de un recurso a 99.",
+    "El nombre tiene 11 letras o cifras y 8 son distintas.",
     "¿Qué objeto figura justo antes de A Dollar en el catálogo?",
-    "A diferencia de D4, queda fuera de «Dados que vuelven a sortear elementos».",
-    "Sus vocales en orden son E · E · O · E.",
-    "Tiene 11 caracteres alfanuméricos y termina en «Y».",
+    "Las vocales del nombre, en orden, son E · E · O · E.",
+    "La inicial es «S».",
     "Lleva el total de llaves a 99.",
-    "Así se escribe: S _ E _ E _ O _ K _ _.",
-    "Comienza con «SK» y termina en «Y»."
+    "Así se escribe en la ficha. S _ E _ E _ O _  /  _ E _."
    ]
   },
   {
@@ -496,16 +496,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2896.webp",
    "pistas": [
-    "Modifica los precios de las tiendas.",
+    "Conmigo rinde más el dinero.",
     "Comparte grupo con Starter Deck en «Objetos pasivos».",
     "Afecta a las compras.",
+    "Modifica los precios de las tiendas.",
+    "El nombre tiene 9 letras o cifras y 6 son distintas.",
     "¿Qué objeto de Rebirth tiene forma de cartel rojo de oferta y reduce los precios de la tienda?",
-    "A diferencia de The Book of Belial, queda fuera de «Libros activos».",
-    "Sus vocales en orden son E · A · A · E.",
-    "Tiene 9 caracteres alfanuméricos y termina en «E».",
+    "Las vocales del nombre, en orden, son E · A · A · E.",
+    "La inicial es «S».",
     "Rebaja precios en las tiendas.",
-    "Así se escribe: S _ E _ M _ A _ _.",
-    "Comienza con «ST» y termina en «E»."
+    "Así se escribe en la ficha. S _ E _ M  /  S _ L _."
    ]
   },
   {
@@ -515,16 +515,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2395.webp",
    "pistas": [
-    "Es habitual verlo al agotar reservas de objetos.",
+    "Aumento la capacidad de sobrevivir.",
     "Comparte grupo con Spider Mod en «Objetos pasivos».",
     "Aumenta la vida máxima.",
+    "Es habitual verlo al agotar reservas de objetos.",
+    "El nombre tiene 9 letras o cifras y 8 son distintas.",
     "¿Qué cartón de leche otorga un contenedor de corazón rojo en Rebirth?",
-    "A diferencia de Guppy's Paw, queda fuera de «Objetos del conjunto Guppy».",
-    "Sus vocales en orden son E · A · A.",
     "En Repentance, ¿qué objeto representa un cartón de leche y añade un contenedor de corazón rojo?",
+    "Las vocales del nombre, en orden, son E · A · A.",
     "Cartón de leche con nombre de comida matinal.",
-    "Así se escribe: B _ E _ K _ A _ _.",
-    "Comienza con «BR» y termina en «T»."
+    "Así se escribe en la ficha. B _ E _ K _ A _ _."
    ]
   },
   {
@@ -536,16 +536,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2940.webp",
    "pistas": [
-    "Los iconos especiales aparecen sin dibujar todas las conexiones.",
-    "Comparte grupo con Blue Map en «Objetos que revelan iconos de salas en el mapa».",
-    "Aporta información del piso.",
+    "Ayudo a decidir hacia dónde explorar.",
     "Otra coincidencia con Guppy's Tail en «Objetos pasivos».",
-    "Sus vocales en orden son E · O · A.",
-    "Tiene 10 caracteres alfanuméricos y termina en «S».",
-    "La inicial es la «T».",
+    "Aporta información del piso.",
+    "Los iconos especiales aparecen sin dibujar todas las conexiones.",
+    "El nombre tiene 10 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Blue Map en «Objetos que revelan iconos de salas en el mapa».",
+    "Las vocales del nombre, en orden, son E · O · A.",
+    "La inicial es «T».",
     "Brújula que señala habitaciones especiales.",
-    "Así se escribe: T _ E _ O _ P _ S _.",
-    "Comienza con «TH» y termina en «S»."
+    "Así se escribe en la ficha. T _ E  /  C _ M _ A _ _."
    ]
   },
   {
@@ -557,16 +557,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2373.webp",
    "pistas": [
-    "Señala también la habitación supersecreta.",
-    "Comparte grupo con The Compass en «Objetos que revelan iconos de salas en el mapa».",
-    "Aporta información del piso.",
-    "¿Qué objeto de Rebirth muestra las salas secretas y supersecretas con marcas en el mapa?",
+    "Revelo rutas que suelen pasar inadvertidas.",
     "Otra coincidencia con PHD en «Objetos pasivos».",
-    "Sus vocales en orden son U · E · A.",
-    "Tiene 7 caracteres alfanuméricos y termina en «P».",
+    "Aporta información del piso.",
+    "Señala también la habitación supersecreta.",
+    "El nombre tiene 7 letras o cifras y 7 son distintas.",
+    "Comparte grupo con The Compass en «Objetos que revelan iconos de salas en el mapa».",
+    "¿Qué objeto de Rebirth muestra las salas secretas y supersecretas con marcas en el mapa?",
+    "Las vocales del nombre, en orden, son U · E · A.",
     "Plano azul que revela habitaciones secretas.",
-    "Así se escribe: B _ U _ M _ _.",
-    "Comienza con «BL» y termina en «P»."
+    "Así se escribe en la ficha. B _ U _  /  _ A _."
    ]
   },
   {
@@ -576,16 +576,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2799.webp",
    "pistas": [
-    "Su nombre remite a un cíclope.",
-    "Comparte grupo con Cricket's Head en «Objetos que multiplican el daño de las lágrimas de forma permanente al recogerlos».",
-    "Aumenta mucho el daño.",
-    "¿Qué objeto de Rebirth se representa mediante un ojo gigante y lleva el nombre de un cíclope griego?",
+    "Sacrifico cadencia para dar golpes muy fuertes.",
     "Otra coincidencia con Leech en «Objetos pasivos».",
-    "Sus vocales en orden son O · E · U.",
-    "Tiene 10 caracteres alfanuméricos y termina en «S».",
+    "Aumenta mucho el daño.",
+    "Su nombre remite a un cíclope.",
+    "El nombre tiene 10 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Cricket's Head en «Objetos que multiplican el daño de las lágrimas de forma permanente al recogerlos».",
+    "¿Qué objeto de Rebirth se representa mediante un ojo gigante y lleva el nombre de un cíclope griego?",
+    "Las vocales del nombre, en orden, son O · E · U.",
     "Hace enormes las lágrimas y reduce su frecuencia.",
-    "Así se escribe: P _ L _ P _ E _ U _.",
-    "Comienza con «PO» y termina en «S»."
+    "Así se escribe en la ficha. P _ L _ P _ E _ U _."
    ]
   },
   {
@@ -595,16 +595,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2397.webp",
    "pistas": [
-    "Azazel usa una versión corta de su efecto.",
+    "Cambio por completo la manera de atacar.",
     "Comparte grupo con The Sad Onion en «Objetos pasivos».",
     "Hay que cargar el ataque.",
+    "Azazel usa una versión corta de su efecto.",
+    "El nombre tiene 9 letras o cifras y 9 son distintas.",
     "¿Qué objeto de Rebirth convierte las lágrimas en un haz rojo que debe cargarse?",
-    "A diferencia de Samson, queda fuera de «Personajes jugables».",
-    "Sus vocales en orden son I · O · E.",
-    "Tiene 9 caracteres alfanuméricos y termina en «E».",
+    "Las vocales del nombre, en orden, son I · O · E.",
+    "La inicial es «B».",
     "Convierte el disparo en un rayo de sangre.",
-    "Así se escribe: B _ I _ S _ O _ _.",
-    "Comienza con «BR» y termina en «E»."
+    "Así se escribe en la ficha. B _ I _ S _ O _ _."
    ]
   },
   {
@@ -614,16 +614,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2602.webp",
    "pistas": [
-    "The Lost puede comenzar con su protección.",
-    "Comparte grupo con Gnawed Leaf en «Objetos que otorgan invulnerabilidad al quedarse quieto o bloquean el primer impacto de cada sala».",
-    "Concede protección.",
-    "¿Qué objeto pasivo de Rebirth anula el primer golpe que recibirías en cada sala?",
+    "Perdono un error al entrar en cada habitación.",
     "Otra coincidencia con The Inner Eye en «Objetos pasivos».",
-    "Sus vocales en orden son O · A · E.",
-    "Tiene 10 caracteres alfanuméricos y termina en «E».",
+    "Concede protección.",
+    "The Lost puede comenzar con su protección.",
+    "El nombre tiene 10 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Gnawed Leaf en «Objetos que otorgan invulnerabilidad al quedarse quieto o bloquean el primer impacto de cada sala».",
+    "¿Qué objeto pasivo de Rebirth anula el primer golpe que recibirías en cada sala?",
+    "Las vocales del nombre, en orden, son O · A · E.",
     "Bloquea el primer golpe en cada habitación.",
-    "Así se escribe: H _ L _ M _ N _ L _.",
-    "Comienza con «HO» y termina en «E»."
+    "Así se escribe en la ficha. H _ L _  /  _ A _ T _ _."
    ]
   },
   {
@@ -633,16 +633,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2970.webp",
    "pistas": [
-    "Tiene aspecto de alimento de comunión.",
+    "Reduzco el coste de ciertos golpes.",
     "Comparte grupo con Spoon Bender en «Objetos pasivos».",
     "Reduce ciertos daños.",
+    "Tiene aspecto de alimento de comunión.",
+    "El nombre tiene 8 letras o cifras y 7 son distintas.",
     "¿Qué objeto de Rebirth reduce a medio corazón la mayoría de los golpes que normalmente quitan uno entero?",
-    "A diferencia de Book of Revelations, queda fuera de «Libros activos».",
-    "Sus vocales en orden son E · A · E.",
     "¿Qué objeto defensivo ocupa la entrada 108 en Rebirth?",
+    "Las vocales del nombre, en orden, son E · A · E.",
     "Hostia que limita muchos golpes a medio corazón.",
-    "Así se escribe: T _ E _ A _ E _.",
-    "Comienza con «TH» y termina en «R»."
+    "Así se escribe en la ficha. T _ E  /  W _ F _ _."
    ]
   },
   {
@@ -652,16 +652,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2573.webp",
    "pistas": [
-    "Quedarse inmóvil activa su defensa.",
-    "Comparte grupo con Holy Mantle en «Objetos que otorgan invulnerabilidad al quedarse quieto o bloquean el primer impacto de cada sala».",
-    "Exige permanecer quieto.",
-    "¿Qué objeto de Rebirth vuelve invulnerable al personaje tras quedarse inmóvil sin atacar un breve lapso?",
+    "La paciencia puede volverme una defensa perfecta.",
     "Otra coincidencia con Cricket's Head en «Objetos pasivos».",
-    "Sus vocales en orden son A · E · E · A.",
-    "Tiene 10 caracteres alfanuméricos y termina en «F».",
+    "Exige permanecer quieto.",
+    "Quedarse inmóvil activa su defensa.",
+    "El nombre tiene 10 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Holy Mantle en «Objetos que otorgan invulnerabilidad al quedarse quieto o bloquean el primer impacto de cada sala».",
+    "¿Qué objeto de Rebirth vuelve invulnerable al personaje tras quedarse inmóvil sin atacar un breve lapso?",
+    "Las vocales del nombre, en orden, son A · E · E · A.",
     "Hoja que concede invulnerabilidad tras quedarse inmóvil.",
-    "Así se escribe: G _ A _ E _ L _ A _.",
-    "Comienza con «GN» y termina en «F»."
+    "Así se escribe en la ficha. G _ A _ E _  /  _ E _ _."
    ]
   },
   {
@@ -671,16 +671,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2574.webp",
    "pistas": [
-    "Asegura la aparición de puertas de pacto en pisos aptos.",
+    "Facilito acceder a tratos especiales.",
     "Comparte grupo con Number One en «Objetos pasivos».",
     "Afecta las puertas tras un jefe.",
+    "Asegura la aparición de puertas de pacto en pisos aptos.",
+    "El nombre tiene 8 letras o cifras y 7 son distintas.",
     "¿Qué objeto pasivo de Rebirth garantiza que aparezca una puerta de trato al vencer al jefe si la planta permite esa sala?",
-    "A diferencia de Cricket's Head, queda fuera de «Objetos que multiplican el daño de las lágrimas de forma permanente al recogerlos».",
-    "Sus vocales en orden son O · A · E · A.",
-    "Tiene 8 caracteres alfanuméricos y termina en «D».",
+    "Las vocales del nombre, en orden, son O · A · E · A.",
+    "La inicial es «G».",
     "Cabeza de cabra que garantiza pactos cuando son posibles.",
-    "Así se escribe: G _ A _ H _ A _.",
-    "Comienza con «GO» y termina en «D»."
+    "Así se escribe en la ficha. G _ A _  /  _ E _ _."
    ]
   },
   {
@@ -692,16 +692,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__dead_cat.webp",
    "pistas": [
+    "Puedo salvarte varias veces a cambio de salud.",
+    "Mi ficha encaja en «Objetos de Guppy».",
+    "Otra coincidencia con Blood of the Martyr en «Objetos pasivos».",
+    "Modifica la vida roja.",
     "Las vidas adicionales tienen un coste en corazones rojos.",
     "Comparte grupo con 1up! en «Objetos que permiten revivir al portador».",
-    "Modifica la vida roja.",
-    "¿Qué objeto de Guppy muestra un gato negro colgado de una cuerda?",
     "Otra coincidencia con Guppy's Paw en «Objetos del conjunto Guppy».",
-    "Sus vocales en orden son E · A · A.",
-    "Otra coincidencia con Blood of the Martyr en «Objetos pasivos».",
+    "¿Qué objeto de Guppy muestra un gato negro colgado de una cuerda?",
     "Otorga nueve vidas.",
-    "Así se escribe: D _ A _ C _ _.",
-    "Comienza con «DE» y termina en «T»."
+    "Así se escribe en la ficha. D _ A _  /  _ A _."
    ]
   },
   {
@@ -711,16 +711,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__little_baggy.webp",
    "pistas": [
-    "Sustituye cartas por píldoras.",
-    "Comparte grupo con Starter Deck en «Objetos que amplían a dos los espacios para cartas o píldoras».",
-    "Altera el espacio de consumibles.",
-    "En Isaac: Rebirth, ¿qué objeto pasivo permite guardar hasta dos píldoras y sustituye muchas cartas por píldoras?",
-    "Otra coincidencia con PHD en «Objetos que modifican directamente la identificación o la aparición de píldoras o cartas».",
-    "Sus vocales en orden son I · E · A.",
+    "Modifico la capacidad para llevar consumibles.",
     "Otra coincidencia con Brother Bobby en «Objetos pasivos».",
+    "Altera el espacio de consumibles.",
+    "Sustituye cartas por píldoras.",
+    "El nombre tiene 11 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Starter Deck en «Objetos que amplían a dos los espacios para cartas o píldoras».",
+    "Otra coincidencia con PHD en «Objetos que modifican directamente la identificación o la aparición de píldoras o cartas».",
+    "En Isaac: Rebirth, ¿qué objeto pasivo permite guardar hasta dos píldoras y sustituye muchas cartas por píldoras?",
     "Permite guardar dos píldoras.",
-    "Así se escribe: L _ T _ L _ B _ G _ _.",
-    "Comienza con «LI» y termina en «Y»."
+    "Así se escribe en la ficha. L _ T _ L _  /  _ A _ G _."
    ]
   },
   {
@@ -730,16 +730,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__starter_deck.webp",
    "pistas": [
-    "Hace la conversión opuesta a Little Baggy.",
-    "Comparte grupo con Little Baggy en «Objetos que amplían a dos los espacios para cartas o píldoras».",
-    "Altera el espacio de consumibles.",
-    "¿Qué pasivo de Isaac: Rebirth añade espacio para una segunda carta y favorece las cartas sobre las píldoras?",
-    "Otra coincidencia con Little Baggy en «Objetos que modifican directamente la identificación o la aparición de píldoras o cartas».",
-    "Sus vocales en orden son A · E · E.",
+    "Favorezco una clase de consumible frente a otra.",
     "Otra coincidencia con Skatole en «Objetos pasivos».",
+    "Altera el espacio de consumibles.",
+    "Hace la conversión opuesta a Little Baggy.",
+    "El nombre tiene 11 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Little Baggy en «Objetos que amplían a dos los espacios para cartas o píldoras».",
+    "Otra coincidencia con Little Baggy en «Objetos que modifican directamente la identificación o la aparición de píldoras o cartas».",
+    "¿Qué pasivo de Isaac: Rebirth añade espacio para una segunda carta y favorece las cartas sobre las píldoras?",
     "Permite llevar dos cartas.",
-    "Así se escribe: S _ A _ T _ R _ E _ _.",
-    "Comienza con «ST» y termina en «K»."
+    "Así se escribe en la ficha. S _ A _ T _ R  /  D _ C _."
    ]
   },
   {
@@ -749,16 +749,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/the_binding_of_isaac_afterbirth__spider_mod.webp",
    "pistas": [
-    "Permite leer cifras de daño.",
-    "Comparte grupo con Halo of Flies en «Objetos que conceden familiares con forma de insecto o arácnido de manera permanente».",
-    "Muestra información del combate.",
-    "¿Qué objeto de Isaac: Afterbirth hace visibles los valores de salud de los enemigos mediante barras sobre sus cabezas?",
+    "Hago visible información del combate.",
+    "Mi ficha encaja en «Familiares y orbitales pasivos».",
     "Otra coincidencia con Halo of Flies en «Objetos pasivos».",
-    "Sus vocales en orden son I · E · O.",
-    "Tiene 9 caracteres alfanuméricos y termina en «D».",
+    "Muestra información del combate.",
+    "El nombre tiene 9 letras o cifras y 8 son distintas.",
+    "Comparte grupo con Halo of Flies en «Objetos que conceden familiares con forma de insecto o arácnido de manera permanente».",
+    "¿Qué objeto de Isaac: Afterbirth hace visibles los valores de salud de los enemigos mediante barras sobre sus cabezas?",
+    "Las vocales del nombre, en orden, son I · E · O.",
     "Arañita que hace visibles barras de vida.",
-    "Así se escribe: S _ I _ E _ M _ _.",
-    "Comienza con «SP» y termina en «D»."
+    "Así se escribe en la ficha. S _ I _ E _  /  _ O _."
    ]
   },
   {
@@ -770,16 +770,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2587.webp",
    "pistas": [
-    "Más cofres implican mayor necesidad de llaves.",
-    "Comparte grupo con Dead Cat en «Objetos del conjunto Guppy».",
-    "Pertenece al conjunto de un gato.",
-    "¿Qué objeto de Guppy aumenta la aparición de cofres al completar salas en Isaac: Rebirth?",
+    "Alterar el botín puede complicar tu economía.",
+    "Mi ficha encaja en «Objetos de Guppy».",
     "Otra coincidencia con 1up! en «Objetos pasivos».",
-    "Sus vocales en orden son U · A · I.",
-    "Tiene 10 caracteres alfanuméricos y termina en «L».",
+    "Pertenece al conjunto de un gato.",
+    "Más cofres implican mayor necesidad de llaves.",
+    "El nombre tiene 10 letras o cifras y 9 son distintas.",
+    "Comparte grupo con Dead Cat en «Objetos del conjunto Guppy».",
+    "¿Qué objeto de Guppy aumenta la aparición de cofres al completar salas en Isaac: Rebirth?",
     "Cola que favorece la aparición de cofres.",
-    "Así se escribe: G _ P _ Y _ T _ I _.",
-    "Comienza con «GU» y termina en «L»."
+    "Así se escribe en la ficha. G _ P _ Y _ S  /  T _ I _."
    ]
   },
   {
@@ -791,16 +791,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/2786.webp",
    "pistas": [
-    "Convierte efectos negativos de píldoras en positivos.",
-    "Comparte grupo con Starter Deck en «Objetos que modifican directamente la identificación o la aparición de píldoras o cartas».",
-    "Afecta a las píldoras.",
-    "¿Qué objeto de Isaac: Rebirth identifica las píldoras y convierte efectos negativos en positivos?",
+    "Mejoro la seguridad de ciertos consumibles.",
     "Otra coincidencia con Magic Mushroom en «Objetos pasivos».",
-    "Sus vocales en orden son ninguna.",
-    "Tiene 3 caracteres alfanuméricos y termina en «D».",
+    "Afecta a las píldoras.",
+    "Convierte efectos negativos de píldoras en positivos.",
+    "El nombre tiene 3 letras o cifras y 3 son distintas.",
+    "Comparte grupo con Starter Deck en «Objetos que modifican directamente la identificación o la aparición de píldoras o cartas».",
+    "¿Qué objeto de Isaac: Rebirth identifica las píldoras y convierte efectos negativos en positivos?",
+    "Las vocales del nombre, en orden, son ninguna.",
     "Diploma que mejora sus efectos negativos.",
-    "Así se escribe: P _ _.",
-    "Sus iniciales empiezan por P y termina en D."
+    "Así se escribe en la ficha. P _ _."
    ]
   },
   {
@@ -810,16 +810,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2654.webp",
    "pistas": [
-    "El familiar devuelve salud al matar.",
+    "Un aliado agresivo puede ayudar a curarte.",
+    "Mi ficha encaja en «Familiares y orbitales pasivos».",
     "Comparte grupo con The Ladder en «Objetos pasivos».",
     "Es un familiar.",
+    "El familiar devuelve salud al matar.",
+    "El nombre tiene 5 letras o cifras y 4 son distintas.",
     "¿Qué familiar de Isaac cura medio corazón rojo al acabar con un enemigo por contacto?",
-    "A diferencia de Magic Mushroom, queda fuera de «Objetos que multiplican el daño de las lágrimas de forma permanente al recogerlos».",
-    "Sus vocales en orden son E · E.",
-    "Tiene 5 caracteres alfanuméricos y termina en «H».",
+    "Las vocales del nombre, en orden, son E · E.",
     "Gusano que puede curar al matar enemigos.",
-    "Así se escribe: L _ E _ _.",
-    "Comienza con «LE» y termina en «H»."
+    "Así se escribe en la ficha. L _ E _ _."
    ]
   },
   {
@@ -829,16 +829,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/2274.webp",
    "pistas": [
-    "El D6 cambia su equipo inicial al desbloquearlo.",
+    "Mis opciones iniciales mejoran al avanzar en el juego.",
     "Comparte grupo con Keeper en «Personajes jugables».",
     "Es el protagonista original.",
+    "El nombre tiene 5 letras o cifras y 4 son distintas.",
     "¿Quién es el niño que da nombre a Rebirth?",
-    "A diferencia de PHD, queda fuera de «Objetos que modifican directamente la identificación o la aparición de píldoras o cartas».",
-    "Sus vocales en orden son I · A · A.",
-    "Tiene 5 caracteres alfanuméricos y termina en «C».",
+    "Las vocales del nombre, en orden, son I · A · A.",
+    "El nombre termina en «C».",
+    "La inicial es «I».",
     "Puede comenzar con el D6.",
-    "Así se escribe: I _ A _ _.",
-    "Comienza con «IS» y termina en «C»."
+    "Así se escribe en la ficha. I _ A _ _."
    ]
   },
   {
@@ -851,16 +851,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/todos_u3-42.webp",
    "pistas": [
-    "Su activo le permite recuperar corazones rojos.",
-    "Comparte grupo con Judas en «Personajes que empiezan con un libro o un corazón como activo fijo».",
-    "Comienza con cuatro corazones rojos.",
-    "¿Quién empieza con Yum Heart en Rebirth?",
+    "Empiezo con más resistencia que movilidad.",
     "Otra coincidencia con Eden en «Personajes jugables».",
-    "Sus vocales en orden son A · A · E · E.",
-    "Tiene 9 caracteres alfanuméricos y termina en «E».",
+    "Su activo le permite recuperar corazones rojos.",
+    "El nombre tiene 9 letras o cifras y 7 son distintas.",
+    "Comparte grupo con Judas en «Personajes que empiezan con un libro o un corazón como activo fijo».",
+    "¿Quién empieza con Yum Heart en Rebirth?",
+    "Las vocales del nombre, en orden, son A · A · E · E.",
+    "La inicial es «M».",
     "Lleva Yum Heart.",
-    "Así se escribe: M _ G _ A _ E _ _.",
-    "Comienza con «MA» y termina en «E»."
+    "Así se escribe en la ficha. M _ G _ A _ E _ _."
    ]
   },
   {
@@ -872,16 +872,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/todos_u3-43.webp",
    "pistas": [
-    "Tiene un parche y empieza con una llave.",
+    "La suerte influye en mi equipo inicial.",
     "Comparte grupo con Eve en «Personajes jugables».",
     "Lleva un parche.",
-    "A diferencia de Steam Sale, queda fuera de «Objetos pasivos».",
-    "Sus vocales en orden son A · I.",
-    "Tiene 4 caracteres alfanuméricos y termina en «N».",
-    "La inicial es la «C».",
+    "Tiene un parche y empieza con una llave.",
+    "El nombre tiene 4 letras o cifras y 4 son distintas.",
+    "Las vocales del nombre, en orden, son A · I.",
+    "El nombre termina en «N».",
+    "La inicial es «C».",
     "Empieza con Lucky Foot.",
-    "Así se escribe: C _ I _.",
-    "Comienza con «CA» y termina en «N»."
+    "Así se escribe en la ficha. C _ I _."
    ]
   },
   {
@@ -891,16 +891,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/todos_u3-44.webp",
    "pistas": [
-    "Su libro compensa su frágil comienzo.",
-    "Comparte grupo con Magdalene en «Personajes que empiezan con un libro o un corazón como activo fijo».",
-    "Empieza con un solo corazón rojo.",
+    "Mi fuerza inicial exige evitar golpes.",
     "Otra coincidencia con Samson en «Personajes jugables».",
-    "Sus vocales en orden son U · A.",
-    "Tiene 5 caracteres alfanuméricos y termina en «S».",
-    "La inicial es la «J».",
+    "Empieza con un solo corazón rojo.",
+    "Su libro compensa su frágil comienzo.",
+    "El nombre tiene 5 letras o cifras y 5 son distintas.",
+    "Comparte grupo con Magdalene en «Personajes que empiezan con un libro o un corazón como activo fijo».",
+    "Las vocales del nombre, en orden, son U · A.",
+    "La inicial es «J».",
     "Lleva el libro de Belial.",
-    "Así se escribe: J _ D _ _.",
-    "Comienza con «JU» y termina en «S»."
+    "Así se escribe en la ficha. J _ D _ _."
    ]
   },
   {
@@ -910,16 +910,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__azazel.webp",
    "pistas": [
-    "El vuelo está disponible desde la primera sala.",
-    "Comparte grupo con Lilith en «Personajes que empiezan normalmente con corazones negros, sin contar a Eden».",
-    "Empieza con vuelo.",
-    "¿Qué personaje jugable de Rebirth empieza volando con alas oscuras y una versión corta de Brimstone?",
+    "Mi movilidad compensa mi corto alcance.",
     "Otra coincidencia con Isaac en «Personajes jugables».",
-    "Sus vocales en orden son A · A · E.",
+    "Empieza con vuelo.",
+    "El vuelo está disponible desde la primera sala.",
+    "El nombre tiene 6 letras o cifras y 4 son distintas.",
+    "Comparte grupo con Lilith en «Personajes que empiezan normalmente con corazones negros, sin contar a Eden».",
+    "¿Qué personaje jugable de Rebirth empieza volando con alas oscuras y una versión corta de Brimstone?",
     "¿Quién empieza con un rayo rojo de corto alcance en Rebirth?",
     "Tiene un rayo rojo corto y alas oscuras.",
-    "Así se escribe: A _ A _ E _.",
-    "Comienza con «AZ» y termina en «L»."
+    "Así se escribe en la ficha. A _ A _ E _."
    ]
   },
   {
@@ -929,16 +929,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/the_binding_of_isaac_afterbirth__lilith.webp",
    "pistas": [
-    "Depende de Incubus para atacar al inicio.",
-    "Comparte grupo con Azazel en «Personajes que empiezan normalmente con corazones negros, sin contar a Eden».",
-    "Lleva los ojos cubiertos.",
-    "¿Qué personaje de Afterbirth tiene los ojos vendados y depende de Incubus para disparar al empezar?",
+    "Ataco a través de otro ser.",
     "Otra coincidencia con Magdalene en «Personajes jugables».",
-    "Sus vocales en orden son I · I.",
-    "Tiene 6 caracteres alfanuméricos y termina en «H».",
+    "Lleva los ojos cubiertos.",
+    "Depende de Incubus para atacar al inicio.",
+    "El nombre tiene 6 letras o cifras y 4 son distintas.",
+    "Comparte grupo con Azazel en «Personajes que empiezan normalmente con corazones negros, sin contar a Eden».",
+    "¿Qué personaje de Afterbirth tiene los ojos vendados y depende de Incubus para disparar al empezar?",
+    "Las vocales del nombre, en orden, son I · I.",
     "Depende de Incubus para disparar al inicio.",
-    "Así se escribe: L _ L _ T _.",
-    "Comienza con «LI» y termina en «H»."
+    "Así se escribe en la ficha. L _ L _ T _."
    ]
   },
   {
@@ -948,16 +948,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/the_binding_of_isaac_afterbirth__keeper.webp",
    "pistas": [
-    "Las monedas reemplazan a los corazones convencionales.",
+    "Para mí el dinero también significa supervivencia.",
     "Comparte grupo con Cain en «Personajes jugables».",
     "Usa monedas como vida.",
+    "Las monedas reemplazan a los corazones convencionales.",
+    "El nombre tiene 6 letras o cifras y 4 son distintas.",
     "¿Qué personaje de Afterbirth se desbloquea al alcanzar mil monedas donadas a la máquina de Greed?",
-    "A diferencia de Polyphemus, queda fuera de «Objetos que multiplican el daño de las lágrimas de forma permanente al recogerlos».",
-    "Sus vocales en orden son E · E · E.",
-    "Tiene 6 caracteres alfanuméricos y termina en «R».",
+    "Las vocales del nombre, en orden, son E · E · E.",
+    "La inicial es «K».",
     "Se desbloquea con la máquina de donaciones de Greed.",
-    "Así se escribe: K _ E _ E _.",
-    "Comienza con «KE» y termina en «R»."
+    "Así se escribe en la ficha. K _ E _ E _."
    ]
   },
   {
@@ -967,16 +967,16 @@ bancoTodos[3]={
    "alias": [],
    "imagen": "galeria/08/the_binding_of_isaac_rebirth__eden.webp",
    "pistas": [
-    "Cada intento consume una ficha especial.",
+    "Mis condiciones iniciales cambian constantemente.",
     "Comparte grupo con Judas en «Personajes jugables».",
-    "Necesita una ficha.",
+    "Cada intento consume una ficha especial.",
+    "El nombre tiene 4 letras o cifras y 3 son distintas.",
     "¿Quién requiere una ficha para iniciar una partida normal en Rebirth?",
-    "A diferencia de Little Baggy, queda fuera de «Objetos que modifican directamente la identificación o la aparición de píldoras o cartas».",
-    "Sus vocales en orden son E · E.",
-    "Tiene 4 caracteres alfanuméricos y termina en «N».",
-    "Comienza con estadísticas y objetos aleatorios.",
-    "Así se escribe: E _ E _.",
-    "Comienza con «ED» y termina en «N»."
+    "Las vocales del nombre, en orden, son E · E.",
+    "El nombre termina en «N».",
+    "La inicial es «E».",
+    "Necesita una ficha.",
+    "Así se escribe en la ficha. E _ E _."
    ]
   },
   {
@@ -988,16 +988,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/todos_u3-49.webp",
    "pistas": [
-    "La pérdida de salud puede activar su ave.",
+    "Estar en peligro puede darme una ventaja ofensiva.",
     "Comparte grupo con Azazel en «Personajes jugables».",
     "Empieza con Dead Bird.",
-    "A diferencia de The Bible, queda fuera de «Objetos activos».",
-    "Sus vocales en orden son E · E.",
-    "Tiene 3 caracteres alfanuméricos y termina en «E».",
-    "La inicial es la «E».",
+    "La pérdida de salud puede activar su ave.",
+    "El nombre tiene 3 letras o cifras y 2 son distintas.",
+    "Las vocales del nombre, en orden, son E · E.",
+    "El nombre termina en «E».",
+    "La inicial es «E».",
     "También tiene Whore of Babylon.",
-    "Así se escribe: E _ _.",
-    "Sus iniciales empiezan por E y termina en E."
+    "Así se escribe en la ficha. E _ _."
    ]
   },
   {
@@ -1009,16 +1009,16 @@ bancoTodos[3]={
    ],
    "imagen": "galeria/08/todos_u3-50.webp",
    "pistas": [
-    "Recibir golpes fortalece su ataque durante el piso.",
+    "Cada herida puede hacerme más peligroso.",
     "Comparte grupo con Lilith en «Personajes jugables».",
+    "Recibir golpes fortalece su ataque durante el piso.",
+    "El nombre tiene 6 letras o cifras y 5 son distintas.",
+    "Las vocales del nombre, en orden, son A · O.",
+    "La segunda posición la ocupa «A».",
+    "El nombre termina en «N».",
+    "La inicial es «S».",
     "Recibir daño potencia su ataque.",
-    "A diferencia de The Wafer, queda fuera de «Objetos pasivos».",
-    "Sus vocales en orden son A · O.",
-    "Tiene 6 caracteres alfanuméricos y termina en «N».",
-    "La inicial es la «S».",
-    "Su pasivo inicial es Bloody Lust.",
-    "Así se escribe: S _ M _ O _.",
-    "Comienza con «SA» y termina en «N»."
+    "Así se escribe en la ficha. S _ M _ O _."
    ]
   }
  ]

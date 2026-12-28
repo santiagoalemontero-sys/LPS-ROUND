@@ -327,6 +327,7 @@ test('Español, inglés y erratas acotadas sin confundir códigos ni nombres',()
  assert.equal(e.paso,'balance')
 })
 
+const fichasMinas=vm.runInContext('fichasMinas',ctx)
 const retos=vm.runInContext('consignasMinas',ctx)
 test('Cada universo admite 50 retos distintos sin entidades duplicadas',()=>{
  assert.equal(retos.length,13)
@@ -334,9 +335,10 @@ test('Cada universo admite 50 retos distintos sin entidades duplicadas',()=>{
   assert.equal(new Set(b.map(r=>r.mal.join())).size,50)
   assert.equal(new Set(b.map(r=>r.texto)).size,50)
   for(const r of b){
+   assert(!/evit|excepto|^elegí|^no elijas/i.test(r.texto))
    assert(r.mal.length>=6&&r.bien.length>=19)
    const ids=[...r.mal,...r.bien]
-   assert.equal(new Set(ids.map(i=>datos[g].fichas[i].nombre)).size,ids.length)
+   assert.equal(new Set(ids.map(i=>fichasMinas(g)[i].nombre)).size,ids.length)
   }
  }
 })
@@ -348,6 +350,8 @@ for(let n=2;n<=6;n++)test('Buscaminas con '+n+' participantes',()=>{
    check(a)
    assert.equal(e.ronda,ronda)
    assert.notEqual(e.reto,previo)
+   const grupos=r=>r.texto.split(" · ").length
+   assert.equal(grupos(retos[g][e.reto]),Math.min(...retos[g].filter((_,i)=>i!==previo).map(grupos)))
    previo=e.reto
    assert(e.vidas.every(Boolean))
    assert.equal(e.faltan,[0,0,14,13,16,15,19][n])
@@ -380,4 +384,39 @@ for(let n=2;n<=6;n++)test('Buscaminas con '+n+' participantes',()=>{
   }
   assert.notEqual(s.fase,'todos')
  }
+})
+test('Categorías afirmativas y revelación gradual de las fichas',()=>{
+ for(const [g,nombre,ejemplo,trampa] of [[9,'Saiyajines','Goku','Freezer'],[3,'Objetos pasivos','The Sad Onion','The D6']]){
+  const r=retos[g].find(x=>x.texto===nombre)
+  assert(r.bien.some(i=>fichasMinas(g)[i].nombre===ejemplo))
+  assert(r.mal.some(i=>fichasMinas(g)[i].nombre===trampa))
+ }
+ for(const [juego,b] of datos.entries()){
+  const a=evento(2,2,juego),e=a.g.evento
+  for(const [indice,f] of b.fichas.entries()){
+   assert(!/«|^Así se escribe|^La inicial/.test(f.pistas[0]))
+   assert(f.pistas[9].includes('_'))
+   e.indice=indice
+   for(e.n=1;e.n<=10;e.n++){
+    const v=T.vista(a.g,0)
+    assert.deepEqual(Array.from(v.pistas),Array.from(f.pistas.slice(0,e.n)))
+    assert(!v.entidad&&!v.imagen)
+   }
+  }
+ }
+})
+test('Una partida de Buscaminas anterior conserva sus minas y pasa al nuevo banco',()=>{
+ const a=evento(2,3,0),e=a.g.evento
+ const [,mal]=vm.runInContext('tablerosAnteriores[0][0]',ctx)
+ delete e.categorias
+ delete a.g.categoriasMinas
+ e.serie=[0];e.reto=0
+ e.tablero=[...mal.slice(0,2),...datos[0].fichas.map((_,i)=>i).filter(i=>!mal.includes(i)).slice(0,14)]
+ check(a)
+ act(a,e.turno,'casilla',0)
+ act(a,e.turno,'casilla',1)
+ assert.equal(e.ganan.length,0)
+ pasarTodos(a)
+ assert(e.categorias&&e.reto!==0)
+ check(a)
 })

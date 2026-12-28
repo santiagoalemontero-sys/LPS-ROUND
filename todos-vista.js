@@ -92,7 +92,7 @@ const PantallaTodos=(()=>{
   }
   if(p==='minas'){
    const habilitado=casa||yo===e.turno
-   return bloque(h+'<div class="misionM"><h3>'+esc(e.consigna)+'</h3><small>Faltan '+e.faltan+' · Sobrevivir +5 · Mina o tiempo −3</small></div><div class="zonaM">'+tablero(e,habilitado)+'<aside>'+turno(e.turno,'Turno de')+'<div class="bombaTodos" data-duracion="20000">'+cuenta(e.fin)+'</div>'+orden+'</aside></div>')
+   return bloque(h+'<div class="misionM"><small>'+(e.consigna.startsWith('Minas · ')?'Tablero anterior':e.consigna.includes(' · ')?'Vale cualquiera de estas categorías':'Categoría')+'</small><h3>'+esc(e.consigna)+'</h3><small>Faltan '+e.faltan+' · Sobrevivir +5 · Mina o tiempo −3</small></div><div class="zonaM">'+tablero(e,habilitado)+'<aside>'+turno(e.turno,'Turno de')+'<div class="bombaTodos" data-duracion="20000">'+cuenta(e.fin)+'</div>'+orden+'</aside></div>')
   }
   h+=orden
   if(p==='cuenta')return bloque(h+'<p>Escribí una palabra que contenga las letras seguidas. Las letras cambian cada 3 turnos. Al pasar la bomba quedan al menos 7 segundos.</p><h1>'+cuenta(e.fin)+'</h1>')
